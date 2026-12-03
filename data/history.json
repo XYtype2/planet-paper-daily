@@ -1,4 +1,151 @@
 {
+ "2026-12-04": [
+  {
+   "id": "doi:10.3847/1538-4357/aec153",
+   "title": "Asteroseismology of the Gaia SB2 HD 70510: from Radial Modes to Component Masses",
+   "abstract": "Abstract Double-lined spectroscopic binary (SB2) orbits give mass ratios and projected component masses, but the absolute masses depend on the unknown inclination. HD 70510 is a Gaia DR3 SB2 in which regular δ Scuti pulsations constrain the properties of one component. We analyze nine sectors of Transiting Exoplanet Survey Satellite (TESS) photometry and combine stellar evolution and pulsation modeling with a two-star spectral energy distribution (SED) fit to the unresolved Gaia and Two Micron All Sky Survey (2MASS) photometry. Five high-signal-to-noise peaks form a sequence consistent with the radial fundamental mode and four consecutive overtones. Two stable pulsation clocks show the sign and amplitude expected from the orbital motion of the Gaia primary, identifying it as the pulsator. Combining the radial-mode and binary-SED fits with the Gaia SB2 orbit gives M 1 = 1.59 4 − 0.026 + 0.026 M ⊙ , R 1 = 1.48 2 − 0.012 + 0.014 R ⊙ , and an age of 17 1 − 99 + 112 Myr. We obtain an orbital inclination of i = 82 . 1 − 3.4 + 3.5 deg and a companion mass of M 2 = 1.12 1 − 0.028 + 0.029 M ⊙ . These intervals are statistical and remain conditional on the adopted radial-mode identification and stellar and binary-SED models. The primary lies close to the zero-age main sequence, while the roughly 6000 K companion contributes 14%–28% of the unresolved optical-to-near-infrared flux. HD 70510 shows how regular pulsations can provide component masses for noneclipsing TESS binaries with Gaia DR3 SB2 orbital solutions.",
+   "authors": [
+    "Chenglong Lv",
+    "Ali Esamdin",
+    "Shuguo Ma",
+    "Shahidin Yaqup",
+    "Haozhi Wang",
+    "Ayzada Jmahali",
+    "Jianwei Yao",
+    "Kedieryemu Kamili"
+   ],
+   "link": "https://doi.org/10.3847/1538-4357/aec153",
+   "source": "The Astrophysical Journal",
+   "category": "系外行星观测",
+   "matched": [
+    "transiting exoplanet"
+   ],
+   "summary_zh": "本研究通过分析HD 70510的TESS光度数据和Gaia DR3光谱双星轨道,利用星震学方法识别了δ Scuti脉动的径向基频和四阶泛音模式,结合恒星演化模型和双星光度能量分布拟合,突破了传统光谱双星依赖未知轨道倾角的限制。研究获得了主星质量M₁ = 1.59⁺⁰·⁰²⁶₋₀.₀₂₆ M⊙、伴星质量M₂ = 1.12⁺⁰·⁰²⁹₋₀.₀₂₈ M⊙及轨道倾角i = 82.1⁺³·⁵₋₃.₄度的精确测定,展示了规则脉动在非食型TESS双星绝对质量测定中的强大应用潜力。"
+  },
+  {
+   "id": "doi:10.3847/1538-4357/aec12a",
+   "title": "Detecting Solar-like Oscillations in the Highest-mass TESS Giants",
+   "abstract": "Abstract Red giant asteroseismology yields precise stellar parameters, making it a powerful tool for studying stellar structure and evolution, as demonstrated by the Kepler mission. However, due to Kepler’s limited field of view, it primarily sampled the more populous low-mass red giants found outside of the Galactic plane, leading to limited detections of red giants above 3 M ⊙ . Here we use all-sky Transiting Exoplanet Survey Satellite (TESS) data to isolate 227 intermediate-mass candidates from large catalogs with a preselection based on photometric and spectroscopic data. We optimize TESS light curves using a boutique light-curve detrending method with custom apertures. Compared to the MIT Quick Look Pipeline, this yields a 12% average increase in the power-to-background ratio (PBR) within the oscillation envelope, even in the heavily crowded Galactic plane. We detect solar-like oscillations in 98 targets, including 44 with M * > 3 M ⊙ . Our sample also includes 10 stars having masses greater than 5 M ⊙ , among the highest-mass solar-like oscillators detected to date. From our detections, we find that the APOGEE DR19 spectroscopic log g is systematically larger by, on average, 0.23 dex compared to the seismic log g . This offset is possibly due to the lack of intermediate-mass giants observed by Kepler, which was used to calibrate the spectroscopic log g in the APOGEE pipeline. Extending the same preselection criteria to TESS targets with Gaia XP spectroscopic parameters identifies up to 37,000 candidate intermediate-mass solar-like oscillators for follow-up and population studies.",
+   "authors": [
+    "Noah J. Downing",
+    "Madeline Howell",
+    "Marc H. Pinsonneault",
+    "Rafael A. García",
+    "Dinil B. Palakkatharappil",
+    "Lina Borg",
+    "Savita Mathur"
+   ],
+   "link": "https://doi.org/10.3847/1538-4357/aec12a",
+   "source": "The Astrophysical Journal",
+   "category": "系外行星观测",
+   "matched": [
+    "transiting exoplanet"
+   ],
+   "summary_zh": "本研究利用TESS全天巡天数据结合自定义光谱减噪方法，从大规模星表中筛选并检测了227个中等质量红巨星候选体中的98个太阳型振荡信号，其中包括44颗质量超过3太阳质量的红巨星和10颗质量超过5太阳质量的罕见高质量振荡子。研究发现APOGEE光谱测定的表面重力加速度系统偏高约0.23 dex，这反映了Kepler任务样本偏向低质量红巨星导致的校准偏差，同时本方法可扩展应用于多达37000个新的中等质量红巨星候选体的后续研究和种群统计。"
+  },
+  {
+   "id": "doi:10.3847/1538-4357/aec1d3",
+   "title": "Modeling the Evolution of Protoplanetary Disks: Two Pathways from Gravitational Instability to MHD Wind-driven Accretion",
+   "abstract": "Abstract The global evolution of protoplanetary disks sets the initial conditions for planet formation. However, most models focus on individual evolutionary phases, with idealized initial conditions and oversimplified prescriptions for angular momentum transport and thermodynamics. We present a semi-two-dimensional (1 + 1D) model incorporating gravitational instability (GI), magnetohydrodynamic (MHD) winds, magnetorotational instability (MRI), stellar irradiation, self-shadowing, and radiation transport. The radial distribution of large-scale magnetic flux drives two pathways of disk evolution. When the vertical field is spatially uniform, a puffed-up, MRI-heated inner rim shadows the disk beyond it. The shadow sustains a massive, marginally gravitationally unstable region for ∼1 Myr and, for several Myr, a compact (≲10 au), cold (∼10 K), low-turbulence ( α SS ∼ 10 −4 ), high-density (Σ ≳ 300 g cm −2 ), optically thick reservoir. A CO-based gas mass measurement would therefore underestimate the true disk mass by more than an order of magnitude at later times. When the field instead scales with midplane gas pressure, it drives stronger transport in the inner disk and eventually strips the shadow, leaving an extended, flared disk whose observable mass closely traces the true mass. Our results connect GI-dominated Class 0/I disks to MHD-wind-driven Class II disks and point to three broader conclusions: (i) disk physics is strongly inhomogeneous in space and time, so constant- α treatments miss essential physics; (ii) thermodynamics plays an active role, with self-shadowing simultaneously preserving GI and weakening MHD winds; and (iii) the distribution of large-scale magnetic flux is the key uncertainty. The two pathways are qualitatively consistent, respectively, with observations of compact, shadowed disks and extended, irradiated disks.",
+   "authors": [
+    "Yang 阳 Ni 倪",
+    "Wenrui 文睿 Xu 许",
+    "Xue-Ning 雪宁 Bai 白"
+   ],
+   "link": "https://doi.org/10.3847/1538-4357/aec1d3",
+   "source": "The Astrophysical Journal",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planet formation",
+    "protoplanetary disk",
+    "disk evolution"
+   ],
+   "summary_zh": "本研究建立了包含引力不稳定性、MHD风、磁旋转不稳定性和辐射传输的原行星盘演化模型,揭示了大尺度磁通分布如何驱动两条演化路径:均匀磁场导致内盘阴影维持大质量引力不稳定区域并保留冷致密气体储库,而压力相关磁场则驱动较强角动量传输最终消散阴影形成延展盘。研究表明盘物理具有强烈的时空不均匀性,自遮蔽同时保持引力不稳定性和削弱MHD风,揭示了Class 0/I阶段GI主导盘向Class II阶段MHD风驱动盘的演化机制。"
+  },
+  {
+   "id": "doi:10.3847/1538-4357/aec152",
+   "title": "Evidence of Consistent Quasi-periodic Oscillations in Multiple TESS Optical Observations of the Active Galaxy RBS 1576",
+   "abstract": "Abstract We report the evidence of quasi-periodic oscillations (QPOs) in Transiting Exoplanet Survey Satellite (TESS) observations of an active galaxy, 1RXS J161951.7+405834, also called RBS 1576. Quasi-periodic signals with periods of 2.6–9.5 days were detected, with varying significance, in all six individual Sectors in three different TESS cycles spanning over 4 yr. These signals are affected by significant white noise but are detected with the wavelet method and confirmed using the continuous autoregressive moving average and recurrence analyses. For the first time, persistent optical QPOs of a few days have been discovered to be present at multiple epochs in an active galaxy, which could arise from the optically emitting region of the accretion disk. Using the H β emission line, the mass of its central supermassive black hole was previously measured to be log( M BH / M ⊙ ) ≈ 6.9. That mass is consistent with that found from the QPOs using the mass–frequency correlation for low-frequency QPOs, which extends from stellar- and intermediate-mass black holes to active galactic nuclei.",
+   "authors": [
+    "Ashutosh Tripathi",
+    "Paul J. Wiita",
+    "R. A. Phillipson"
+   ],
+   "link": "https://doi.org/10.3847/1538-4357/aec152",
+   "source": "The Astrophysical Journal",
+   "category": "系外行星观测",
+   "matched": [
+    "transiting exoplanet"
+   ],
+   "summary_zh": "本研究利用TESS卫星在4年内跨越3个周期的6个扇形数据中，采用小波分析、连续自回归移动平均和递推分析方法，检测到活动星系RBS 1576中持续存在的2.6-9.5天准周期振荡信号。这是首次在活动星系中发现多个历元的光学准周期振荡，可能源于吸积盘的光学发射区域。研究发现该准周期振荡的黑洞质量与Hβ谱线测量结果及低频准周期振荡的质量-频率关联一致，表明该关联可从恒星质量黑洞延伸至活动星系核。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202660165",
+   "title": "Potential detection of embedded planets with circumplanetary disks in the near- to mid-infrared, from VLT/ERIS to ELT/METIS",
+   "abstract": "The direct detection of embedded protoplanets in circumstellar disks (CSDs) remains one of the key challenges in planet formation studies. Thermal emission from circumplanetary material has already been observed with current instruments, while upcoming high-resolution infrared instruments will improve observations with hitherto unreached spatial resolution and sensitivity. We investigate the feasibility to observe embedded, accreting massive protoplanets and their circumplanetary disks (CPDs). The goal is to assess how selected properties of the protoplanetary disk and embedded protoplanet affect the detectability of CPD emission at near- and mid-infrared wavelengths using the recently offered VLT/ERIS and future ELT/METIS instruments. We conducted radiative transfer simulations of protoplanetary disks harboring accreting protoplanets, considering various planetary, CPD, and CSD masses, multiple planetary orbital separations, and accretion rates. Corresponding flux maps were generated at four wavelengths in three photometric bands (L', M', and N). Synthetic observations were simulated using instrument specifications for VLT/ERIS and ELT/METIS, including the application of an angular differential imaging algorithm to improve signal extraction. The flux contrast between the CPD and both the surrounding gap and the central star strongly depends on a planet's mass and accretion rate. Increasing the planetary mass consistently enhances detectability across all wavelengths, while the accretion rate most significantly improves contrast in the mid-infrared. In the simulated observations with ERIS, we recover a detectable planetary signal in most considered cases at shorter orbital separations. The simulated METIS observations performed well in the L' band, with most reconstructed planetary flux contrasts closer to the ideal ones than those reconstructed from simulated ERIS observations. Simulated observations of low-mass planets produce only faint residuals, which hinder an accurate reconstruction of contrast values, particularly in the N bands. While only slightly improving the absolute contrast values, larger orbital separations facilitate the ADI process, boosting both the accuracy and the likelihood of successfully reconstructing the planetary flux signal. The mid-infrared instruments ERIS and METIS enable a detection of accreting protoplanets embedded in CSDs for all simulated planets with masses of 1 $, while lower accretion rates further require a lower CSD mass of $10^ ,,and orbital radii geq50 au. The detection of lower-mass planets (0.25 and 0.5 is generally possible at accretion rates of 2̧dot10^-6 ,yr -1 -3 ,, ̊m M_⊙ for a possible detection. The contrast between the CPD and its surrounding environment is highly wavelength-dependent, with the L' and M' bands offering improved planet-to-gap contrast, while an advantageous planet-to-star contrast exists in the N band. In most cases the simulated ERIS observations give flux contrasts close to the ideal values, whereas the simulated METIS observations improve the accuracy of the estimated contrast values and extend the range of possible observations into the N band. These findings support the use of combined multiwavelength observations for maximizing the potential of detecting massive planet formation and characterizing their circumplanetary environments.",
+   "authors": [
+    "L. Hildebrandt",
+    "D. Fedele",
+    "S. Wolf"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202660165",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planet formation",
+    "protoplanetary disk"
+   ],
+   "summary_zh": "本研究通过辐射转移模拟和合成观测，系统评估了用VLT/ERIS和ELT/METIS等近-中红外仪器直接探测原行星盘中嵌入式吸积原行星及其周行星盘的可行性。研究发现行星质量和吸积率是影响周行星盘可探测性的关键因素，质量≥1木星质量的行星在多数情况下可被探测到，而低质量行星的探测需要更低的盘质量和吸积率；L'和M'波段提供更优的行星-空隙对比，N波段提供更优的行星-恒星对比，联合多波长观测能显著提高大质量行星形成的探测潜力。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202662283",
+   "title": "Constraints on cosmic rays and the mega-electronvolt emission from Jupiter's atmosphere",
+   "abstract": "The cosmic γ-ray background (CGB) in the mega-electronvolt (MeV) regime remains among the least understood components of diffuse cosmic radiation, primarily due to instrumental limitations in detecting faint isotropic emission at mega-electronvolt energies. We present an indirect method of probing the isotropic emission from soft X-rays to γ-rays through scattered emission in Jupiter’s atmosphere. Using archival observations from SPI (the spectrometer aboard INTEGRAL), spanning 22 years of serendipitous Jupiter observations, we analyze the planet as a moving γ-ray point source in the 30 keV–8 MeV range. Our analysis focuses on Jupiter’s γ-ray albedo, created as a result of high-energy photon and cosmic-ray interactions. We performed detailed Monte Carlo simulations to model the yield of Jupiter’s atmosphere to incident radiation, including photons, protons, electrons, positrons, and alpha particles. We simulated a 1000 km deep spherical atmosphere with 1 km shell resolution, based on Galileo probe measurements. By comparing empirical and astrophysical models to the SPI data, we find no statistically significant emission from Jupiter. We derive 2σ upper limits across the 30 keV–8 MeV band, which we compare to cutoff power-law, reflected CGB, cosmic-ray-induced, and long-lived mediator dark matter models. We constrain the bremsstrahlung luminosity from Jupiter in the mega-electronvolt range to 10^18 erg/s, which is close to inferred in situ measurements obtained by Juno/JEDI. While the expected emission from the CGB and cosmic rays is a factor of 10^4 and 100 below our upper limits, respectively, this work establishes planetary atmospheres as promising indirect probes of diffuse γ-ray backgrounds for future mega-electronvolt missions.",
+   "authors": [
+    "Dimitris Tsatsis",
+    "Thomas Siegert",
+    "Volodymyr Savchenko",
+    "Saurabh Mittal",
+    "Laura Eisenberger",
+    "Mika A. Gelowicz",
+    "Rudi Reinhardt",
+    "Manja L. Zimmerer",
+    "Tristan Bouchet",
+    "Tomohiko Oka",
+    "Manuel R. H. W. Skalka"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202662283",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere"
+   ],
+   "summary_zh": "本研究通过分析木星大气中的γ射线反照现象，间接探测兆电子伏特(MeV)宇宙γ射线背景，利用INTEGRAL卫星22年的木星观测数据在30 keV-8 MeV能段进行分析。采用详细的蒙特卡洛模拟模型(基于伽利略探针数据，分辨率1 km)模拟高能光子和宇宙射线在木星大气中的相互作用，对比观测数据与多种理论模型(包括制动辐射、反射宇宙背景、宇宙射线和暗物质模型)。研究未探测到显著的MeV发射信号，设定的上限约为10^18 erg/s，与Juno/JEDI的原位测量接近，表明行星大气可作为未来MeV伽马射线任务探测扩散γ射线背景的有效间接探针。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202661084",
+   "title": "Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc",
+   "abstract": "ALMA Band 1 receivers are now installed and functional on all antennas in the 12m array. In this paper, we present the first ALMA Band 1 image of a protoplanetary disc. This is the first time that this widely recognized circumstellar disc has been imaged at 6.6 mm with ALMA. With these observations, we demonstrate ALMA's ability to detect and spatially resolve the emission from pebbles (grain sizes $>$1 mm) that reside in the circumstellar disc of the intermediate-mass star HD 163296. The accumulation and growth of large solid particles are key steps in the core accretion method. Thus, by identifying these processes in protoplanetary discs, we can improve our understanding of exoplanet formation. At longer wavelengths, we can trace the thermal emission from larger pebbles and, thus, Band 1 observations offer critical information to tests of planet formation mechanisms. Using ALMA observations at łambda=6.6 mm we constructed the images via two methods: the first using the traditional implementation of the Högbom algorithm and the second using the maximum-entropy method via gpuvmem. We used this new, long wavelength data to extract a radial brightness profile through a non-parametric modelling of the visibilities to investigate substructure in the disc. We employed archival, multi-wavelength observations of HD 163296 to derive the spectral indices and to place constraints on the properties of the underlying dust population. We also investigated signs of non-thermal emission from inner regions of the disc. tclean With both the and maximum-entropy imaging methods, we re-detected two rings in the outer disc found at ≈67 and 100 au, which had previously been identified in ALMA observations at shorter wavelengths, but have so far eluded imaging with the VLA. The inner regions remain unresolved, showing evidence of a non-thermal emission contribution. We recovered tentative 6.6 mm emission from the crescent at 55 au, at the amplitude expected from its emission at higher frequencies. The spectral index radial profile rises with the separation from the star and displays local minima at the positions of the rings, consistent with the accumulation of pebbles in dust traps. We find that the best fit to multi-wavelength radial brightness profiles in HD 163296, consisting of the new Band 1 observations and archival multi-wavelength data, is achieved with DSHARP dust opacities. We also find that steeper grain size distributions (q= 3.0-3.5) are preferred, as compared to shallower values (q=2.5), with a_ tclean max ≈ 0.1 - 1 cm through the ring region and a total dust mass of 1.7–2.5 M_J. Excluding the 6.6 mm point from the fit widens the credible interval on log a_max by 50 per cent and removes the ability to reject q = 2.5, demonstrating the specific leverage that Band 1 adds. We demonstrated that 6.6 mm observations with ALMA at a moderate angular resolution (0.2$\", ≈$ 20 au at the distance of HD 163296) are capable of detecting radial substructures in the outer disc. ALMA Band 1 observations have great potential for investigating the pebble distribution in the solid component of protoplanetary discs.",
+   "authors": [
+    "James M. Miley",
+    "Elizabeth Artur de la Villarmois",
+    "Miguel Cárcamo",
+    "Sebastian Pérez",
+    "Anibal Sierra",
+    "John Ilee",
+    "Miguel Vioque"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202661084",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planet formation",
+    "protoplanetary disc",
+    "core accretion"
+   ],
+   "summary_zh": "本研究利用ALMA Band 1接收机（6.6毫米）对HD 163296原行星盘进行首次成像观测，通过多波段数据分析和非参数可见度建模，探测并表征了盘中毫米级尘埃颗粒的空间分布和性质。研究在外盘67和100 au处确认了两个尘埃环结构，并通过光谱指数径向分布的局部最小值揭示了尘埃陷阱中的卵石堆积特征，同时约束了最大颗粒尺度（a_max ≈ 0.1-1 cm）和整体尘埃质量。这些结果表明ALMA Band 1观测具有独特优势来追踪原行星盘中的卵石分布，为行星形成的核心吸积过程提供关键观测证据。"
+  }
+ ],
  "2026-12-03": [
   {
    "id": "arxiv:2612.02400",
@@ -12279,45 +12426,5 @@
    "summary_zh": "本研究通过模拟行星际微陨石轨迹，调查了土星26.7°倾角导致的微陨石撞击季节性变化及其对土星主环的影响。结果表明，微陨石撞击在环平面南北两侧呈季节性重新分布，总撞击通量在一个轨道周期内变化约10%，撞击产生的喷出物总产率约为1.9-3.4×10⁷ kg/s，其中大于1 μm的喷出颗粒以89-113 kg/s的速率向内迁移进入土星大气。这些发现表明季节性微陨石轰击影响沉积尘埃的空间分布、喷出物产生和环-行星之间的物质交换，为土星环周围尘埃环境的未来观测提供了重要约束。"
   }
  ],
- "2026-10-05": [],
- "2026-10-04": [
-  {
-   "id": "doi:10.1051/0004-6361/202660025",
-   "title": "Global distribution of carbon monoxide in the Martian atmosphere derived from ExoMars-TGO/NOMAD measurements and interpretation with the GEM-Mars model",
-   "abstract": "Aims . We use carbon monoxide (CO), a long-lived species in the Martian atmosphere, as a tracer to constrain atmospheric transport by characterizing its vertical distribution from the near-surface to an altitude of about 120 km. Methods . We retrieved CO vertical profiles from solar occultation (SO) spectra acquired by the SO channel of the Nadir and Occultation for MArs Discovery (NOMAD) instrument on board the ExoMars Trace Gas Orbiter (TGO). The dataset covers L s = 160° in Mars year (MY) 34 to L s = 120° in MY 36, enabling analyses over broader altitude and seasonal ranges than in previous works. We validated the retrievals using co-located measurements from the from Atmospheric Chemistry Suite (ACS) instrument on board TGO. Results . The retrieved CO volume mixing ratio (VMR) is enhanced above 40 km at both poles during seasonal spring and autumn. In summer and winter, the enhancement is largely confined to the winter polar region. These variations are in quantitative agreement with earlier observations and are consistent with seasonal changes in the meridional circulation. We also find larger CO number densities near the morning terminator during local winter in the 80–100 km altitude range, consistent with a modulation of the transport by a semidiurnal tide. During the MY 34 planet-encircling dust event, enhanced CO VMRs are confirmed at 80–110 km in altitude, but no corresponding enhancement in the CO number density is seen, suggesting that the apparent VMR variation is driven primarily by changes in atmospheric dynamics, rather than by photochemistry.",
-   "authors": [
-    "N. Yoshida",
-    "S. Aoki",
-    "F. Daerden",
-    "A. C. Vandaele",
-    "H. Nakagawa",
-    "J. Erwin",
-    "I. Thomas",
-    "L. Trompet",
-    "T. Imamura",
-    "I. Murata",
-    "M. A. López-Valverde",
-    "A. Brines",
-    "L. Neary",
-    "N. Terada",
-    "A. Fedorova",
-    "G. L. Villanueva",
-    "G. Liuzzi",
-    "A. Modak",
-    "Y. Kasaba",
-    "M. R. Patel",
-    "B. Ristic",
-    "G. Bellucci",
-    "J. J. López-Moreno"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202660025",
-   "source": "Astronomy & Astrophysics",
-   "category": "行星大气",
-   "matched": [
-    "atmosphere",
-    "atmospheric"
-   ],
-   "summary_zh": "本研究利用ExoMars-TGO/NOMAD仪器获取的火星一氧化碳(CO)掩星观测数据,通过反演CO从近地面到120 km高度的垂直分布来示踪火星大气输送过程。研究结果表明CO在两极春秋季40 km以上高度增强,冬夏季主要局限于冬季极区,这些变化与子午向环流的季节性变化一致,且在80-100 km高度范围内存在半日潮的调制信号。在全球尘暴事件期间,高层CO浓度升高主要由大气动力学变化驱动而非光化学过程控制。"
-  }
- ]
+ "2026-10-05": []
 }
