@@ -1,4 +1,99 @@
 {
+ "2026-12-05": [
+  {
+   "id": "doi:10.1051/0004-6361/202660685",
+   "title": "Hints of planet formation in progress around DR,Tau from observations with LBT SHARK-NIR and SHARK-VIS",
+   "abstract": "Protoplanetary disks are the primary sites of planet formation. However, directly imaging protoplanets that are still embedded in their parental disks remains a significant challenge, with only a small number of confirmed detections to date and several candidates awaiting verification. We searched for embedded planets in the protoplanetary disk of the young star DR,Tau by targeting accretion signatures from forming substellar objects. We used narrowband imaging to observe both visible Hα and near-infrared Paschen-β (Paβ) emission to identify actively accreting companions. To this end, we performed high-contrast observations of DR,Tau using the SHARK-VIS (0.40–0.95 and SHARK-NIR (0.96–1.70 imagers at the LBT. We used a combination of narrowband filters to isolate accretion signatures and broadband filters for multi-wavelength characterisation in both the visible and near-infrared. Our observations recover the primary disk structures previously identified in the literature, albeit at a low signal to noise ratio (S/N). We identify two compact features with S/N between six and 13 in both narrow and broadband filters. The first, an elongated structure, matches previous SPHERE detections, while we now confirm the more compact second feature, despite its low S/N in earlier datasets. A comparison over a seven-year baseline confirms the stability of both structures. Their observed orbital motion is consistent with Keplerian rotation, potentially indicating the presence of an undetected planetary-mass companion of a few Jupiter masses at the location of the second feature. However, our analysis does not confirm Hα or Paβ emission originating from localized accretion. Instead, we conclude that the observed flux is likely stellar light reflected by dust at these locations, and we discuss alternative mechanisms that could account for such detections.",
+   "authors": [
+    "D. Mesa",
+    "G. Li Causi",
+    "R. Gratton",
+    "E. Carolo",
+    "S. Antoniucci",
+    "J. Farinato",
+    "L. Marafatto",
+    "E. Rigliaco",
+    "D. Barbato",
+    "F. Battaini",
+    "M. Bergomi",
+    "A. Bianco",
+    "P. Cerpelloni",
+    "F. D'Alessio",
+    "S. Desidera",
+    "S. Di Filippo",
+    "V. D'Orazi",
+    "D. Fasano",
+    "T.S. Gomes Machado",
+    "D. Greggio",
+    "P. Grenz",
+    "F. Laudisio",
+    "C. Lazzoni",
+    "J. Leisenring",
+    "A. Lorenzetto",
+    "E. Marini",
+    "L. Merli",
+    "L. Mohr",
+    "F. Pedichini",
+    "R. Piazzesi",
+    "D. Ricci",
+    "R. Santhakumari",
+    "K. K. R. Simonetto",
+    "V. Testa",
+    "G. Umbriaco",
+    "P. Vaccari",
+    "D. Vassallo",
+    "M.C. Vega Pallauta",
+    "V. Viotto",
+    "A. Zurlo"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202660685",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planet formation",
+    "protoplanetary disk"
+   ],
+   "summary_zh": "本研究通过LBT SHARK-NIR和SHARK-VIS高对比成像观测，以吸积特征为目标搜寻DR Tau原行星盘中的嵌入式行星，利用Hα和Paβ窄带滤光片识别主动吸积的伴星。观测确认了两个紧凑结构在七年基线内的稳定性，其轨道运动与开普勒旋转一致，第二个特征可能表明存在数个木星质量的行星质量伴星，但分析未发现定位的吸积发射，而是星光被尘埃反射的结果。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202661826",
+   "title": "Occurrence of Martian magnetosheath jets and their dependence on upstream solar-wind conditions",
+   "abstract": "Magnetosheath jets are transient, high-dynamic-pressure plasma structures frequently observed downstream of planetary bow shocks. Although they have been extensively investigated at Earth, their occurrence characteristics and controlling factors at Mars remain poorly understood. We investigate the occurrence rates, spatial distribution, and dependence of Martian magnetosheath jets on upstream solar wind conditions using more than a decade of Mars Atmosphere and Volatile EvolutioN (MAVEN) observations. Martian magnetosheath jets were identified from MAVEN plasma and magnetic field measurements following previously established identification criteria. Each jet was associated with upstream solar wind conditions using a dedicated upstream solar wind database. Within the observational conditions represented in the selected upstream solar-wind database, the interplanetary magnetic field (IMF) cone angle exhibits the clearest statistical association with Martian magnetosheath jet occurrence. The enhancement at small IMF cone angles persists under exposure-based normalization, while the dependence on the model-estimated local is more moderate, with a quasi-parallel-to-quasi-perpendicular occurrence-rate ratio of 1.248. Positive but weaker trends are observed for the Alfvén Mach number, magnetosonic Mach number, and plasma β over limited parameter ranges, whereas solar-wind speed, proton density, dynamic pressure, and proton temperature show weak or non-systematic relationships with jet occurrence. Martian magnetosheath jets also exhibit a pronounced dawn--dusk asymmetry in the Mars-centred Solar Orbital (MSO) frame, consistent with the statistical variation in local bow-shock geometry associated with the prevailing IMF orientation. Our results identify upstream IMF orientation as a statistical factor associated with Martian magnetosheath jet occurrence, while the dependence on local bow-shock geometry is comparatively moderate. Because possible orientation-dependent selection in the upstream database cannot be excluded, the inferred cone-angle dependence should be interpreted as conditional on the upstream conditions represented in the selected dataset.",
+   "authors": [
+    "Kehan Du",
+    "Ming Wang",
+    "Jianyong Lu",
+    "Guanchun Wei",
+    "Jinyu Li",
+    "Yongyuan Yi"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202661826",
+   "source": "Astronomy & Astrophysics",
+   "category": "系外行星观测",
+   "matched": [
+    "occurrence rate"
+   ],
+   "summary_zh": "本研究利用超过十年的MAVEN观测数据，调查了火星磁鞘喷流的发生率、空间分布及其与上游太阳风条件的依赖关系。研究发现星际磁场锥角与火星磁鞘喷流的发生率有最强的统计关联性，在准平行条件下的发生率约为准垂直条件下的1.25倍，而太阳风速度、密度等参数的关系较弱。火星磁鞘喷流还表现出明显的晨昏不对称性，与流行的IMF方向导致的弓激波几何变化一致，表明上游IMF方向是控制火星磁鞘喷流发生的主要统计因素。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202662762",
+   "title": "Deep learning-based coarse alignment and cophasing of a distributed-aperture telescope. Application to the Small ExoLife Finder (SELF)",
+   "abstract": "The ExoLife Finder (ELF), a 35--50-meter-class Fizeau interferometric telescope, was designed to detect potential biosignatures on exoplanets through direct imaging. The Small ExoLife Finder (SELF), a 3.5-meter prototype, serves as a testbed for the innovative technologies required to realize such a facility. A key challenge in SELF is the precise cophasing of its distributed aperture, where the optical path differences between subapertures must remain below a small fraction of the operating wavelength under dynamic conditions. This work investigates the use of convolutional neural networks (CNNs) to estimate alignment errors directly from focal-plane images, providing the basis for a fast, data-driven coarse-alignment procedure intended to bring the subapertures into alignment conditions compatible with the subsequent cophasing. A supervised regression framework was developed using a custom CNN trained to model the nonlinear mapping between subaperture misalignments and focal-plane intensity distributions. Training and validation datasets were generated from high-fidelity optical simulations of the simplified SELF system. Gaussian-noise augmentation was used to assess robustness under realistic observing conditions. Several established CNN architectures were also evaluated for comparison. The custom CNN achieved root mean square error (RMSE) values below 2.6 μrad for tilt and 16 μm for piston across the evaluated mirror pairs and augmentation conditions. These residual errors were further evaluated against selected coarse-alignment tolerances to characterize the performance of the proposed approach. The proposed approach successfully estimated piston and tilt misalignments across all mirror pairs, demonstrating that focal-plane interference patterns can be effectively exploited for alignment estimation. The custom CNN provided a favorable balance between estimation performance, robustness, and computational efficiency, with inference times on the order of milliseconds, compared with several standard CNN architectures. A trade-off between nominal reconstruction performance and noise tolerance was identified, with Gaussian-noise augmentation improving robustness at low signal-to-noise ratios (S/N) while becoming less beneficial near noise-free conditions. These results demonstrate the feasibility of data-driven, focal-plane-based alignment estimation for distributed-aperture telescopes. The proposed framework, evaluated on a high-fidelity optical model, provides a foundation for computationally efficient coarse-alignment strategies toward the cophasing requirements of future high-resolution interferometric systems.",
+   "authors": [
+    "N. Arteaga-Marrero",
+    "J. Iborra-Luis",
+    "A. Padrón-Brito",
+    "J. Kuhn"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202662762",
+   "source": "Astronomy & Astrophysics",
+   "category": "系外行星观测",
+   "matched": [
+    "direct imaging"
+   ],
+   "summary_zh": "本研究采用卷积神经网络(CNN)从焦平面图像直接估计分布孔径望远镜的对齐误差,为小型系外生命探测器(SELF)的快速粗对齐提供了数据驱动的解决方案。通过在高保真光学仿真数据上训练自定义CNN模型,在倾斜误差和活塞误差上分别达到2.6 μrad和16 μm的均方根误差,并通过高斯噪声增强评估了鲁棒性。研究证明焦平面干涉条纹可有效用于对齐估计,为未来高分辨率干涉式系统的共相位调节奠定了基础。"
+  }
+ ],
  "2026-12-04": [
   {
    "id": "arxiv:2612.06296",
@@ -13649,6 +13744,5 @@
    ],
    "summary_zh": "本研究通过模拟行星际微陨石轨迹，调查了土星26.7°倾角导致的微陨石撞击季节性变化及其对土星主环的影响。结果表明，微陨石撞击在环平面南北两侧呈季节性重新分布，总撞击通量在一个轨道周期内变化约10%，撞击产生的喷出物总产率约为1.9-3.4×10⁷ kg/s，其中大于1 μm的喷出颗粒以89-113 kg/s的速率向内迁移进入土星大气。这些发现表明季节性微陨石轰击影响沉积尘埃的空间分布、喷出物产生和环-行星之间的物质交换，为土星环周围尘埃环境的未来观测提供了重要约束。"
   }
- ],
- "2026-10-05": []
+ ]
 }
