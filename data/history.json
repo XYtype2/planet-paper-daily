@@ -1,4 +1,65 @@
 {
+ "2026-12-12": [
+  {
+   "id": "doi:10.1051/0004-6361/202661299",
+   "title": "Sun-like stars show lowered X-ray activity together with over-rotation at beyond-solar ages",
+   "abstract": "The rotational spin-down of cool main-sequence stars governs their long-term magnetic evolution and can even influence the survival of the atmospheres of planets orbiting them. In recent years, a substructure in the age-rotation relationship of cool stars has been identified along both the stellar mass and age axes, and shows deviations from the historical Skumanich law. A weakened magnetic braking regime and a collapse of the magnetic dynamo have been proposed as possible reasons for this deviation. Our aim is to investigate the magnetic activity as a function of stellar rotation for Sun-like stars older than the Sun. Since magnetic activity is expected to be the physical root cause of the stellar spin-down in this mass regime, namely via the magnetic braking process mediated through stellar winds, changes in spin-down should correspond to unusual activity behavior. We selected a sample of old Sun-like stars in the solar neighborhood with asteroseismic age estimates and measured rotation periods, which sit in the suspected weakened magnetic braking regime. We present an analysis of their magnetic activity using deep X-ray observations from . We determine X-ray luminosities and infer coronal temperatures from the data and put them into context with the observed rotational behavior. XMM-Newton We observe that sample stars less massive than the Sun (late-G and early-K) agree well with the established rotation-activity relationship, while early-G and late-F stars with masses above solar tend to be unusually X-ray dim for their rotation period. The X-ray dim part of the sample contains the stars that are rotating faster than same-color stars in the solar-age open cluster M67, despite being older than M67. Those stars are characterized by either low metallicity ( Fe/H ≈ -0.2,dex compared to solar) or by a mix of low coronal temperatures ($< 1.5$,million K) and very low X-ray surface fluxes (łesssim 10^4,erg,s-1,cm^-2). We conclude that there is sufficient dynamo activity for coronal emission in the sample stars, since we successfully detect the majority of them in our X-ray observations. We argue that stars with extremely low coronal temperature and/or low X-ray flux through the stellar surface may produce an inefficient spin-down through hampered angular momentum shedding. If this is indeed the cause for their over-rotation, the onset age of this effect would need to be at an age of approximately 3 Gyr. In contrast, stars that are metal poor may be afflicted by less efficient convection and shorter convective turnover times than stars of the same mass with solar metallicity, making them effectively behave like hotter stars in their spin-down behavior, which provides a different explanation for their faster rotation. However, the behavior of the part of our sample with solar or mildly super-solar metallicity is at odds with studies of stars in the open cluster M67 with a cluster age of Gyr, which do not show a faster-rotating population of Sun-like stars. To understand the rotational evolution of our Sun and solar analog stars, the discrepancies with old open clusters need to be studied further.",
+   "authors": [
+    "K. Poppenhaeger",
+    "N. Ilić",
+    "J. van Saders",
+    "J. D. Alvarado-Gómez",
+    "F. Anders",
+    "M. M. Jardine",
+    "A. Warmuth",
+    "E. M. Amazo-Gómez",
+    "S. A. Barnes"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202661299",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere"
+   ],
+   "summary_zh": "本研究通过XMM-Newton X射线观测调查了年龄超过太阳的类太阳星的磁活动与自转的关系，以解释这些恒星偏离Skumanich自转减速律的原因。研究发现超太阳质量的早G型和晚F型星表现出异常低的X射线亮度，尽管它们比M67星团年长但自转速度更快，这种现象可能由极低的日冕温度导致的低效角动量脱落、或低金属丰度引起的对流效率降低所造成。结果表明磁制动效率的变化及其与金属丰度的关系是导致老年类太阳星超自转的关键因素，但与M67星团的观测差异需进一步研究以理解太阳自转演化机制。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202663936",
+   "title": "Revisiting the inner disk of DI Cha A with VLTI/MATISSE: The inner gap and hot dust distribution",
+   "abstract": "Context. Infrared interferometry provides unique access to the innermost astronomical unit scales of protoplanetary disks, where terrestrial planet formation is expected to occur. Previous infrared interferometric observations of the young K0-type star DI Cha A with the Very Large Telescope Interferometer (VLTI) suggested a radially structured disk with a compact hot inner dust component separated from the outer disk by a gap several au wide. Aims. We aim to refine the inner disk structure of DI Cha A using new multiwavelength L-, M-, and N-band interferometric observations obtained with the Multi AperTure mid-Infrared SpectroScopic Experiment (MATISSE) at the VLTI, test the robustness of the previously proposed gapped disk structure, and better constrain the geometry of the hot inner dust component. Methods. Based on our previous radiative transfer model, we refined the disk geometry and dust properties with RADMC-3D. Synthetic interferometric observables and spectral energy distributions were calculated and compared with the observations. We also interpreted the observed visibilities using a simple geometric approximation. Results. The new MATISSE observations confirm the previously inferred two-component disk structure. The positions of the N-band visibility minima indicate a characteristic radius of approximately 2--3 au for the extended emission. The refined model places the inner dust component between approximately 0.19 and 0.25 au and the inner edge of the outer disk at approximately 2.4 au. In contrast to the previous model, the hot inner component can be reproduced with a disk-like geometry, characterised by a scale height of H = 0.05 au at its inner radius, without requiring the extreme vertical extension previously inferred. The model simultaneously reproduces the main characteristics of the L-, M-, and N-band visibilities as well as the infrared spectral energy distribution. Conclusions. The new MATISSE observations strengthen the evidence of a radially structured, gapped dust disk around DI Cha A and demonstrate that its hot inner dust component can be reproduced with a substantially less vertically extended geometry than in the previous model. While the origin of the gap remains uncertain, its large radial extent suggests that a system of multiple planets, rather than a single embedded planet, may be responsible for its formation.",
+   "authors": [
+    "T. Juhász",
+    "J. Varga",
+    "P. Ábrahám",
+    "Á. Kóspál",
+    "F. Lykou",
+    "A. Moór",
+    "F. Cruz-Sáenz de Miera",
+    "J.-C. Augereau",
+    "R. van Boekel",
+    "P. A. Boley",
+    "P. Cruzalèbes",
+    "W. C. Danchi",
+    "Th. Henning",
+    "M. Hogerheijde",
+    "B. Lopez",
+    "A. Matter",
+    "E. Pantin",
+    "L. B. F. M. Waters",
+    "G. Weigelt",
+    "S. Wolf",
+    "G. Yoffe"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202663936",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planet formation",
+    "protoplanetary disk"
+   ],
+   "summary_zh": "本研究利用VLTI/MATISSE多波段中红外干涉测量对年轻K型星DI Cha A的内盘结构进行了refined分析,基于RADMC-3D辐射转移模型构建了合成干涉和谱能分布观测。研究确认了该系统存在由~2.4 au宽间隙分离的两层盘结构,其中内热尘埃分量位于0.19-0.25 au处,具有较小的垂直厚度(H=0.05 au),而非前期研究推断的极端垂直延伸。这一大间隙结构的观测证据表明,多行星系统而非单行星可能是形成该间隙的主要机制,为陆地行星形成区域的行星迁移和动力学进化研究提供了重要约束。"
+  }
+ ],
  "2026-12-11": [
   {
    "id": "arxiv:2612.17332",
@@ -14812,6 +14873,5 @@
    ],
    "summary_zh": "本研究通过分离碰撞的压缩和分离两个阶段，建立了原行星盘尘埃团块碰撞粘着概率的半解析模型，其中压缩阶段采用弹塑性接触模型，分离阶段采用随机键网络断裂统计描述。模型预测较大的团块更容易反弹，因为其接触区域更可能包含弱键，与数值模拟结果相符。将校准后的模型应用于ALMA观测推断的原行星盘团块，发现预测的反弹势垒与观测的尺度-碰撞速度范围相符，为原行星盘尘埃团块碰撞演化提供了有力的理论框架。"
   }
- ],
- "2026-10-12": []
+ ]
 }
