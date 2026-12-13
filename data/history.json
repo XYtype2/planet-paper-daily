@@ -1,4 +1,34 @@
 {
+ "2026-12-13": [
+  {
+   "id": "doi:10.1051/0004-6361/202660111",
+   "title": "Constraining the planet formation environment through planet population synthesis. I. Comparing different evolutionary models of viscous disk evolution",
+   "abstract": "Planet population synthesis models aim to reproduce the observed population of planets, but are challenged in capturing its full diversity. We investigate the impact and key signatures of the adopted evolutionary disc models on the planet populations they produce. We adopted two viscosity-driven disc models characterised by (i) a steady accreting flow, where the disc accretion flow is constant in radius but changes with time and where gas and dust drift at the same rate, and (ii) a non-steady accretion flow that also varies with time but where gas and dust drift due to their own mutual interactions. In our planet formation model, planets form first through pebble accretion and then by gas accretion while migrating through type I and II migration, respectively. We compared the growth and migration tracks and migration versus distribution of the planets produced with the two models. Non-steady discs develop enhancements that boost pebble accretion, resulting in different final planet masses and locations compared to steady models, where enhancements are absent. The core masses increase with the initial location of the planetary seeds in steady discs, but this trend is broken by seeds forming in non-steady discs. As a consequence, the latter form gas giants with similar core masses, but different formation histories. At the same time, non-steady discs are less capable of forming planets within 10-600 than steady models. Within the framework of pebble accretion, the adopted disc evolutionary models have a strong effect on the emerging planet population and imprint specific signatures on the final population of planets, especially in the gas giant population. The properties of the planets formed in non-steady discs cover regions in the parameter space that are different from those of steady models. We conclude that a single disc model is insufficient to reproduce the complete observed population of planets and that the disc-model-induced signatures should be taken into account in population synthesis models.",
+   "authors": [
+    "S. Ledda",
+    "D. Turrini",
+    "E. Schisano",
+    "D. Polychroni",
+    "S. Molinari",
+    "E. Pacetti",
+    "R. S. Klessen",
+    "L. Testi",
+    "U. Lebreuilly",
+    "E. Fiorellino"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202660111",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planet formation",
+    "disk evolution",
+    "disc evolution",
+    "population synthesis",
+    "pebble accretion"
+   ],
+   "summary_zh": "本研究通过行星群体合成模型，比较了稳定和非稳定粘性盘演化模型对行星形成的影响。两种盘模型产生了不同的行星质量分布和轨道位置，其中非稳定盘通过增强小行星吸积促进了行星核质量增长，但在10-600AU范围内的行星形成能力较弱。研究表明单一盘模型无法再现观测到的完整行星族群，需要在群体合成中考虑盘模型引入的特征签征。"
+  }
+ ],
  "2026-12-12": [
   {
    "id": "doi:10.1051/0004-6361/202661299",
@@ -14834,44 +14864,6 @@
     "planet-planet scattering"
    ],
    "summary_zh": "本研究通过引入与架构无关的度量方法，对四个独立样本中的多行星系统进行统一分析，揭示了已知行星系统架构的二分法：低质量系族主要围绕亚日-太阳质量恒星，呈紧密堆积构型，动力学激发程度与太阳系相当；高质量系族形成于金属丰富环境中的太阳-超太阳质量恒星周围，具有高度引力紧凑的构型和阶数更高的动力学激发，反映了全球不稳定性和行星散射等剧烈演化过程。研究表明行星系统的架构由形成过程和主星性质共同决定，这些痕迹在后形成的动力学演化中得以保留。"
-  }
- ],
- "2026-10-13": [
-  {
-   "id": "doi:10.3847/1538-4357/aea6b2",
-   "title": "TSD: An Inverse Problem Approach for Recovering the Exoplanetary Atmosphere Transmission Spectrum from High-resolution Spectroscopy",
-   "abstract": "Abstract Our ability to observe, detect, and characterize exoplanetary atmospheres has grown by leaps and bounds over the last 20 yr, aided largely by developments in astronomical instrumentation, improvements in data analysis techniques, and an increase in the sophistication and availability of spectroscopic models. Over this time, detections have been made for a number of important molecular species across a range of wavelengths and spectral resolutions. Ground-based observations at high resolution are particularly valuable due to the high contrast achievable between the stellar spectral continuum and the cores of resolved exoplanet absorption features. However, recovering such features without relying on a theoretical or empirical model of the exoplanet atmosphere remains a major hurdle in data analysis, with traditional methods being limited by both the choice of algorithm used to remove the nonexoplanetary components of the signal, as well as the accuracy of model template spectra used for cross-correlation. Here we present a new algorithm Transmission Spectroscopy Decomposition (TSD) formulated as an inverse problem that reconstructs the planetary transmission spectrum without recourse to an exoplanet-atmosphere template, minimizing the number of assumed and theoretically modelled components. Instead of cross-correlation with precomputed template exoplanet spectra, we rely on high spectral resolution and instrument stability to distinguish between the stellar, exoplanetary, and telluric components and velocity frames in the sequence of absorption spectra taken during multiple transits. We demonstrate the performance of our new method using both simulated and real K -band observations from ESO’s VLT/CRIRES+ instrument and present results obtained from two transits of the highly inflated super-Neptune WASP-107 b, which orbits a nearby K7V star.",
-   "authors": [
-    "Nikolai Piskunov",
-    "Adam D. Rains",
-    "Linn Boldt-Christmas"
-   ],
-   "link": "https://doi.org/10.3847/1538-4357/aea6b2",
-   "source": "The Astrophysical Journal",
-   "category": "行星大气",
-   "matched": [
-    "atmosphere",
-    "transmission spectr"
-   ],
-   "summary_zh": "本研究提出了一种名为传输光谱分解(TSD)的反演算法，能够从高分辨率地基光谱中恢复系外行星大气传输光谱，无需依赖预先计算的大气模板光谱，而是利用高光谱分辨率和仪器稳定性来区分恒星、行星和地球大气成分。通过对VLT/CRIRES+多个凌星观测的模拟和实际K波段数据的应用验证，该方法成功重建了超海王星型系外行星WASP-107b的传输光谱特征，为行星大气组成的模型无关检测提供了新途径。"
-  },
-  {
-   "id": "doi:10.3847/1538-4357/aea78b",
-   "title": "A Semianalytic Model of the Bouncing Barrier for Protoplanetary Dust Aggregates",
-   "abstract": "Abstract Collisional bouncing limits the growth of dust aggregates in protoplanetary disks, but its dependence on aggregate size, collision velocity, and filling factor remains poorly understood. Here we develop a semianalytic model for the sticking probability of colliding dust aggregates. We divide each aggregate collision into two phases: a compression phase and a separation phase. The compression phase is described with an elastoplastic contact model, which determines the maximum contact radius and repulsive energy after compression. The separation phase is treated as fracture of a stochastic network of interparticle bonds, whose fracture energy is evaluated using weakest-link statistics. The model naturally predicts that larger aggregates bounce more readily because larger contact regions are more likely to contain weak bonds. Comparison with distinct element method simulations shows that the model reproduces the simulated sticking–bouncing boundary. Furthermore, applying the calibrated model to moderately porous aggregates inferred from Atacama Large Millimeter/submillimeter Array observations of protoplanetary disks, we find that the predicted bouncing barrier passes through the observationally inferred size–velocity range. Thus, our semianalytic model provides a useful framework for predicting the collisional evolution of protoplanetary dust aggregates.",
-   "authors": [
-    "Sota Arakawa",
-    "Haruto Oshiro",
-    "Yuki Yoshida",
-    "Kiwamu Yoshii"
-   ],
-   "link": "https://doi.org/10.3847/1538-4357/aea78b",
-   "source": "The Astrophysical Journal",
-   "category": "行星形成与盘演化",
-   "matched": [
-    "protoplanetary disk"
-   ],
-   "summary_zh": "本研究通过分离碰撞的压缩和分离两个阶段，建立了原行星盘尘埃团块碰撞粘着概率的半解析模型，其中压缩阶段采用弹塑性接触模型，分离阶段采用随机键网络断裂统计描述。模型预测较大的团块更容易反弹，因为其接触区域更可能包含弱键，与数值模拟结果相符。将校准后的模型应用于ALMA观测推断的原行星盘团块，发现预测的反弹势垒与观测的尺度-碰撞速度范围相符，为原行星盘尘埃团块碰撞演化提供了有力的理论框架。"
   }
  ]
 }
