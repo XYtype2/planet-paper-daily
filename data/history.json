@@ -1,4 +1,93 @@
 {
+ "2026-12-14": [
+  {
+   "id": "doi:10.3847/1538-4357/aebe31",
+   "title": "Expanding the Volatile Abundance Inventory for High-priority K Dwarf JWST Exoplanet Systems",
+   "abstract": "Abstract There are exceedingly few chemical abundance measurements available in the literature for K dwarf stars, especially for those with T eff < 4700 K due to an incompatibility of traditional analyses with their molecular-line-ridden optical spectra. To address the need for K dwarf abundance constraints, we present an elemental ([C/H], [O/H]) and isotopic ( 12 C/ 13 C, 16 O/ 18 O) abundance analysis for six K dwarf exoplanet host stars: K2-141, NGTS-10, WASP-43, WASP-69, WASP-80, and HATS-72. Each system hosts an exoplanet targeted by JWST characterization efforts, making host star abundances especially critical as baseline references. Using MARCS model atmospheres, the TurboSpectrum spectral synthesis code, and near-infrared (NIR) Immersion GRating INfrared Spectrometer (IGRINS) spectra, we derive novel [C/H] and [O/H] abundance ratios for these high-priority K dwarf host stars. We further investigate prospects for determining 12 C/ 13 C and 16 O/ 18 O ratios using 13 C 16 O and 12 C 18 O lines from the 2.3 μ m CO bandhead. The observed spectra are too noisy to measure 16 O/ 18 O ratios for the sample, but we do find subsolar 12 C/ 13 C ratios for five out of six targets. We also derive uniform gyrochronological ages for each host star to compare with Galactic chemical evolution models and identify underlying abundance-age trends. NIR H+K-band spectroscopy provides an alternative to optical, atomic line-derived carbon and oxygen abundances for cool dwarf stars. The growing catalog of precise host star elemental and isotopic abundances complements ongoing observations of their companions and provides a baseline for understanding their chemical composition, origin, and evolution.",
+   "authors": [
+    "David R. Coria",
+    "Neda Hejazi",
+    "Ian J. M. Crossfield",
+    "Ismael Mireles",
+    "Casey L. Brinkman",
+    "Jared R. Kolecki",
+    "Emilio Marfil",
+    "Thomas Nordlander",
+    "Lauren M. Weiss",
+    "Diana Dragomir"
+   ],
+   "link": "https://doi.org/10.3847/1538-4357/aebe31",
+   "source": "The Astrophysical Journal",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere"
+   ],
+   "summary_zh": "本研究通过近红外IGRINS光谱和谱线合成方法，获得了六颗高优先级K矮星系外行星宿主星的碳、氧丰度及其同位素比值([C/H]、[O/H]、¹²C/¹³C、¹⁶O/¹⁸O)，这些系统均是JWST表征观测的目标。研究发现五颗恒星的¹²C/¹³C比值低于太阳值，并通过测定恒星自转年龄与银河化学演化模型对比，揭示了丰度与年龄的关联趋势。该工作为JWST系外行星大气成分研究提供了必要的宿主星化学基准，为行星的起源和演化研究铺垫了基础。"
+  },
+  {
+   "id": "doi:10.3847/1538-4357/aebbb7",
+   "title": "Disentangling the Fate of Solar Energetic Particles within the Martian System from Space to the Surface during the 2022 February 15 Space Weather Event",
+   "abstract": "Abstract The 2022 February 15 solar energetic particle (SEP) event was a proton-rich event that penetrated the Martian atmosphere and reached the surface, producing a significant ground-level radiation enhancement and auroral emissions. Surprisingly, despite its intensity, the event caused minimal radio signal attenuation, as observed by two active radars. Contrary to expectations based on similar events in the past, there were no strong ionospheric disturbances, although there was significant aurorae intensification. This study presents the most comprehensive analysis to date of the fate of the energetic particles that impacted Mars, integrating multialtitude atmospheric characterization, solar energy dissipation modeling, and coordinated observations from ten spacecraft, alongside a numerical ionospheric simulation. We show that the event was dominated by highly energetic particles capable of reaching the surface, while fluxes of energetic particles that are most effective at generating dense lower-ionospheric absorption layers were comparatively weak. Key findings include (i) the identification of water vapor as a plausible mechanism for influencing the altitude of energy deposition, (ii) observations consistent with possible regional shielding effects from crustal magnetic fields in the southern hemisphere, and (iii) evidence for different mechanisms producing SEP aurora and high-frequency radio absorption in Mars’ ionosphere. These results offer new insights into the coupling between Mars’ atmosphere and space environment, with direct implications for future space weather forecasting at Mars. This work underscores the vital importance of simultaneous, system-wide observations for understanding solar particle interactions with planetary environments and establishes a foundation for future studies supporting robotic and human exploration of Mars.",
+   "authors": [
+    "Beatriz Sánchez-Cano",
+    "Christina O. Lee",
+    "Leng Ying Khoo",
+    "Yuki Nakamura",
+    "Erika Palmerio",
+    "Laura Rodríguez-García",
+    "Olivier Witasse",
+    "Paul Withers",
+    "Robert F. Wimmer-Schweingruber",
+    "Yuming Wang",
+    "Naoki Terada",
+    "Chenglong Shen",
+    "Jordanka Semkova",
+    "Nick Schneider",
+    "Baiqu Pu",
+    "Marco Pinto",
+    "Sungmin Pak",
+    "Hiromu Nakagawa",
+    "Majd Mayyasi",
+    "David J. McComas",
+    "Jijie Ma",
+    "Robert Lillis",
+    "Wenya Li",
+    "Mark Lester",
+    "François Leblanc",
+    "David Lario",
+    "Linggao Kong",
+    "Simon R. G. Joyce",
+    "Sonal Jain",
+    "Alessandro Ippolito",
+    "Greg Holsclaw",
+    "Mats Holmstrom",
+    "Yuki Harada",
+    "Caitlin J. R. Hanna",
+    "Jingnan Guo",
+    "Yoshifumi Futaana",
+    "Christopher M. Fowler",
+    "Marianna Felici",
+    "Jared Espley",
+    "Caroline Emery",
+    "Bent Ehresmann",
+    "Gina DiBraccio",
+    "Justin Deighan",
+    "Christina Cohen",
+    "Yutian Chi",
+    "Jay Cessna",
+    "Marco Cartacci",
+    "Bruce Campbell"
+   ],
+   "link": "https://doi.org/10.3847/1538-4357/aebbb7",
+   "source": "The Astrophysical Journal",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "atmospheric"
+   ],
+   "summary_zh": "本研究综合分析了2022年2月15日太阳能粒子事件对火星大气和电离层的影响,整合了十颗卫星的协调观测、大气特征分析和电离层数值模拟。研究发现该事件由高能质子主导并可到达表面,但产生电离层吸收的中等能量粒子相对较弱,揭示了水汽、地壳磁场屏蔽和极光发射等多种关键机制在能量沉积和粒子耦合中的不同作用。这些结果为火星空间天气预报和行星大气-空间环境相互作用研究奠定了基础。"
+  }
+ ],
  "2026-12-13": [
   {
    "id": "doi:10.1051/0004-6361/202660111",
@@ -14645,225 +14734,6 @@
     "atmospheric"
    ],
    "summary_zh": "本研究通过扩展Kompot模型建立了泰坦上层大气的一维自洽流体动力学-热力学-光化学耦合模型,模拟了恒星XUV和红外辐射驱动的大气加热冷却、光化学反应和Jeans逃逸过程。模型成功复现了泰坦上层大气的温度结构、N₂和CH₄等主要物种的密度分布,以及HCN等微量物种的丰度,与卡西尼-惠更斯号观测结果基本一致。研究表明即使在早期太阳XUV辐射环境下,泰坦也不存在显著的CH₄热逃逸,为理解系外行星上层大气的光化学和逃逸过程提供了重要参考。"
-  }
- ],
- "2026-10-14": [
-  {
-   "id": "doi:10.3847/1538-4357/aea090",
-   "title": "The Lazuli Space Observatory: Architecture and Capabilities",
-   "abstract": "Abstract The Lazuli Space Observatory is a 3 m aperture astronomical facility designed for rapid-response observations and precision astrophysics across visible to near-IR wavelengths (400–1700 nm bandpass). An off-axis, freeform telescope delivers diffraction-limited image quality (Strehl >0.8 at 633 nm) to three instruments across a wide, flat focal plane. The three instruments provide complementary capabilities; the Wide-field Context Camera (WCC) delivers multiband imaging over a 35 ′ × 12 ′ footprint with high-cadence photometry; the Integral-field Spectrograph (IFS) provides continuous 400–1700 nm spectroscopy at R ∼ 100–500 for stable spectrophotometry; and the ExtraSolar Coronagraph (ESC) enables high-contrast imaging expected to reach raw contrasts of 10 −8 and postprocessed contrasts approaching 10 −9 . Operating from a 3:1 lunar-resonant orbit, Lazuli will respond to targets of opportunity in under four hours—a programmatic requirement designed to enable routine temporal responsiveness that is unprecedented for a space telescope of this size. Lazuli’s technical capabilities are shaped around three broad science areas: (1) time-domain and multimessenger astronomy, (2) stars and planets, and (3) cosmology. These capabilities enable a potent mix of science spanning gravitational-wave counterpart characterization, fast-evolving transients, Type Ia supernova cosmology, high-contrast exoplanet imaging, and spectroscopy of exoplanet atmospheres. While these areas guide the observatory design, Lazuli is conceived as a general-purpose facility with open time for the global community. We describe the observatory architecture and capabilities in the preliminary design phase, with science operations anticipated following a rapid development cycle from concept to launch; quoted performance specifications reflect current design requirements and modeling predictions, pending on-orbit verification.",
-   "authors": [
-    "Arpita Roy",
-    "Stuart Feldman",
-    "Peter Klupar",
-    "John DiPalma",
-    "Saul Perlmutter",
-    "Ewan S. Douglas",
-    "Greg Aldering",
-    "Gabor Furesz",
-    "Patrick Ingraham",
-    "Gudmundur Stefansson",
-    "Douglas Kelly",
-    "Fan Yang Yang",
-    "Thomas Wevers",
-    "Nicole Arulanantham",
-    "James Lasker",
-    "Mickael Rigault",
-    "Everett Schlawin",
-    "Sander R. Zandbergen",
-    "S. Pete Worden",
-    "Ramya Anche",
-    "Heejoo Choi",
-    "Ian J. M. Crossfield",
-    "Kevin Derby",
-    "Jerry Edelstein",
-    "Mike Eiklenborg",
-    "Suvi Gezari",
-    "Paul Giuliano",
-    "Justin Hom",
-    "Taylor J. Hoyt",
-    "Hyukmo Kang",
-    "Daewook Kim",
-    "Keerthi Kunnumkai",
-    "Leander Lacroix",
-    "Jared R. Males",
-    "Thomas J. Maccarone",
-    "Kian Milani",
-    "Timothy N Miller",
-    "Kelsey Lynn Miller",
-    "Pierre Nicolas",
-    "Antonella Palmese",
-    "Jason Pero",
-    "Laurent Pueyo",
-    "Stephanie Rinaldi",
-    "David J. Sand",
-    "Christian Schneider",
-    "Sanchit Sabhlok",
-    "Arfon Smith",
-    "Irina I. Stefan",
-    "Saraswathi Kalyani Subramanian",
-    "Kyle Van Gorkom",
-    "Andre F. Wong",
-    "Jaegun Yoo",
-    "Md Abdullah Al Zaman"
-   ],
-   "link": "https://doi.org/10.3847/1538-4357/aea090",
-   "source": "The Astrophysical Journal",
-   "category": "行星大气",
-   "matched": [
-    "atmosphere"
-   ],
-   "summary_zh": "Lazuli空间天文台是一个3米口径的空间观测设施,搭载宽视场相机、积分视场光谱仪和高对比日冕仪三个互补仪器,从月球3:1共振轨道运行,能在4小时内响应目标观测,在400-1700nm波段实现衍射极限成像和高对比成像能力。该望远镜主要针对时域多信使天文学、恒星与行星系统和宇宙学三大科学目标设计,特别适合系外行星高对比成像、系外行星大气光谱和系外行星快速表征观测。本文介绍了Lazuli望远镜的初步设计阶段的观测架构和性能指标,为后续在轨验证奠定了基础。"
-  },
-  {
-   "id": "doi:10.3847/1538-4357/aea297",
-   "title": "Stage-dependent Superhump Waveform Evolution and Nonstationary Positive-superhump Timing in the Near-period-gap Dwarf Nova YZ Cancri",
-   "abstract": "Abstract We present a photometric and timing study of the near-period-gap SU UMa-type dwarf nova YZ Cancri, based on nearly continuous Transiting Exoplanet Survey Satellite (TESS) photometry and long-baseline ground-based observations. Our main observational result is that the positive-superhump (SH) waveform follows a repeatable, stage-dependent sequence during superoutbursts (SOs). In the two well-covered TESS SOs, and consistently in the long-baseline ground-based SO sample, the plateau waveform evolves from an early sawtooth profile (ST), through a double-humped profile with unequal maxima (DHd), to a more symmetric double-humped profile with nearly similar maxima (DHs). The global and time-resolved Lomb–Scargle periodograms show that power near the positive-SH timescale and its harmonics is concentrated during SOs, whereas quiescent and normal-outburst intervals lack a comparably persistent SH-band signal. The dense TESS maxima–minima timing sequence shows different clock stability in different waveform stages: precursor modulations have slightly longer local periods, the middle-to-late DHs plateau is the most regular timing interval, and the postplateau evolution is affected by phase switching and possible secondary/late-SH contamination. The TESS data also reveal profile-clock coupling, with SH amplitude and rise/decay durations evolving together with the timing residuals. As a secondary timing constraint, we obtain a common TESS-timing-based mean positive-SH period of P sh ′ = 0.09043 ( 27 ) day, corresponding to an SH excess of 4.03(31)% and an approximate mass ratio of q = 0.175(11). The repeatable ST–DHd–DHs sequence makes YZ Cnc a useful system near the lower edge of the period gap and may trace the growth, redistribution, stabilization, and decay of the light source associated with an eccentric, precessing accretion disk during SOs.",
-   "authors": [
-    "Zhibin Dai",
-    "Xuefei Chen",
-    "Zhanwen Han"
-   ],
-   "link": "https://doi.org/10.3847/1538-4357/aea297",
-   "source": "The Astrophysical Journal",
-   "category": "系外行星观测",
-   "matched": [
-    "transiting exoplanet"
-   ],
-   "summary_zh": "本研究基于TESS连续测光和地面长期观测数据,系统研究了近周期间隙矮新星YZ Cancri的正超晕现象及其演化规律。通过Lomb-Scargle周期分析和精密时间分析发现,正超晕波形在超爆发过程中遵循可重复的阶段相关演化序列(锯齿形→不对称双峰→对称双峰),不同阶段的时间稳定性和振幅与上升/衰减时间存在耦合关系。研究测得的超晕周期P_sh'=0.09043天对应的质量比q≈0.175,表明该系统偏心前动盘的生长、重新分布、稳定化和衰减过程可能驱动了观测到的波形演化,为理解超爆发机制提供了重要约束。"
-  },
-  {
-   "id": "doi:10.3847/2041-8213/aeaf59",
-   "title": "Quantitative Links between Formation and Atmospheric Composition for Giant Planets",
-   "abstract": "Abstract Precise atmospheric abundances of giant exoplanets are becoming increasingly prevalent, and there is a need to systematically convert these measurements into metrics that inform us about the planets’ accretion history. We present a quantitative framework for relating atmospheric composition to the accretion of metals and primordial gas. This includes (i) new relations that simplify and generalize the connection between atmospheric metallicity and metal mass fraction, (ii) methods for inferring the source of the metals and quantifying the quantity of metals accreted via different sources, and (iii) relating the derived quantities to expectations from formation models. We also derive a new estimate of the minimum disk mass needed to form a planetary system based on the amount of excess metals accreted by a planet, assuming that this excess originates from the drift and evaporation of pebbles at condensation fronts. This Letter is accompanied by an open-source code that implements the methods presented herein.",
-   "authors": [
-    "Yayaati Chachan",
-    "Ruth Murray-Clay",
-    "Jonathan J. Fortney"
-   ],
-   "link": "https://doi.org/10.3847/2041-8213/aeaf59",
-   "source": "The Astrophysical Journal Letters",
-   "category": "行星大气",
-   "matched": [
-    "atmospheric"
-   ],
-   "summary_zh": "本研究建立了一个定量框架,将巨行星大气成分与其吸积历史相关联,通过发展大气金属丰度与金属质量分数的通用关系、推断金属来源并量化不同来源的吸积质量、以及与行星形成模型预期的比较,系统地从精确的大气丰度测量反演行星的吸积过程。基于行星过量金属来自凝聚前沿卵石漂移和蒸发的假设,该研究还导出了形成行星系统所需最小原行星盘质量的新估计。该工作还提供了开源代码以供同行使用。"
-  },
-  {
-   "id": "doi:10.3847/1538-3881/aea56d",
-   "title": "On the Information Content of Ariel Transmission Spectra: Reassessing the Tier System",
-   "abstract": "Abstract The European Space Agency’s Ariel mission will conduct a survey of the atmospheric properties of exoplanets around bright stars. The mission is nominally divided into three tiers. The Tier 1 survey will consist of low-precision observations of ∼1000 planets, with a subset of these included in the higher-precision Tier 2 survey expected to be necessary for atmospheric characterization. Tier 3 will be repeated observations of a small number of benchmark planets. Though previous studies have assessed the ability of Ariel to uncover population-level trends, they have generally presupposed a given tier. Here we interrogate this assumption and assess the information content of Ariel transmission spectra as a function of tier for three benchmark planets: a hot-Saturn, warm-Neptune, and temperate sub-Neptune. We simulate a grid of Ariel transit spectra at different Tiers for each target and use retrievals to assess which chemical species are well constrained. We find that for giant planets like a hot-Saturn or warm-Neptune, Tier 1 quality observations are sufficient for ≲1.5 dex constraints on H 2 O and CO 2 , even in the presence of grey clouds—meaning important chemical insights are already obtainable in the Tier 1 survey. Moving to Tiers 2 and 3 results in an incremental increase in precision as well as other molecules becoming constrainable in certain scenarios (e.g., H 2 S, CO). Tier 1 observations are also sufficient to identify CH 4 in a temperate sub-Neptune, whereas observations with at least Tier 2 precision are necessary for CO 2 . The number of transits necessary to reach this observational S/N, however, may be prohibitive for the inclusion of temperate sub-Neptunes in even the Tier 1 survey.",
-   "authors": [
-    "Michael Radica",
-    "Nicolas B. Cowan",
-    "Ryan Cloutier",
-    "Leo Yang Wang"
-   ],
-   "link": "https://doi.org/10.3847/1538-3881/aea56d",
-   "source": "The Astronomical Journal",
-   "category": "行星大气",
-   "matched": [
-    "atmospheric",
-    "transmission spectr"
-   ],
-   "summary_zh": "本研究通过模拟和大气反演分析，评估了Ariel任务不同观测精度等级（Tier 1-3）对系外行星大气成分制约能力的信息含量。研究发现，对于热土星和温暖海王星等巨行星，Tier 1级别的低精度观测已足以对H₂O和CO₂获得≲1.5 dex的制约，而更高精度的Tier 2和Tier 3观测可逐步改进精度并约束其他分子；对于温度较低的亚海王星，识别CH₄仅需Tier 1精度，但探测CO₂则需至少Tier 2精度。该研究表明Ariel的Tier分级系统需要重新评估，因为Tier 1调查对巨行星大气特征化已具有显著科学价值，但温度亚海王星的观测需求可能过高。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202659648",
-   "title": "The occurrence rate of planets around subgiant stars from the TESS photometric survey",
-   "abstract": "Subgiant stars represent a critical phase in stellar evolution, offering an opportunity to investigate how planetary systems respond to the early stages of post-main-sequence expansion. Despite their importance, systematic occurrence-rate studies of this population remain sparse compared with those of main-sequence and red-giant hosts. In this paper, we present a uniform analysis of planet occurrence around a sample of 282,904 subgiant stars selected from the Data Release 3 (DR3) catalogue. We performed an independent re-analysis of Transiting Exoplanet Survey Satellite (TESS) light curves for transit-signal detection and refinement, followed by multi-stage vetting including a visual inspection and statistical false-positive assessment. We quantified the detection sensitivity of the survey through injection-and-recovery experiments, with 565,808 synthetic transit signals injected across the stellar sample. Over the period range of 1--10 days and the planet-radius range for which the detection completeness is well characterised, we measure a completeness-corrected planet occurrence rate of 0.644^ Gaia +0.048 _ -0.041 %. The occurrence rate is strongly dependent on planet radius, with the highest occurrence contributed by planets in the 1--4,R_⊕ range and a secondary enhancement at 12--15,R_⊕. These results provide a demographic baseline for studying the population of close-in planets around stars undergoing early post-main-sequence evolution.",
-   "authors": [
-    "A. Dutta",
-    "P. Chaturvedi"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202659648",
-   "source": "Astronomy & Astrophysics",
-   "category": "系外行星观测",
-   "matched": [
-    "transiting exoplanet",
-    "occurrence rate"
-   ],
-   "summary_zh": "本研究利用TESS光度测量数据系统地分析了282,904颗类巨星周围的行星发生率,通过对TESS光变曲线进行独立重新分析、多阶段排查和注入恢复实验来量化探测灵敏度。研究发现在1-10天周期和经过充分表征的行星半径范围内,类巨星周围的行星发生率为0.644%,且发生率随行星半径强烈依赖,主要集中在1-4地球半径和12-15地球半径两个范围。这些结果为研究早期后主序演化阶段恒星周围近日行星的群体性质提供了重要的人口学基准。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202662720",
-   "title": "The Fast and Fourier: Using neural operators to speed up radiative modeling of protoplanetary disks",
-   "abstract": "Edge-on protoplanetary disks provide a spatially resolved view of the vertical distribution of icy planetary building blocks, but inferring their relative abundances requires radiative-transfer (RT) modeling with multiple anisotropic scattering. Each such model costs 10^1-10^3 CPU hours, which precludes principled Bayesian inference and homogeneous, population-scale analyses. We develop and validate a fast and reusable surrogate for Bayesian inference with ice-bearing edge-on disk models. We trained a Fourier neural operator on a grid of spectra. The network maps disk parameters and analytic physical input fields to the spectrum, using mixed-resolution spectra. We used the surrogate in an explicit-likelihood nested sampler. Then we validated it on held-out simulations and synthetic recovery tests with Test of Accuracy with Random Points (TARP) coverage tests. Finally, we used it to retrieve the disk structure and ice abundances of ESO-Hα 569 from its spectral energy distribution (SED). RADMC-3D The surrogate successfully reproduces the spectra with a median error of fwdPerSpecQFifty%. We recover synthetic parameters without detectable bias and with nominal coverage. For ESO-Hα 569, the posterior favors a massive (M_ RADMC-3D ̊m gas = nearly edge-on (i= . Its ice abundances and cavity size remain weakly constrained by broadband data alone. The marginal spectrum-evaluation speed-up is approximately 10^9--10^10. disk consistent with the image-plus-SED model of wolff2017hubblespacetelescope Neural-operator emulation makes full posterior inference feasible within the adopted model and training prior. Scientifically important posterior points should still be checked with high-fidelity RT models. By dramatically decreasing the evaluation time, for the first time this approach enables homogeneous population studies of ices in disks, which can be capitalized on for new JWST surveys to map the range of compositions within planetary nurseries.",
-   "authors": [
-    "L. Welzel",
-    "M. K. McClure"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202662720",
-   "source": "Astronomy & Astrophysics",
-   "category": "行星形成与盘演化",
-   "matched": [
-    "protoplanetary disk"
-   ],
-   "summary_zh": "本研究通过训练傅里叶神经算子(Fourier neural operator)建立原行星盘辐射转移模型的快速代理,将谱能分布计算速度提升10^9-10^10倍,使得贝叶斯推断和群体规模分析成为可能。该代理在合成测试中表现良好且无偏差,并成功应用于ESO-Hα 569的盘结构和冰丰度反演,揭示其接近边缘的高质量气体盘与较弱约束的冰丰度分布。这一方法首次实现了对行星摇篮中冰成分多样性的均匀群体研究,为JWST巡天数据的系统分析提供了新工具。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202661417",
-   "title": "TESS flares and chromospheric variability in the Pleiades, the Hyades, and Praesepe",
-   "abstract": "Magnetic activity is a result of the interaction between rotation and dynamo processes in cool stars with outer convection zones. Since open cluster members share a common age, distance, and chemical composition, they provide an opportunity for studying the magnetic activity of cool stars in a controlled astrophysical context. We used photometric observations with a cadence of 120 s from the Transiting Exoplanet Survey Satellite (TESS) to study the flare activity of stars in three open clusters with different ages: the Pleiades (100,Myr), the Hyades (700,Myr), and Praesepe (700,Myr). We used the Ohio State Multi-Object Spectrograph (OSMOS) at MDM Observatory with the goal of identifying coronal mass ejections (CMEs) on stars in the Pleiades and Praesepe. We investigated the flaring characteristics of the cluster members using the TESS light curves: we identified the flares and then divided the dataset into different categories based on the effective temperature of the flaring stars and the amplitude of their light curves after flare removal. We calculated the flare energies and investigated the flare frequency distributions of each previously defined group. We studied the dynamic spectra of the Hα line and its environment for the stars of the Pleiades and Praesepe to search for an indication of CMEs. In order to quantify temporal variations in the line strength, we measured the Hα chromospheric activity indices for each spectrum. The power-law indices of the flare frequency distributions obtained in our analysis span the 1.8-2.8 range. We found the highest flare rates in the Pleiades for all investigated spectral types. Our results show that the flare rate of M dwarfs is similar in the Pleiades and the Hyades, while the flare rate for K-type stars in the Pleiades is higher by an order of magnitude. Our analysis reveals that the flare rate in M stars changes with their effective temperature: the rate is highest for T_ ̊m eff ∼3200-3300,K (which coincides with the transition between partially and fully convective stars), with a smooth decrease in flare rate toward cooler and hotter M dwarfs. We detected no CME signals in the OSMOS spectra, and we used this information to place an upper limit on the CME rate.",
-   "authors": [
-    "A. Görgei",
-    "K. Vida",
-    "B. Seli",
-    "K. Oláh",
-    "P. Sági",
-    "B. Schmercz",
-    "R. M. Roettenbacher",
-    "Zs. Kővári"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202661417",
-   "source": "Astronomy & Astrophysics",
-   "category": "系外行星观测",
-   "matched": [
-    "transiting exoplanet"
-   ],
-   "summary_zh": "本研究通过TESS高时间分辨率光度观测和OSMOS光谱观测,系统研究了昴星团、毛群星团和蜂巢星团三个不同年龄开星团中恒星的耀斑活动和色球变异性,揭示了磁活动与恒星自转和年龄的关系。研究发现耀斑频率分布的幂律指数在1.8-2.8范围内,昴星团显示最高的耀斑率,且K型星的耀斑率比毛群星团高一个数量级;M矮星的耀斑率在有效温度3200-3300K处达到最大值(部分对流和完全对流恒星的过渡区),向更冷和更热的恒星平稳递减。虽未在光谱中探测到日冕物质抛射信号,但研究建立了其发生率的上限。"
-  },
-  {
-   "id": "doi:10.1093/mnras/stag1941",
-   "title": "Assessment of the Mass Loss and Radius Change of 3I/ATLAS Based on Observed Production Rates",
-   "abstract": "Abstract Formed from the debris of planet formation, interstellar comets provide invaluable insights into the chemical compositions of planetary systems outside of our Solar System. Spectroscopic observations of 3I/ATLAS, the third interstellar object, reveal production of numerous volatiles and refractory species throughout its trajectory. In this paper we present a framework to calculate the change in radius of an object on an arbitrary trajectory at any point in its orbit, applicable to any small body experiencing mass loss. We next provide a comprehensive, machine readable table containing volatile and refractory production rates from all reported observations of 3I/ATLAS pre- and post-perihelion. Applying these equations to 3I/ATLAS, we calculate that it has lost ∼1.71–5.24 meters of its surface during its passage through the Solar System from gas alone, corresponding to ∼1010 kg and ∼0.40–1.25% of its initial mass. Considering dust-to-gas ratios from 1–4, we estimate surface erosion down to depths &gt;10 meters. We present these calculations as approximations and lower limits based on discontinuous observational data with varying methodology and instrumentation. Conservative and optimistic estimates were calculated over a range of heliocentric distances defined by the onset of activity in reported observations and the typical onset of sublimation distance for each species, respectively. The reported production rates combined with the change in radius calculation can be used to estimate subsurface locations of various species within the nucleus of 3I/ATLAS.",
-   "authors": [
-    "Tessa T Frincke",
-    "Darryl Z Seligman"
-   ],
-   "link": "https://doi.org/10.1093/mnras/stag1941",
-   "source": "Monthly Notices of the Royal Astronomical Society",
-   "category": "行星形成与盘演化",
-   "matched": [
-    "planet formation"
-   ],
-   "summary_zh": "本研究针对星际彗星3I/ATLAS在太阳系内的质量损失和半径变化，基于多波段分光观测的挥发性和难挥发物质的生产率数据，建立了适用于任意轨道上经历质量损失的小天体的半径变化计算框架。研究结果表明3I/ATLAS在近日点附近损失了约1.71-5.24米的表面层（气体贡献），相当于初始质量的0.40-1.25%，考虑尘气比后表面侵蚀深度可超过10米。该方法和数据可用于推断3I/ATLAS彗核内各物质成分的亚表面位置分布，为理解行星形成残骸的热化学演化提供约束。"
-  },
-  {
-   "id": "doi:10.1038/s41550-026-02990-8",
-   "title": "Two families of multi-planet systems with distinct architectures and stellar hosts",
-   "abstract": "Abstract The rapidly growing census of exoplanets now includes over a thousand multi-planet systems, revealing architectures that span more than four orders of magnitude in mass and five in orbital scale. Explaining the origin of this striking diversity remains a central challenge for planet formation theory, compounded by observational biases that limit access to Solar System-like regimes. Here we introduce architecture-agnostic metrics to uniformly analyse four independently defined samples of multi-planet systems, uncovering unifying patterns across their diversity. We identify a clear bimodality in system masses, dividing known architectures into two distinct families. The lower-mass family, predominantly hosted by subsolar-to-solar stars, exhibits tightly packed configurations with mass distributions consistent with the ‘peas-in-a-pod’ pattern and modal dynamical excitation comparable with that of the Solar System. By contrast, the high-mass family forms in metal-rich environments around solar-to-supersolar stars, displays gravitationally compact architectures and is an order of magnitude dynamically hotter than both the Solar System and the lower-mass counterparts. Their high level of dynamical excitation points to violent evolutionary pathways driven by global instabilities and planet–planet scattering. Together, these results show that the architectures of planetary systems are born from the combined influence of formation processes and host star properties. Signatures of these roots are preserved across the post-formation dynamical evolution that reshaped most known multi-planet systems.",
-   "authors": [
-    "Diego Turrini",
-    "Camilla Danielski",
-    "Danae Polychroni",
-    "Robert Przyłuski",
-    "Hans Rickman",
-    "Diego Bossini",
-    "J. M. Diederik Kruijssen",
-    "Angelo Zinzi",
-    "Simon Goodwin",
-    "Steven N. Longmore",
-    "Mélanie Chevance",
-    "Lise Ramambason"
-   ],
-   "link": "https://doi.org/10.1038/s41550-026-02990-8",
-   "source": "Nature Astronomy",
-   "category": "散射与动力学演化",
-   "matched": [
-    "planet-planet scattering"
-   ],
-   "summary_zh": "本研究通过引入与架构无关的度量方法，对四个独立样本中的多行星系统进行统一分析，揭示了已知行星系统架构的二分法：低质量系族主要围绕亚日-太阳质量恒星，呈紧密堆积构型，动力学激发程度与太阳系相当；高质量系族形成于金属丰富环境中的太阳-超太阳质量恒星周围，具有高度引力紧凑的构型和阶数更高的动力学激发，反映了全球不稳定性和行星散射等剧烈演化过程。研究表明行星系统的架构由形成过程和主星性质共同决定，这些痕迹在后形成的动力学演化中得以保留。"
   }
  ]
 }
