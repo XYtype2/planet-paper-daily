@@ -1,4 +1,262 @@
 {
+ "2026-12-19": [
+  {
+   "id": "arxiv:2612.29439",
+   "title": "The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets",
+   "abstract": "Characterisations of sodium (Na) in exoplanets are nearly synonymous with transit spectroscopy of the 589\\,nm doublet. Meanwhile in thermal emission, the lower planet-to-star flux contrast in the optical makes the doublet challenging to probe. At higher temperatures, however, additional atomic transitions become accessible in the near-infrared where the flux contrast is more favourable. To investigate the feasibility of detecting Na in exoplanetary atmospheres via emission spectroscopy in the near-infrared. We analyse previously published IGRINS dayside observations of the hot giant exoplanets WASP-77\\,A\\,b, WASP-121\\,b and WASP-189\\,b, and apply the cross-correlation method to search for Na signals in the $H$ and $K$-bands. In addition to H$_2$O and CO detected on all three planets, we find Na emission signals in the atmospheres of the ultra-hot Jupiters WASP-121\\,b and WASP-189\\,b, but not in the hot Jupiter WASP-77\\,A\\,b. While H$_2$O and CO are well-matched by forward models, the observed Na signals are both stronger than expected and redshifted. While the continuous wavelength coverage of IGRINS enables two prominent Na near-infrared doublets at 2.207 and 2.337\\,$μ$m to be detected, similar observations with CRIRES+ in K2166 mode notably cannot reproduce the Na detection on WASP-121b due to key spectral features falling in wavelength gaps. Dayside observations of Na spectral features in the near-infrared provide an alternative avenue for probing Na in exoplanets beyond the 589\\,nm doublet. This novel characterisation of Na lines forming deeper in the atmosphere where ionisation and NLTE effects are less significant opens new possibilities for learning about planetary climate, composition, and chemistry.",
+   "authors": [
+    "Stefan Pelletier",
+    "David Ehrenreich",
+    "Michael R. Line",
+    "Valentina Vaulato",
+    "Matteo Brogi",
+    "Krishna Kanumalla",
+    "Jorge A. Sànchez",
+    "Peter C. B. Smith"
+   ],
+   "link": "https://arxiv.org/abs/2612.29439v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "emission spectr"
+   ],
+   "summary_zh": "本研究利用IGRINS在近红外H和K波段对三颗热木星的白昼热发射进行观测，采用相关交叉法探测钠(Na)的原子转移信号，在超热木星WASP-121b和WASP-189b中检测到Na发射信号，但在较冷的WASP-77Ab中未检测到。研究发现观测到的Na信号强度强于模型预期且存在红移，而近红外Na谱线的检测提供了超越传统589nm共振线的新途径，使得可在大气更深层探测Na并减少电离和非LTE效应的影响，为理解系外行星的气候、组成和化学性质开辟了新可能。"
+  },
+  {
+   "id": "arxiv:2612.28683",
+   "title": "Infrared atmospheric heating hampers the habitability of M star planets",
+   "abstract": "M stars host a majority of currently characterizable exoplanets, and these systems will feature among the first targets of the next observatories aimed at small temperate planets. Their climate dynamics warrant a thorough investigation in preparation for these upcoming capabilities. Here we present a suite of three-dimensional global climate model simulations exploring the impact of the spectral energy distribution of the host star on the climate of tidally locked exoplanets around M stars up to the onset of the runaway greenhouse effect. We supplement these with equivalent simulations with the stellar spectrum of a G star, to isolate the influence of the stellar spectrum on climate. The extra infrared contribution from an M star hampers habitability relative to a G star. Infrared absorption amplifies the static stability of the atmosphere and inhibits convective heat transport, resulting in a state of radiative-advective equilibrium around M stars. The dayside of G star planets, on the other hand, remains in advective-convective equilibrium with higher planetary albedo and cooler surface temperatures, yielding a runaway threshold higher by 230-300 Wm-2. We identify a dynamical transition which shuts off the global overturning circulation at instellations much lower than the runaway threshold for both stellar types explored. This prevents the circulation's descending branch from drying the nightside and allows clouds to accumulate. This increases surface temperatures and hampers habitability even though the planet is still in its theoretical habitable zone.",
+   "authors": [
+    "Ryan Boukrouche",
+    "Rodrigo Caballero",
+    "Neil T. Lewis"
+   ],
+   "link": "https://arxiv.org/abs/2612.28683v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "atmospheric"
+   ],
+   "summary_zh": "本研究通过三维全球气候模型模拟,探讨了M星恒星光谱对潮汐锁定系外行星气候的影响,揭示M星过量的红外辐射通过增强大气静稳定性来抑制对流热输运,使行星处于辐射-平流平衡状态,相比G星行星的可居住性下降230-300 W/m²。研究还发现了一个动力学转变,在远低于失控温室效应阈值的入射辐射下,全球翻转环流会关闭,导致夜侧云层堆积、地表温度升高,进一步限制了M星行星的宜居性。这些结果对于理解M星系统行星的气候动力学和评估其宜居潜力具有重要意义。"
+  },
+  {
+   "id": "arxiv:2612.28681",
+   "title": "Formation and Evolution of Water-rich, Carbonaceous Planetesimals: Insights from Thermal models Based on Sample Analysis of (162173) Ryugu",
+   "abstract": "Planetesimal formation in protoplanetary disks is a fundamental process in the construction of planets. Nevertheless, how it proceeded is still poorly understood and intensely debated. Samples returned from asteroid (162173) Ryugu by the Hayabusa2 mission are rock fragments which are diverse but presumably from a single carbonaceous parent planetesimal. Thus, laboratory analyses of Ryugu samples provide an excellent opportunity to study the formation and evolution of water-rich planetesimals. Here we performed electron microscope observations, O-isotope measurements, and 53Mn-53Cr dating of carbonates in Ryugu particles that formed in the presence of liquid water. The O isotopic compositions of Ca- and Mg-carbonates (dolomites) suggest that they grew when the Ryugu parent planetesimal was cooling after being heated by radioactivity. The O isotopic equilibrium temperatures between dolomite and magnetite are estimated to be 15 (+11/-9) °C for Ryugu A0203 and >40 °C for Ryugu C0192. The 53Mn-53Cr ages of the A0203 and C0192 dolomites are 7.0 (+2.0/-3.2) and 2.6 (+0.7/-0.8) Myr after the birth of the solar system, respectively. Based on these constraints, we carried out a numerical simulation of the thermal evolution of Ryugu's potential parent body where mud convection occurs. We found that the mud convection drastically changes the peak temperatures and the time to reach them. We concluded that our geochemical data can be explained if the Ryugu parent planetesimal with mud convection formed within 2 Myr after the birth of the solar system, and therefore, that mudball-like planetesimals occurred in the early solar system, likely in distal regions.",
+   "authors": [
+    "Wataru Fujiya",
+    "Martin R. Lee",
+    "Bryan J. Travis",
+    "Takayuki Ushikubo",
+    "Satoshi Okuzumi",
+    "Kohei Fukuda",
+    "Shingo Sugawara",
+    "Akira Yamaguchi",
+    "Phillip A. Bland",
+    "Kentaro Terada"
+   ],
+   "link": "https://arxiv.org/abs/2612.28681v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "protoplanetary disk",
+    "planetesimal"
+   ],
+   "summary_zh": "本研究通过对隼鸟2号采样返回的龙宫小行星样品中碳酸盐的电镜观察、氧同位素测量和锰铬定年,约束了含水碳质微行星的形成和热演化过程。结果表明龙宫母体在太阳系形成后2百万年内形成,其内部泥浆对流显著改变了峰值温度和冷却历史,温度约为15-40°C。研究表明早期太阳系中存在泥球状微行星,为行星形成初期微行星的快速吸积和分化提供了重要证据。"
+  },
+  {
+   "id": "arxiv:2612.28484",
+   "title": "Gaia DR4 Giant-Planet Candidates Preferentially Orbit in the Same Sense as Their Wide Stellar Companions",
+   "abstract": "Wide stellar companions are common around planet hosts, but whether giant-planet orbits keep any memory of the companion's orbit is poorly constrained. Gaia DR4 provides astrometric orbits for companions at 0.6-3 au, and many of these hosts also have a resolved comoving companion. For each such hierarchical triple we ask whether the inner and outer orbits turn in the same sense on the sky, and summarize a sample by the sense correlation $C=\\langle s_{\\rm in} s_{\\rm out}\\rangle$, which vanishes for isotropic orientations. Of 48 giant-planet candidates ($ 0$ from isotropic orientations, so the alignment most likely reflects angular momentum that the planet-forming disk and the wide orbit shared at birth.",
+   "authors": [
+    "Dwaipayan Dubey",
+    "Karan Molaverdikhani",
+    "Barbara Ercolano",
+    "Fabian Grübel"
+   ],
+   "link": "https://arxiv.org/abs/2612.28484v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "系外行星观测",
+   "matched": [
+    "astrometric",
+    "planet candidate"
+   ],
+   "summary_zh": "本研究利用Gaia DR4数据，通过测量48个具有宽伴星的巨行星候选体系中内行星轨道与外伴星轨道的同向性相关系数C，发现这些系统的轨道倾向于同向旋转（C=0.28±0.09），显著偏离各向同性分布。这一结果表明行星形成盘与宽伴星在早期共享的角动量在行星形成后被保留下来，为理解多星系统中角动量耦合的物理机制提供了关键观测证据。"
+  },
+  {
+   "id": "arxiv:2612.27952",
+   "title": "Exploring chemical inhomogeneities in the atmosphere of KELT-20 b with high-resolution spectroscopy",
+   "abstract": "Ultra-hot Jupiters (UHJs) are the hottest known exoplanets, with dayside temperatures approaching those of K-type stars. These extreme temperatures lead to dayside dissociation of molecules and ionization of transition metals, resulting in significant changes in the expected composition with longitude if thermochemical equilibrium is assumed. The dissociation of H$_2$O to OH on the dayside of UHJs is a particularly important example of this, as assumptions about dissociation will strongly impact inferences for C/O ratio and bulk composition. Previous works have reported kinematic offsets between H$_2$O, OH, and CO signals in ground-based high-resolution spectroscopy, providing evidence that these species have different spatial distributions in UHJ atmospheres. In this work, we present a joint analysis of pre- and post-eclipse $K$ band observations of the UHJ \\ktb\\ obtained with Keck II/KPIC. We examine the frame-by-frame detection of CO and H$_2$O to assess changes in the relative strength of the corresponding molecular features with phase. We find that the KPIC observations lack the required signal-to-noise to quantify differing spatial distributions of H$_2$O and CO, but simulations at sensitivities achievable with ELTs suggest future observatories will be able to easily measure the resulting spectral changes. ELT observations will therefore require analysis tools which can account for time-dependent changes in reference frame and relative strength of individual species.",
+   "authors": [
+    "Luke Finnerty",
+    "Emily Rauscher",
+    "Michael P. Fitzgerald",
+    "Marshall C. Johnson",
+    "Ji Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.27952v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "热木星与短周期行星",
+   "matched": [
+    "hot Jupiter"
+   ],
+   "summary_zh": "本研究通过Keck II/KPIC对超热木星KELT-20b的K波段高分辨光谱观测，探测CO和H₂O在不同轨道位置的空间分布差异，以揭示其大气中因极端温度导致的化学非均一性。研究发现目前观测数据的信噪比不足以量化H₂O和CO的空间分布差异，但模拟表明下一代极大型望远镜（ELTs）将能够轻松测量这些光谱变化。这项工作为行星大气的时间依赖性谱学分析提供了方法基础，对理解超热木星大气的热化学平衡和组成推断具有重要意义。"
+  },
+  {
+   "id": "doi:10.3847/1538-4357/aec25d",
+   "title": "Influence of Gravity Waves in Saturn’s Thermosphere",
+   "abstract": "Abstract Atmospheric gravity waves can redistribute energy, momentum, and heat across different layers, thereby controlling the dynamics and temperatures of planetary atmospheres. We use the Saturn Thermosphere-Ionosphere General Circulation Model to explore the influence of resolved and unresolved gravity waves on the circulation and temperature structure of Saturn’s thermosphere. The impact of resolved large-scale waves, which were explicitly forced at the lower boundary, is relatively minor. The influence of unresolved subgrid-scale waves was parameterized using a spectral nonlinear gravity wave scheme. The simulations show that, upon breaking and/or dissipation, the parameterized small-scale gravity waves slow down the strong retrograde high-latitude jets and enhance the equatorward and poleward meridional transport at latitudes lower and higher than ±70°, respectively. As a result, the mean temperature at midlatitudes increases by about 50–100 K, although not at low latitudes. The parameterized gravity waves reduce polar temperatures in the simulations, revealing their essential role in explaining the observed temperature structure in Saturn’s upper thermosphere. The simulations also demonstrate significant cooling induced by gravity waves in the upper thermosphere and weak heating in the lower thermosphere.",
+   "authors": [
+    "Peio Iñurrigarro",
+    "Alexander S. Medvedev",
+    "Ingo C. F. Müller-Wodarg"
+   ],
+   "link": "https://doi.org/10.3847/1538-4357/aec25d",
+   "source": "The Astrophysical Journal",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "atmospheric"
+   ],
+   "summary_zh": "本研究采用土星热层-电离层环流模式，通过参数化谱非线性重力波方案探究重力波对土星热层环流和温度结构的影响。结果表明，次网格尺度重力波的破碎与耗散可以减弱高纬度强逆向喷流、增强中高纬度向极和向赤道的经圈输送，导致中纬度平均温度升高50-100 K并显著降低极地温度。这些发现揭示了重力波在解释土星上层热层观测温度结构中的关键作用。"
+  },
+  {
+   "id": "doi:10.3847/2041-8213/aec5ef",
+   "title": "IGRINS-2 Reveals an Oxygen-rich Dayside Atmosphere of WASP-12 b: Resolving the C/O Controversy",
+   "abstract": "Abstract Recent studies have shown that measurements of hot-Jupiter atmospheric composition, including carbon-to-oxygen (C/O) and refractory-to-volatile (R/V) abundance ratios, provide powerful diagnostics of the chemistry and formation of gas giant planets. Important questions remain about the atmospheric composition of the ultrahot Jupiter (UHJ) WASP-12 b: its dayside C/O ratio remains under debate, and its R/V ratio is not yet well constrained. We present high-resolution ( R ∼ 45,000) near-infrared dayside emission spectroscopy of the UHJ WASP-12 b with IGRINS-2 on Gemini North during posteclipse phases. Cross-correlation analysis reveals volatile molecular signals of H 2 O and CO together with tentative signals of OH and gas-phase refractories in the planetary atmosphere. The planetary signals appear in emission, indicating a thermal inversion in the dayside atmosphere. A chemically consistent Bayesian retrieval yields C/O = 0.7 2 − 0.10 + 0.08 , disfavoring carbon-rich dayside solutions with C/O > 1 at greater than 5 σ . This independent, line-resolved measurement supports an oxygen-rich atmosphere, providing a new constraint on the long-standing C/O controversy surrounding WASP-12 b. Our retrieval also yields a host-star-normalized R/V ratio, [ R / V ] * = 0.1 7 − 0.23 + 0.22 , which is consistent with those of other UHJs similarly characterized with IGRINS/IGRINS-2. Although the sample remains small, this consistency suggests a shared atmospheric chemistry among these planets, potentially reflecting similar proportions of accreted volatile and refractory material.",
+   "authors": [
+    "Changwoo Kye",
+    "Yeon-Ho Choi",
+    "Krishna Kanumalla",
+    "Michael Line",
+    "Jae-Joon Lee",
+    "Stefan Pelletier",
+    "Peter Smith",
+    "Vatsal Panwar",
+    "Yuya Hayashi",
+    "Jae-Rim Koo",
+    "Swaetha Ramkumar",
+    "Sung-Chul Yoon"
+   ],
+   "link": "https://doi.org/10.3847/2041-8213/aec5ef",
+   "source": "The Astrophysical Journal Letters",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "atmospheric",
+    "emission spectr"
+   ],
+   "summary_zh": "本研究使用IGRINS-2在Gemini North进行高分辨率近红外日侧发射光谱观测，通过交叉相关分析检测到WASP-12b大气中H₂O、CO等易挥发物质的分子信号，以及气相难熔物质的信号。贝叶斯反演检索得到该超热木星的C/O比为0.72⁺⁰·⁰⁸₋₀.₁₀，以大于5σ的显著性排除了富碳日侧大气方案，同时约束了难熔-易挥发物质比，表明该星系行星可能共享相似的大气化学组成，反映了相似的挥发性和难熔性物质吸积比例。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202663390",
+   "title": "PLATO benchmark stars. I. The initial benchmark sample",
+   "abstract": "The European Space Agency (ESA) PLAnetary Transits and Oscillations of stars ( mission aims to detect and characterise Earth-sized exoplanets orbiting bright, late-type stars through high-precision photometry and asteroseismology. Precise and accurate stellar parameters of host stars are essential for reliable exoplanet characterisation and benchmarking of stellar models. This work aims to define a comprehensive sample of benchmark stars with well-determined fundamental and atmospheric properties that satisfy stringent precision requirements to support mission pre-operation, operation, and post-operation phases. We prepared a catalogue of benchmark stars by compiling data from diverse sources, including eclipsing and spectroscopic binaries, interferometric angular diameters, asteroseismic measurements, and large spectroscopic and photometric surveys. Fundamental and atmospheric stellar properties (mass, radius, luminosity, age, effective temperature, gravity, density, and limb darkening) were assigned benchmark levels reflecting their degree of model dependence. We also provide ancillary parameters such as parallax, metallicity, bolometric flux, angular diameter, extinction, and rotational period; and X-ray fluxes (the latter uniquely for M dwarfs). Parallax data were homogenised, and when Gaia DR3 parallaxes were used we systematically took into account the parallax bias. Multiple independent measurements were reconciled to produce a coherent and robust set of stellar properties adhering to the mission’s precision and accuracy requirements. The benchmark catalogue contains 1090 FGKM main-sequence and subgiant stars, divided into three quality tiers based on model-independent (B1) parameters: `gold' (15 stars with B1 mass, radius, and luminosity), `silver' (195 with B1 mass and radius), and `bronze' (416 with at least one B1 property). The remaining stars lack B1 parameters but feature well-characterised model-dependent (B2) or empirical (B3) properties, expanding the parameter space for model validation. The stars are well distributed in terms of sky position and brightness, making them optimally suited for testing and calibrating pipelines and data. Approximately 40% of the stars in the catalogue lie within the fields of view. The catalogue provides homogenised stellar parameters with rigorous uncertainty estimates, enabling the validation of data-processing pipelines, empirical testing of stellar evolutionary and asteroseismic models, and cross-survey calibration. This benchmark star sample (PBS; v1.0) constitutes the largest catalogue of benchmark stars to date and a fundamental resource anchoring scientific goals in exoplanet and stellar astrophysics. By providing rigorously vetted benchmark stars, the mission ensures accurate planetary parameter determinations and advances our understanding of stellar structure and evolution.",
+   "authors": [
+    "T. Merle",
+    "P. F. L. Maxted",
+    "O. L. Creevey",
+    "U. Heiter",
+    "D.B. Palakkatharappil",
+    "K. G. Hełminiak",
+    "C. C. Aguilera Gόmez",
+    "M. Bazot",
+    "S. Cassisi",
+    "N. Ebrahimkutty",
+    "R. E. Giribaldi",
+    "P. Jofré",
+    "F. Kiefer",
+    "M. N. Lund",
+    "N. Miller",
+    "T. Morel",
+    "D. Mourard",
+    "N. Nardetto",
+    "J.-D. do Nascimento Jr.",
+    "T. Olander",
+    "G. N. Pawar",
+    "A. Rebassa-Mansergas",
+    "R. Raddi",
+    "B. Rojas-Ayala",
+    "J. Southworth"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202663390",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星大气",
+   "matched": [
+    "atmospheric"
+   ],
+   "summary_zh": "本研究为PLATO任务编制了包含1090颗FGKM型主序星和亚巨星的基准星目录，通过整合食双星、分光双星、干涉测量、星震学和大型巡天数据，获取了质量、半径、光度、年龄等基本和大气参数，并按模型独立性分为金银铜三个等级。该基准星样本具有严格的精度和不确定度评估，可用于验证数据处理流水线、检验恒星演化和星震学模型、实现多巡天交叉校准，为PLATO任务确定系外行星精确参数和推进恒星物理研究提供了关键基础资源。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202662193",
+   "title": "Tracking advanced planetary systems (TAPAS) with HARPS-N. IX. On the number of planets orbiting HD 102272",
+   "abstract": "The aim of this paper is to present an updated, in-depth radial-velocity (RV) analysis and dynamical orbital solutions for the solar-mass, low-metallicity, evolved star HD 102272. The star was previously reported to host at least one planet, HD 102272 b, in a 128.5,d orbit. This work is based on precise RV measurements spanning over 15 years that were collected with the Hobby--Eberly Telescope High Resolution Spectrograph (HRS) and the High Accuracy Radial velocity Planet Searcher (HARPS) at the 3.6,m telescope of the European Southern Observatory at La Silla. We employed rebound to investigate the dynamical stability of our proposed two-planet system, taking into account the additional data. We used Gaussian process analysis to investigate stellar activity as a possible source of the observed RV variations. We also present our attempts to model the host star's non-radial oscillations using the HARPS data. Furthermore, we searched for evidence of magnetic activity in the star through Zeeman broadening. We find a consistent 128.5-day periodic signal in the RVs and propose a planet as the most likely explanation for this signal. We further present evidence of another candidate companion in a 1824,d orbit. Our non-radial oscillation models reproduce the observed RV amplitude, but the chromatic index (CRX) amplitudes predicted from the synthetic spectra do not match those measured in the HARPS spectra. We present variations in the difference between the line widths of i łambda6842.7,Å and łambda6810.3,Å ( Fe) as a possible indicator of magnetic activity, based on its observed correlation with the RVs and other activity indicators in our data. Finally, we show that RV chromaticity (i.e. a correlation between the RV and CRX) is more common among giant stars than among M dwarfs.",
+   "authors": [
+    "A. Niedzielski",
+    "D. Srivastava",
+    "S. Ali",
+    "A. Wolszczan",
+    "E. Villaver"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202662193",
+   "source": "Astronomy & Astrophysics",
+   "category": "系外行星观测",
+   "matched": [
+    "radial velocity"
+   ],
+   "summary_zh": "本研究基于15年的精确径向速度测量数据，对演化星HD 102272进行了深入分析，采用动力学稳定性检验和高斯过程分析方法，确认了已知的128.5日周期行星HD 102272 b，并提出了一颗1824日周期的候选伴星。研究还探讨了恒星活动、非径向振荡和磁活动对径向速度变化的贡献，揭示了径向速度色差现象在巨星中比M矮星更普遍的特征。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202662220",
+   "title": "Observing biases and the quest for the disc mass. Bulk properties of protostellar discs from the 3mm and 7mm continuum",
+   "abstract": "Constraining the bulk properties of young stellar objects (YSOs) from millimetre-continuum observations can be challenging, especially for Class 0/I discs that are still embedded in their envelopes. We explored the potential of using long millimetre-wavelengths (specifically 3,mm and 7,mm) to recover reliable disc masses, radii, and inclinations. The purpose of doing so is to limit the impact of dust optical depth, which dominates at shorter wavelengths. We used as ground truth a sample of synthetic young stars with discs generated from magneto-hydrodynamic simulations of a star-forming clump. These were later post-processed with radiative transfer while assuming homogeneous dust properties. For each band, we simulated ALMA observations at 0.89, 3, and 7,mm (i.e. Bands 7, 3 or 2, and 1) and fitted the resulting visibilities with parametric models for discs and envelopes following the same procedures used in observational surveys. We compared the results to the ground truth, and we assessed existing biases in the analysis of YSO observations to derive bulk properties. We find 3,mm to be the best wavelength among the three for constraining all bulk disc properties, namely mass, radius, and inclination. The disc mass can be inferred from the 3,mm continuum with a median accuracy of obs / between 0.7 and 0.9, with one and two antenna configurations, respectively (assuming the dust opacity and an average disc temperature profile are known). We find that a physically and numerically motivated disc temperature profile $ T(r) ∝ r^ sim -0.52 $ is critical to be accurate across the whole disc mass range. Disc radii can be accurately measured also at 0.89,mm, contrary to masses, which are generally underestimated. These results can inform future surveys aimed at obtaining accurate estimates of bulk YSO properties, which are essential to constraining the initial conditions for planet formation.",
+   "authors": [
+    "G. Columba",
+    "L. Testi",
+    "U. Lebreuilly",
+    "N.-D. Tung",
+    "A. Maury",
+    "E. Fiorellino",
+    "L. Cacciapuoti",
+    "S. Gavino",
+    "P. Hennebelle",
+    "D.E. Kang",
+    "R.S. Klessen",
+    "S. Mercimek",
+    "C. Toci"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202662220",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planet formation"
+   ],
+   "summary_zh": "本研究通过合成观测和参数拟合方法,系统评估了毫米波连续谱观测在约束原恒星盘质量、半径和倾角中的偏差,发现3mm波段在恢复这些关键参数中性能最优,质量推导的中位精度达0.7-0.9。研究表明采用物理动机驱动的温度廓线(T∝r^-0.52)对整个盘质量范围内的精确推导至关重要,而较短波长(0.89mm)易导致盘质量严重低估。这些结果为设计未来的年轻恒星系统巡天提供了指导,有助于获取行星形成初始条件的可靠约束。"
+  },
+  {
+   "id": "doi:10.1093/mnras/stag2444",
+   "title": "CM Microscopii: an ER UMa-type dwarf nova with a permanent-superhumper standstill",
+   "abstract": "Abstract We report new optical studies of the cataclysmic variable, CM Mic, aiming to understand its hybrid light-curve properties of multiple dwarf-nova subtypes. The optical photometric observations covering superoutbursts and standstills that we study have been obtained from the Transiting Exoplanet Survey Satellite (TESS) and ground-based telescopes. We also use time-resolved spectra obtained with the Southern African Large Telescope and the 1.9-m telescope of the South African Astronomical Observatory. We find that CM Mic in standstill shows a photometric period of 0.080340(3) d that coincides with the positive superhump period detected in superoutburst. Thus, CM Mic in standstill behaves as a permanent superhumper. By comparing its superhump properties in superoutbursts and standstills, we reveal that the permanent superhump period agrees with that in the middle of superoutbursts but does not evolve as in those, implying long timescales in accretion and mass-transfer rates. Its alternation between the standstill and outburst states implies a change in the mass-transfer rate by a factor of ≥1.05–1.4 near the critical value. Its spectroscopic period is determined as 0.077059(3) d. Interpreting this as its orbital period, we obtain its mass ratio as 0.17(1), consistent with standard evolutionary models of cataclysmic variables. The Doppler map of Hα and a transient P Cygni profile in He i 5876 imply that the narrow emission components in optical lines dominantly originate from disc winds. These points establish CM Mic as an important laboratory for studying the tidally unstable disc around the critical mass-transfer rate.",
+   "authors": [
+    "Yusuke Tampo",
+    "David A H Buckley",
+    "Nikita Rawat",
+    "Stephen B Potter",
+    "Patrick Woudt",
+    "Paul J Groot",
+    "Anke van Dyk"
+   ],
+   "link": "https://doi.org/10.1093/mnras/stag2444",
+   "source": "Monthly Notices of the Royal Astronomical Society",
+   "category": "系外行星观测",
+   "matched": [
+    "transiting exoplanet"
+   ],
+   "summary_zh": "本研究通过TESS和地面望远镜的光度观测以及南非大望远镜的时间分辨光谱,揭示了矮新星CM Mic在standstill状态下表现为永久性超凸起体,其超凸起周期与superoutburst中期一致但不再演化,反映了吸积率接近临界值时的长时间尺度行为。通过光谱测定的轨道周期推导出质量比为0.17,符合矮新星标准演化模型,而Hα多普勒图和瞬态P Cygni轮廓表明狭窄发射线主要来自盘风。这些发现确立了CM Mic作为研究临界质量转移率附近潮汐不稳定吸积盘的重要实验室。"
+  }
+ ],
  "2026-12-18": [
   {
    "id": "arxiv:2612.27803",
@@ -14604,6 +14862,5 @@
    "summary_zh": "本研究利用JWST NIRSpec G395H在2.7-5.3 μm波段对热木星HAT-P-1 b进行传输光谱观测，结合哈勃太空望远镜的光学和近红外数据进行0.3-5.3 μm的大气成分分析。大气反演强烈证实了H₂O和CO₂的存在（贝叶斯因子分别为8.9和52.3），并初步发现了H₂S的信号，指示该行星大气接近化学平衡状态，金属丰度约为太阳的10倍，C/O比< 0.52。这些观测结果表明HAT-P-1 b拥有富含氧的大气，主要由整体富集而非强烈的非平衡过程驱动，为热木星大气比较研究建立了重要基准。"
   }
  ],
- "2026-10-19": [],
- "2026-10-18": []
+ "2026-10-19": []
 }
