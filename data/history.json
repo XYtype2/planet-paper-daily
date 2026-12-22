@@ -1,4 +1,91 @@
 {
+ "2026-12-22": [
+  {
+   "id": "arxiv:2612.33023",
+   "title": "Gaia DR4 Hints at Giant Planet Mass Dependence on Stellar Mass",
+   "abstract": "Gaia DR4 will have a profound influence on our knowledge of giant planet occurrence rate at ~1-3 au. DR4's planet yield of ~2,000 high probability candidates with median masses $<13~{\\rm M_{Jup}}$ is significantly lower than initially anticipated by the community. Here, we show that the observed planet yield and population properties are in good agreement with the predictions of Chachan & Fortney (2026, arXiv:2611.40732). This agreement is a result of two features of the occurrence rate that were captured quantitatively by this theoretical study: a fall-off in giant planet occurrence at $\\sim 5-7~{\\rm M_{Jup}}$ around solar mass stars (in agreement with Gaia Collaboration, Ségransan et al. 2026, arXiv:2612.06171) and a strong stellar mass dependence ($\\propto M_\\star^1$ to $M_\\star^{3/2}$) of the planet mass at which this fall-off happens. We use the Gaia catalog of high probability exoplanet candidates to show that planet detections indeed fall off at a stellar-mass dependent planet mass threshold. However, our preliminary estimate of this dependence ($\\propto M_\\star^2$) is steeper than our predictions. Moreover, a notable difference from our predictions is the near absence of astrometric giant planets around M stars ($<0.6~{\\rm M}_\\odot$). This is either due to the exoplanet selection criterion employed by the Gaia catalog or potentially due to the steep $M_\\star$ dependence we find for the planet mass at which occurrence rate declines. Finally, we do not find any evidence to suggest that the location at which giant planet occurrence rate peaks depends on stellar mass.",
+   "authors": [
+    "Yayaati Chachan",
+    "Sarah Blunt",
+    "Jonathan J. Fortney"
+   ],
+   "link": "https://arxiv.org/abs/2612.33023v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "系外行星观测",
+   "matched": [
+    "astrometric",
+    "occurrence rate",
+    "planet candidate"
+   ],
+   "summary_zh": "Gaia DR4数据显示巨行星在~1-3 au处的检测数量约2,000颗，与理论预测基本一致，揭示了巨行星质量与恒星质量的强相关性——在太阳质量恒星周围，巨行星的发生率在5-7木星质量处下降，而这个下降阈值随恒星质量的增加而增加（约$M_\\star^2$的关系）。研究发现M型星周围巨行星的缺失和巨行星轨道位置的恒星质量独立性与现有理论预测存在偏差，表明行星形成和迁移过程对恒星质量有非平凡的依赖关系。"
+  },
+  {
+   "id": "doi:10.3847/2041-8213/aecb71",
+   "title": "Revisiting Sub-Neptune Population Synthesis: The Role of Core Luminosity in Boil-off, Photoevaporation, and the Radius Distribution",
+   "abstract": "Abstract The observed bimodal radius distribution of close-in small planets provides important constraints on their formation and evolution. Two atmospheric escape mechanisms, photoevaporation and core-powered mass loss, have been widely invoked to explain this distribution. In this work, we revisit the physical assumptions underlying these models and investigate the role of core luminosity in driving outflows and shaping the radius distribution. We develop a population-synthesis framework based on the SEAMIST evolution model, which self-consistently couples the two mass-loss mechanisms while accounting for envelope metallicity. We find that envelope metallicity strongly affects the resulting radius distribution, with 50–100× solar metallicity providing a good match to the observed population. Boil-off generally dominates atmospheric mass loss, while photoevaporation typically removes at most 3 wt% of the envelope mass. We find that core luminosity contributes only ∼10%–20% of the thermal energy available for envelope re-equilibration during boil-off, producing an absolute mass-loss enhancement of only ∼0.4 wt%. Its effect is larger during photoevaporation, where the longer mass-loss timescale allows core heating to accumulate. Nevertheless, core luminosity has little impact on the long-term planetary radius distribution. These results suggest that core-powered mass loss is better understood as a modification to atmospheric escape through its lower-boundary conditions rather than as a distinct mass-loss mechanism. In our best-fit model, the radiative atmosphere contributes a significant ∼20% of the total optical radius. Consequently, we highlight the need for improved radiative-atmosphere modeling in sub-Neptune evolution models to better understand the observed population distribution.",
+   "authors": [
+    "Yao Tang",
+    "Jonathan J. Fortney",
+    "Natalie Batalha",
+    "Ruth Murray-Clay"
+   ],
+   "link": "https://doi.org/10.3847/2041-8213/aecb71",
+   "source": "The Astrophysical Journal Letters",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "atmospheric",
+    "atmospheric escape"
+   ],
+   "summary_zh": "本研究通过SEAMIST演化模型构建群体合成框架，自洽耦合光蒸发和核心动力质量损失两种大气逃逸机制，系统研究核心光度在亚海王星半径分布成型中的作用。研究发现包层金属丰度（50–100倍太阳丰度）对半径分布有强烈影响，沸腾主导大气质量损失过程，而核心光度仅贡献10–20%的热能，对长期半径分布影响有限。研究建议将核心动力质量损失理解为通过下边界条件对大气逃逸的调控，而非独立机制，并强调改进辐射大气模型对准确解释观测到的亚海王星种群分布的重要性。"
+  },
+  {
+   "id": "doi:10.3847/2041-8213/aeace2",
+   "title": "The Dense, Rocky Core of Haumea Revealed by Satellite Dynamics",
+   "abstract": "Abstract The icy dwarf planets in the outer solar system are among the most enigmatic bodies known, showing activity ranging from atmospheric resurfacing to possible cryovolcanism. Yet the study of their interiors remains largely theoretical, with few empirical measurements to guide our understanding. The orbits of their moons offer a way to break this deadlock, providing a direct probe of dwarf planet interiors. Here, we present a detailed investigation of Haumea’s interior derived from the motion of its satellite system. Fitting a new dynamical model to two decades of precise Hubble Space Telescope (HST) astrometry, we simultaneously measure Haumea’s dynamical oblateness, J 2 , and the masses of its satellites. Our analysis of the J 2 measurement combined with occultation-derived shape models conclusively shows that Haumea has a dense rocky core overlaid with an ice-rich mantle. However, the current dataset is not constraining enough to fully determine the detailed internal structure (core/mantle density, two-layer versus three-layer, etc.). We do find a slight preference for models where Haumea retains a frozen-in fossil figure, but more data are needed to statistically confirm this. Future observations of the satellite system, as well as observations of stellar occultations, are needed to fully test this hypothesis and should substantially tighten constraints on Haumea’s interior. Taken together with other recent evidence for geophysical and geochemical evolution of dwarf planets, our work shows that dense rocky cores and subsurface oceans are likely to be ubiquitous among the trans-Neptunian dwarf planets.",
+   "authors": [
+    "Benjamin Proudfoot",
+    "Darin Ragozzine",
+    "Will Grundy",
+    "Flavia L. Rommel",
+    "Bryan J. Holler"
+   ],
+   "link": "https://doi.org/10.3847/2041-8213/aeace2",
+   "source": "The Astrophysical Journal Letters",
+   "category": "系外行星观测",
+   "matched": [
+    "astrometry"
+   ],
+   "summary_zh": "本研究通过对Haumea卫星系统长期HST观测数据的动力学建模,同时测量了Haumea的动力学扁率J₂和卫星质量,揭示了Haumea具有致密岩石内核覆盖冰质地幔的内部结构。结合掩星观测的形状模型,该发现表明Haumea可能保留了冻结的化石图形,表明类似的致密岩石内核和地下海洋可能普遍存在于海王星外侧矮行星中。尽管当前数据尚不足以完全确定详细的分层结构,但需要后续更多卫星观测和掩星数据来进一步约束Haumea的内部特征。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202663306",
+   "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
+   "abstract": "Debris disks trace the evolution of planetary systems and their architectures, in which the dynamical effect of planets can produce cavities and multiple belts. While most debris disks are observed at visible, near-IR, and submillimeter wavelengths, the James Webb Space Telescope (JWST) now allows high-contrast imaging in the mid-IR, which provides new insights into these systems with potentially better sensitivity to cool planets. We present new coronagraphic observations of ̋D181 obtained with the Mid-InfraRed Instrument (MIRI) on board the JWST. We aim to characterize the morphology of the inner regions of the debris disk by constraining its geometry and its brightness and to search for potential planets that would explain the belt-like distribution of planetesimals. The observations were performed in the coronagraphic mode of the MIRI instrument at 11.4,μm. To characterize the system surrounding ̋D181, we developed a forward-modeling pipeline combining the scattered-light and thermal emission of the disk, using the code pyGrater and the coronagraphic simulator. We built a grid of models to search for the best parameters reproducing the disk image, and we subtracted the best model from the observations to search for additional structures or point-like sources hidden by the disk emission. STPSF We report an inner belt at ∼37,au in addition to the well-known outer planetesimal belt at ∼88,au. This inner component was not detected in previous observations with ALMA or SPHERE. This highlights that MIRI coronagraphy is uniquely capable to reveal a new population of warm grains in debris disks that are otherwise inaccessible at these stellar separations. We also discuss the brightness asymmetry previously reported in the outer belt. In addition, an asymmetry is detected in the inner belt, which likely originates from an instrumental effect. We also discuss the possible presence of an intermediate belt at ∼50,au, motivated by a ring-like feature in the data, but we found no significant evidence of an unknown additional structure. These MIRI observations provide access to a population of warm dust grains that complements previous high-contrast observations. Our approach demonstrates the potential of JWST/MIRI coronagraphy to constrain the inner regions of a planetary system by modeling the astrophysical source and the instrumental response.",
+   "authors": [
+    "Margot Courtoux",
+    "Anthony Boccaletti",
+    "Eric Pantin",
+    "Clément Perrot",
+    "Daniel Rouan",
+    "Philippe Thébault",
+    "Quentin Kral",
+    "Anne-Marie Lagrange",
+    "Julien Milli",
+    "Mathilde Mâlin",
+    "Laurent Pueyo",
+    "Jonas Wehrung-Montpezat",
+    "Philippe Priolet"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202663306",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planetesimal"
+   ],
+   "summary_zh": "本研究利用JWST/MIRI中红外日冕仪观测HD 181327系统,通过正向建模方法同时考虑碎屑盘的散射光和热辐射,成功表征了该系统的内部结构。研究发现了之前ALMA和SPHERE观测未能检测到的内部碎屑带(~37 au),补充了对温暖尘埃颗粒的认识,为理解行星系统的动力学架构提供了新的约束。这项工作证明了JWST/MIRI日冕仪在探测行星系统内部区域和揭示可能激发多重碎屑带结构的行星存在的独特能力。"
+  }
+ ],
  "2026-12-21": [],
  "2026-12-20": [],
  "2026-12-19": [
@@ -14725,6 +14812,5 @@
    ],
    "summary_zh": "本研究通过全局敏感性分析量化了火星大气光化学反应动力学不确定性对臭氧模式的影响,使用秩相关系数识别出羟基自由基产生和臭氧直接损失反应对臭氧变率的控制作用最强。通过在3-D火星气候模型中实施有针对性的反应速率调整,臭氧柱密度和混合比在全季节全纬度得到系统性增加,与ACS MIR观测结果吻合度提高,表明反应动力学不确定性可解释火星臭氧缺陷的重要部分,减少了引入额外物理过程(如尘埃异相吸收)的必要性。"
   }
- ],
- "2026-10-21": []
+ ]
 }
