@@ -1,4 +1,520 @@
 {
+ "2026-12-23": [
+  {
+   "id": "arxiv:2612.36627",
+   "title": "Orbital Alignment of Cold Jupiters from Hipparcos-Gaia DR4 Astrometry",
+   "abstract": "The mutual inclinations between giant planets encode the dynamical histories of planetary systems. We present a uniform analysis of 70 systems within 100 pc that host confirmed giant planets ($M_p>0.3\\,M_J$, $a>0.5$ au) by combining radial velocities, Hipparcos astrometry, and Gaia DR4 epoch astrometry. The host stars are mostly mature FGK stars, with a median age of 4 Gyr. Of the 70 systems, 46 contain a giant planet pair for which both orbital inclinations meet our criterion for being data-constrained rather than prior-dominated, allowing us to constrain their true mutual inclinations, $ψ$. We find that 38 of the 46 pairs ($83^{+5}_{-6}\\%$) are consistent with alignment within 10 degrees, while the remaining 8 ($17^{+6}_{-5}\\%$) have mutual inclinations greater than 10 degrees at the $2σ$ level. Using a hierarchical Bayesian analysis, we find that the underlying distribution of mutual inclinations is well described by a Gaussian distribution with $μ=4\\pm3$ deg and $σ=9^{+3}_{-2}$ deg. Interestingly, 12 of the 38 aligned pairs host at least one planet with $e>0.4$. The coexistence of large eccentricities and low mutual inclinations suggests that the eccentricities of giant planets in these multi-planet systems may have been excited by processes that largely preserve orbital alignment, such as planet-disk interactions, resonant migration, or planet-planet scattering. Our results also suggest that giant planets around mature FGK stars commonly form in a shared orbital plane and retain it over billions of years, similar to the Solar System.",
+   "authors": [
+    "Jingwen Zhang",
+    "William Thompson",
+    "Marvin Morgan",
+    "Brendan P. Bowler",
+    "Dori Blakely",
+    "Maxwell A. Millar-Blanchaer"
+   ],
+   "link": "https://arxiv.org/abs/2612.36627v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "散射与动力学演化",
+   "matched": [
+    "planet-planet scattering"
+   ],
+   "summary_zh": "本研究利用Hipparcos和Gaia DR4天体测量数据结合径向速度，对100 pc内70个包含巨行星的系统进行统一分析，对其中46个巨行星对的真实互倾角进行了约束。研究发现83%的巨行星对在10度以内处于轨道对齐状态，其互倾角分布可用均值4°、标准差9°的高斯分布描述。12对对齐的巨行星系统同时存在高离心率(e>0.4)特征，表明行星盘相互作用、共振迁移或行星碰撞等过程可在保持轨道对齐的同时激发离心率，提示成熟FGK型恒星周围的巨行星普遍在共同轨道平面上形成并在数十亿年间保持稳定。"
+  },
+  {
+   "id": "arxiv:2612.35886",
+   "title": "Molecular escape from sub-Neptune atmospheres constrained by JWST and He I 10830 A",
+   "abstract": "Sub-Neptunes orbiting M dwarfs are increasingly found to host metal-enriched, water-bearing atmospheres, in which molecules can survive to the low pressures where an escaping wind is launched. We present hydrodynamic escape simulations for three M-dwarf sub-Neptunes, GJ 1214b, GJ 3470b, and GJ 3090b, which include an updated ion-molecule water chemistry network and infrared radiative cooling from H2O, OH, OH+, and H3O+. Lower boundary conditions are set from self-consistent photochemical models of the lower and middle atmosphere at metallicities of 2000x solar (GJ 1214b) and 200x solar (GJ 3470b and GJ 3090b), consistent with JWST and ground-based constraints. We find that increasing metallicity can drive escape in opposite directions, depending on the thermospheric energy balance. For GJ 3470b and GJ 3090b, higher metallicity increases the net radiative heating and slightly increases the mass-loss rate and the He I 10830 A signal. For GJ 1214b, molecular cooling and mean molecular weight weaken escape, and diffusive separation of helium, which does not occur on the other two planets, drives the predicted He I depth to near zero. The water chemistry model brings predicted He I depths into agreement with observations for all three planets: GJ 1214b is consistent with a suppressed transit depth, GJ 3090b with the JWST detection, and GJ 3470b in line with some observations. Realistic lower boundary conditions drive significant differences in mass-loss rates and upper atmosphere structure compared to H/He-only models, demonstrating that coupling escape to lower atmosphere photochemical models is essential for interpreting He I observations of metal-enriched sub-Neptunes.",
+   "authors": [
+    "Anna Ruth Taylor",
+    "Tommi T. Koskinen",
+    "Chenliang Huang",
+    "Panayotis Lavvas"
+   ],
+   "link": "https://arxiv.org/abs/2612.35886v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "mass-loss rate"
+   ],
+   "summary_zh": "本研究通过耦合光化学模型和流体力学模拟，计算了三颗绕M型矮星运行的金属丰富sub-Neptune行星（GJ 1214b、GJ 3470b和GJ 3090b）的大气逃逸，并包含了详细的水分子化学和红外辐射冷却过程。研究发现，大气金属度对逃逸方向的影响取决于热层能量平衡，高金属度既可以通过增强辐射加热促进逃逸，也可以通过分子冷却和平均分子量变化抑制逃逸。模型预测的He I 10830 Å信号与JWST和地基观测相符，表明耦合下层大气光化学模型对于解释金属丰富sub-Neptune的大气逃逸观测至关重要。"
+  },
+  {
+   "id": "arxiv:2612.35736",
+   "title": "Discovery and Space-Based Gaia DR4 Statistical Validation of TIC 271693722 b: An Ultra-Short-Period Earth-Sized Planet Orbiting a Young Active M3V Dwarf",
+   "abstract": "We report the discovery and space-based Gaia DR4 statistical validation of TIC 271693722 b, an uncataloged ultra-short-period (USP) Earth-sized planet orbiting a nearby young active M3V dwarf (T = 13.463 mag, Ks = 11.018 mag, d = 75.36 +/- 0.07 pc) in the TESS Southern CVZ. Across 42 TESS sectors (7.45 yr; 30 SPOC 120 s sectors, 491,451 points), we detect a U-shaped transit (Delta chi2 = +9.29, 3.05 sigma over V-shape) at P = 0.39224822 +/- 0.00000025 d (9.414 h) and T0 = 2458325.4748 +/- 0.0005 BJD_TDB, with box depth 801.6 +/- 68.6 ppm (11.69 sigma; trapezoidal 850.2 ppm) and duration 24.1 +/- 1.8 min, recovered in all four TESS Cycles (chi2_red = 1.04, p = 0.401) and decoupled from rotation (28.2 beat cycles). Empirical M_Ks relations give M* = 0.341 +/- 0.020 Msun, R* = 0.356 +/- 0.011 Rsun, Rp = 1.13 +/- 0.06 R_earth (1.18 +/- 0.07 R_earth limb-darkened), a = 0.00733 +/- 0.00015 AU, S = 259 (+56/-48) S_earth, and Teq = 1116 +/- 56 K. Seven-sector detrended SPOC 120 s TPF difference imaging (391 transits) detects the dip on-target in 7/7 sectors (4.97 sigma pixel, 6.41 sigma core); 2D PSF fitting locates the source 1.07\" (0.34 sigma) from TIC 271693722 and excludes all four nearby stars (12.6\"-18.8\") at 3.6-5.6 sigma (NFPP = 0). SkyMapper DR4 z imaging, 1,534 flare-free transits (odd/even p = 0.135), and Gaia DR4 UVW kinematics (1.39 sigma from AB Doradus) support a young isolated host. Gaia DR4 SEAPipe (0 companions), 88-transit EPOCH_ASTROMETRY (0.195 mas median AL error), and 2D tomographic LSF profiling of 779 AF CCDs across 88 EPOCH_IMAGE transits (100% PA coverage, FWHM = 113.5 mas, max 2D S/N = 1.76 sigma) yield worst-90% PA 5-sigma contrast limits of Delta T = 4.23-5.14 mag (0.06\"-0.46\"). Ten-run 120 s TRICERATOPS gives FPP = 0.00902 +/- 0.00057 and NFPP = 0 (10.5 sigma below 0.015; TP = 98.22%, P_EB/BEB = 0.0049%), formally validating TIC 271693722 b.",
+   "authors": [
+    "Federico Velardo"
+   ],
+   "link": "https://arxiv.org/abs/2612.35736v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "系外行星观测",
+   "matched": [
+    "astrometry"
+   ],
+   "summary_zh": "本研究通过TESS 42个扇区(7.45年)的长期光度监测和Gaia DR4数据,发现并统计学验证了TIC 271693722 b,这是一颗绕年轻活跃M3V矮星运行的超短周期地球大小行星(周期0.392天,半径1.13±0.06地球半径)。采用多层次验证方法,包括差分成像、邻星排除、运动学分析和TRICERATOPS虚警概率计算,排除了所有系统效应和虚警源(FPP=0.009),正式确认了该行星的真实性(TP=98.22%)。该发现为超短周期行星的形成与演化机制研究提供了新的年轻系统样本。"
+  },
+  {
+   "id": "arxiv:2612.35672",
+   "title": "The Electromagnetic Life and Death of Ultra-Short-Period Planets",
+   "abstract": "Ultra-short-period planets (USPs) experience some of the most extreme interactions with their host star. Although magnetic star-planet interactions are expected to be the dominant process shaping the evolution and survival of Earth and sub-Earth mass USPs, the long-term behavior of planets magnetically coupled to their host star remains poorly understood. We investigate the combined orbital and thermal evolution of USPs subject to magnetic drag and Joule dissipation by coupling an interior thermal evolution model of rocky planets to orbital decay calculations. Building upon modern equations of state to compute the interior planetary cooling, we resolve the temperature and electrical conductivity profiles of Joule heated planets over Gyrs. We find that strong magnetic coupling occurs for planets orbiting stars with mass $\\gtrsim$0.55$M_\\odot$ and initial surface magnetic field strengths $\\gtrsim$100 G. In these systems, Joule heating drives planets towards a long-term equilibrium with temperatures of $\\sim$1200 K and electrical conductivities of $\\sim$10$^{-3}$ S/m. Although the net heating delivered is insufficient to destroy Earth-mass USPs outright, the associated thermal stress applied on the solid nightside surface can generate large-scale fractures, potentially enabling detectable volatile release and ejection of silicate material from the surface, with potential implications on catastrophically disintegrating planets, dipper stars, and exozodiacal dust.",
+   "authors": [
+    "Vincent Savignac",
+    "Eve J. Lee"
+   ],
+   "link": "https://arxiv.org/abs/2612.35672v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "热木星与短周期行星",
+   "matched": [
+    "ultra-short-period planet"
+   ],
+   "summary_zh": "本研究通过耦合岩石行星内部热演化模型和轨道衰减计算,联合研究超短周期行星的轨道和热演化过程,揭示了磁拖曳和焦耳加热对行星长期演化的影响。研究发现,在主星质量≳0.55 M☉且表面磁场强度≳100 G的系统中,强磁耦合会驱动行星达到约1200 K的平衡温度,焦耳加热虽不足以完全摧毁地球质量行星,但产生的热应力可在昼夜分界面引发大规模裂隙,导致挥发物释放和硅酸盐物质喷射,对行星解体、恒星条纹和系外黄道尘埃的观测现象具有重要启示。"
+  },
+  {
+   "id": "arxiv:2612.35665",
+   "title": "Unifying the Compositions and Dynamics of Directly Imaged Planets and Brown Dwarfs: Evidence for Two Underlying Populations",
+   "abstract": "The chemical compositions of directly imaged planets and brown dwarfs record their accretion history during formation, while their orbital properties trace formation conditions and subsequent dynamical evolution. Here, we combine atmospheric carbon abundances, orbital eccentricities, minimum stellar obliquities, mass ratios ($q$), and semimajor axes ($a$) for 25 directly imaged companions spanning masses of 3-90 $M_{\\rm{Jup}}$ and a=9-240 au. Using a hierarchical Bayesian mixture model, we test whether these five properties trace distinct underlying populations without preselecting on any particular variable. We find that the Bayesian evidence favors two populations over both one and three population models by factors of $\\approx980$ and $\\approx3$, respectively. The inferred mass ratio distributions of the two populations intersect near $q\\sim1\\%$. The lower mass-ratio companions (giant planets) have enhanced atmospheric carbon abundances relative to their host stars ($Δ[\\mathrm{C/H}]=0.52\\pm0.07$ dex) and preferentially low eccentricities and minimum stellar obliquities, similar to Jupiter. In contrast, the higher mass-ratio population (brown dwarf companions) has nearly stellar carbon abundances ($Δ[\\mathrm{C/H}]=0.08\\pm0.10$ dex) and a broader eccentricity distribution, resembling stellar binaries. We interpret these differences as evidence for two underlying populations, one planet-like and one star-like, consistent with formation through core accretion and gravitational fragmentation, respectively. As more exoplanets with Jupiter- and Saturn-like masses and separations are characterized, this framework can be extended to search for substructure within the planet-like population, potentially incorporating properties such as age, planet multiplicity, and stellar multiplicity.",
+   "authors": [
+    "Jerry W. Xuan",
+    "Brendan P. Bowler"
+   ],
+   "link": "https://arxiv.org/abs/2612.35665v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "core accretion"
+   ],
+   "summary_zh": "本研究通过层次贝叶斯混合模型分析25个直接成像伴星的大气碳丰度、轨道离心率、恒星自转倾角等五个性质,检验它们是否反映不同的underlying populations。研究发现贝叶斯证据强烈支持两个populations的存在(相对于单一和三个populations模型的证据因子分别为~980和~3),两个群体在质量比q~1%处相交。低质量比群体(类行星伴星)表现出碳丰度增强、离心率和恒星自转倾角较低的特征,类似于木星;而高质量比群体(褐矮伴星)则具有近恒星的碳丰度和更宽的离心率分布,类似于恒星双星。研究将这种差异解释为core accretion和gravitational fragmentation两种形成机制的证据。"
+  },
+  {
+   "id": "arxiv:2612.35594",
+   "title": "Leaky Dust Traps in Planet-Embedded Protoplanetary Disks: Robust Leakage across Codes and Dust-Diffusion Closures",
+   "abstract": "Pressure maxima outside planet-opened gaps can trap drifting dust, but global disk simulations show that these traps leak substantially. We test how strongly this leakage depends on the numerical scheme and on the dust-diffusion closure, using FARGO3D and Athena++ to simulate a planet of mass ratio $q \\equiv M_p/M_\\star = 3\\times 10^{-4}$ embedded in a disk with $α=10^{-2}$, over a range of grain Stokes number ${\\rm St}=0.01$--$0.1$. We find the two codes are consistent within a few percent for the ring mass, dust flux, and trapping efficiency. Like previous finding, we recover high level of leakage through the trap, passing through $\\gtrsim$97\\% of the inflowing supply by the end of the simulation (1500 periods) reaching a steady state (flux in = flux out) while maintaining the visibility of the rings. We further find the leakage to be consistent within sub-percent whether dust diffusion is explicitly carrying momentum changes or not, demonstrating the robustness of leaky traps. Physically, the leak is initially carried by diffusion across the ring's inner side. While the larger spiral-driven advection mostly cancels in the azimuthal average, it is able to carry the escaped dust on through the gap to the inner orbits. Two-dimensional simulations overestimate the efficacy of dust trapping as they lose the vertical variance of the radial pressure gradient profile, which stays negative at the midplane---as large grains settle closely to the midplane, they are sensitive to the midplane pressure gradient which locally slows down the grains but never completely halts them.",
+   "authors": [
+    "Fangyuan Yu",
+    "Rixin Li",
+    "Eve J. Lee"
+   ],
+   "link": "https://arxiv.org/abs/2612.35594v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "protoplanetary disk"
+   ],
+   "summary_zh": "本研究通过FARGO3D和Athena++两套独立数值代码，对行星开启的间隙外压力极大值形成的尘埃陷阱进行了系统模拟，检验了数值格式和尘埃扩散闭包对陷阱泄漏的影响。结果表明，尽管尘埃陷阱在中盘处可见，但约97%的流入尘埃最终会泄漏通过，这一高泄漏率在两套代码和不同扩散闭包间保持一致且稳健，物理机制为扩散最初穿过陷阱内侧，随后螺旋驱动平流将逃逸尘埃输运通过间隙。研究还揭示二维模拟高估了陷阱效率，因其忽视了竖直方向压力梯度的变化，而中盘处负压力梯度决定了大颗粒的运动行为。"
+  },
+  {
+   "id": "arxiv:2612.35518",
+   "title": "Birth radius trends of giant planets reflect the Galactic metallicity gradient",
+   "abstract": "Recent studies suggest giant planet hosts formed in the inner Galactic disc before migrating outwards. Given the radial metallicity gradient, however, this could reflect either an intrinsic preference for metal-rich hosts or enhanced formation at higher inner disc surface densities, mimicking a planet-metallicity correlation. We test these hypotheses using homogeneous Gaia DR4 data for 530 hot Jupiter (HJ), 103 TESS warm Jupiter (WJ), and 482 astrometric cold Jupiter (CJ) hosts alongside 88,720 field controls. Unmatched birth radii place HJ and CJ hosts 1.5 and 2.8 kpc inwards of the field. However, matching controls in metallicity and effective temperature eliminates the HJ offset and nearly all the CJ offset, while guiding radii agree with the field at fixed metallicity and age. Since older stars at fixed metallicity formed further inwards, we also model occurrence against age, accounting for age uncertainties and selection. For WJs and CJs unaffected by tides, we find a flat inward gradient of $-2\\pm9$ per cent per kpc, and injection tests exclude a proposed fivefold inner disc enhancement at $3.0σ$, primarily for super-Jupiters. On the other hand, hosts of short-period HJs appear younger and less evolved, broadly consistent with tidal decay, although age and radius remain degenerate and no kinematic trend is seen. Finally, anticorrelated GSP-Spec abundance errors induce an artificial $α$-enhancement in metal-rich hosts, biasing $[α/\\mathrm{Fe}]$-dependent birth radii inwards by 0.1-0.4 kpc. Our results suggest that giant planet birth radius trends reflect host metallicity and demographics rather than an intrinsic inner disc effect.",
+   "authors": [
+    "Mika V. Kontiainen"
+   ],
+   "link": "https://arxiv.org/abs/2612.35518v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "热木星与短周期行星",
+   "matched": [
+    "hot Jupiter",
+    "warm Jupiter"
+   ],
+   "summary_zh": "本研究利用Gaia DR4数据和TESS观测,分析530个热木星、103个温木星和482个冷木星宿主星的出生半径与银河系金属丰度梯度的关系。通过与经金属丰度和有效温度匹配的对照样本比较,发现热木星和冷木星的出生半径偏移主要源于宿主星的金属丰度和年龄特性,而非行星形成于内盘的内在物理效应。研究排除了超级木星在内盘高密度区域形成增强的假说,并指出GSP-Spec丰度误差会对出生半径估计产生系统偏差。"
+  },
+  {
+   "id": "arxiv:2612.34943",
+   "title": "Atmospheric Escape and Replenishment in Planetary Systems: The State of the Art in Theory and Observations",
+   "abstract": "The competition between atmospheric mass loss through escape to space versus replenishment by outgassing determines the formation, evolution, and ultimate fate of planetary atmospheres inside and outside the Solar System. New discoveries have been possible through space-based spectroscopy in a wide range of wavelengths, high-resolution ground-based spectroscopy in the optical and near-infrared, and in situ Solar System exploration. Providing theoretical models to interpret these observations remains an important challenge to advance our knowledge on the subject. On November 4-7, 2025, we held a science workshop entitled Atmospheric Escape and Replenishment in Planetary Systems, at the Space Telescope Science Institute. Our objective was to convene leading experts on theory, observations and instrumentation to answer key science questions related to atmospheric escape and replenishment. We identified which of these questions can already be answered, those that still need work and which ones will be the drivers for future research. In this manuscript, we provide a summary of the workshop and discuss strategies for advancing the field in light of new techniques, discoveries and new instruments.",
+   "authors": [
+    "Leonardo A. Dos Santos",
+    "Joshua D. Lothringer",
+    "Munazza K. Alam",
+    "Katherine A. Bennett",
+    "Madelyn I. Broome",
+    "Richard D. Chatterjee",
+    "Yixuan Chen",
+    "Yi Duann",
+    "Arika Egan",
+    "Kevin France",
+    "Leonardos Gkouvelis",
+    "Xuan Ji",
+    "Caroline Piaulet-Ghorayeb",
+    "Keighley E. Rockcliffe",
+    "Ethan Schreyer",
+    "Matthäus Schulik",
+    "Michael Zhang",
+    "Romain Allart",
+    "Grace Bischof",
+    "V. Abby Boehm",
+    "Hannah Diamond-Lowe",
+    "Achrène Dyrek",
+    "Makayla Frisse",
+    "Eric Gaidos",
+    "Joshua Krissansen-Totton",
+    "Skylar S. Larsen",
+    "Alexandra Lehtmets",
+    "Patrick McCreery",
+    "Georgia Mraz",
+    "Jaume Orell-Miquel",
+    "Emily K. Pass",
+    "Lakeisha M. Ramos Rosado",
+    "Morgan Saidel",
+    "Laura Schaefer",
+    "R. Sander Somers",
+    "Jessica J. Spake",
+    "Trent B. Thomas",
+    "A. A. Vidotto",
+    "Shreyas Vissapragada",
+    "Megan Weiner Mansfield",
+    "Andrea Caldiroli",
+    "Collin Cherubim",
+    "Anselmo Falorca",
+    "Renata Frelikh",
+    "Megan T. Gialluca",
+    "Keri Hoadley",
+    "George King",
+    "Fabio Lesjak",
+    "Matthew C. H. Leung",
+    "Ava Morrissey",
+    "Barron K. Nguyen"
+   ],
+   "link": "https://arxiv.org/abs/2612.34943v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "atmospheric",
+    "atmospheric escape"
+   ],
+   "summary_zh": "本研究综述了行星大气逃逸与补给的竞争机制如何决定太阳系内外行星大气的形成、演化和最终命运，整合了多波段空间分光、高分辨率地基分光以及原位探测等观测手段的最新发现。作者通过汇聚理论、观测和仪器专家，系统总结了大气逃逸与补给研究的关键科学问题、现有理论解释能力的局限，以及未来发展方向，为行星动力学研究提供了理论框架和观测策略。"
+  },
+  {
+   "id": "arxiv:2612.34337",
+   "title": "Long-Period Giant Planet are Preferentially Orbit-Aligned with Wide Stellar Companions, but Brown Dwarfs are Not",
+   "abstract": "Giant planets and brown dwarfs appear to differ in their orbital eccentricities and host star metallicities, and are also separated by the ``brown dwarf desert'', pointing to distinct formation histories. I examine whether this difference extends to their orbital alignments with wide (projected separation $s = 100$-5000~AU) stellar companions. Using the \"gold\" sample of systems with astrometric orbits from Gaia DR4 that are also in wide stellar binaries, I find that 66/92 (72%) of planetary-mass companions orbit in the same sense as the outer orbit, a significant ($p < 2\\times10^{-5}$) departure from the isotropic expectation. Above a threshold mass of $\\sim 15\\,M_\\mathrm{Jup}$, brown dwarfs show no such preference, similar to stellar triples with comparable inner and outer separations. A hierarchical mixture model for the mutual inclination distributions, based on an independent fit to Gaia DR4 epoch astrometry, finds $\\gtrsim$30% of planet-hosting wide binary systems in an aligned component with characteristic width $σ_ψ=$10-30$^\\circ$. This dichotomy in orbital alignments between giant planet and brown dwarf systems supports the picture that brown dwarfs form more like stars than giant planets, through turbulent fragmentation, and provides a new signature for distinguishing these two populations.",
+   "authors": [
+    "Samuel W. Yee"
+   ],
+   "link": "https://arxiv.org/abs/2612.34337v1",
+   "source": "arXiv (astro-ph.EP)",
+   "category": "系外行星观测",
+   "matched": [
+    "astrometry",
+    "astrometric"
+   ],
+   "summary_zh": "本研究利用Gaia DR4数据的金样本，检验了长周期巨行星与棕矮伴星的轨道排列差异。研究发现66/92（72%）的行星质量伴星与外层轨道同向旋转（p<2×10⁻⁵），而质量>15 M_Jup的棕矮伴星未表现出此偏好，与恒星三体系统行为相似。层次混合模型分析表明超过30%的行星宿主宽双星系统存在轨道排列结构（σ_ψ=10-30°）。这种巨行星与棕矮伴星轨道排列的二分性反映了棕矮伐形成更类似恒星（通过湍流碎裂），而非行星的形成途径，为区分这两个天体群体提供了新的观测特征。"
+  },
+  {
+   "id": "doi:10.3847/1538-4357/aec008",
+   "title": "Like Star, Like Planet: Investigating the Effects of [Fe/H] and Planet Properties on the Chemical Composition of Host Stars",
+   "abstract": "Abstract The chemical composition of a host star may be influenced by the presence of close-in planets. To investigate this planet–star connection, we homogeneously derived stellar parameters T eff , log g , [Fe/H] and abundances ( log ϵ ( X ) ) of nine refractory elements (Mg, Si, Ca, Sc, Ti, Cr, Mn, Fe, and Ni) using a spectral synthesis pipeline assuming 1D LTE atmospheric models. We applied this method to 139 stars from the HARPS and HARPS-N surveys, including confirmed planet hosts and stars without exoplanets. Our method was validated against Gaia-ESO benchmark stars, yielding precisions of T eff = 116 K, log g = 0.11 dex, [Fe/H] = 0.08. and log ϵ ( X ) = 0.12 dex. Through a chemical abundance doppelganger analysis, we find that planet hosts with −0.50 ≤ [Fe/H] ≤ −0.25 exhibit larger abundances (up to 0.25 dex) of α -elements (Mg, Si, Ti) compared to nonhosts; this difference diminishes with increasing [Fe/H]. For stars with [Fe/H] > 0, we observe a possible statistically significant anticorrelation ( p < 0.05) between the Ti abundance difference and m sin i [ M ⊕ ] from a bootstrap analysis. Conversely, stars with [Fe/H] > 0 show signs of a potential correlation between the iron-peak (Mn and Ni) abundance difference and planet orbital period, suggesting that stars with higher iron-peak compositions and [Fe/H] < 0 could host planets with longer orbital periods. Additionally, single-planet hosts show an α -element abundance difference up to 0.6 dex lower than stars hosting at least four planets. These findings indicate that exoplanet system diversity may be influenced by host star chemical composition, beyond just [Fe/H].",
+   "authors": [
+    "Francisco Mendez-Trujillo",
+    "Rana Ezzeddine",
+    "Jason Dittmann"
+   ],
+   "link": "https://doi.org/10.3847/1538-4357/aec008",
+   "source": "The Astrophysical Journal",
+   "category": "行星大气",
+   "matched": [
+    "atmospheric"
+   ],
+   "summary_zh": "本研究利用1D LTE光谱合成方法对139颗HARPS/HARPS-N恒星进行了均匀的恒星参数和9种难熔元素丰度测定，通过化学丰度对比分析探讨了行星与主星化学组成的相关性。结果表明，低金属丰度恒星（−0.50 ≤ [Fe/H] ≤ −0.25）的行星宿主具有更高的α元素丰度，而高金属丰度恒星中钛丰度与行星质量、锰镍丰度与轨道周期存在相关性，且多行星系统宿主的α元素丰度显著高于单行星系统宿主。这些发现表明行星系统多样性受主星化学组成的复杂调制，不仅限于[Fe/H]效应。"
+  },
+  {
+   "id": "doi:10.3847/2041-8213/aecd7e",
+   "title": "No Helium Detected in LHS 1140 b from Four JWST NIRISS/SOSS Transits",
+   "abstract": "Abstract In the effort to determine which low-mass exoplanets have atmospheres, LHS 1140 b remains one of the most favorable targets. Its large size (5.6 M ⊕ and 1.7 R ⊕ ) and relatively long orbital period (24.7 days) imply an atmosphere may be likely, and notably, recent interior models favor either a hydrogen-dominated “mini-Neptune” or a “water world” over a true terrestrial planet. Another possibility is that it has a helium-rich atmosphere. This hypothesis is supported by recent ground-based observations that detected the metastable helium triplet during transit. These observations indicated there may be current helium escape from the planet’s upper atmosphere, yet the signal was not detected during a subsequent observation, suggesting time-variable escape. Here we present four observations of LHS 1140 b with JWST NIRISS/SOSS, which covers the metastable helium triplet, obtained between 2023 and 2026. These observations span the epoch of the ground-based measurements, and although none were contemporaneous with the ground-based transits, all four are sensitive to helium absorption at the previously reported level. However, we detect no helium absorption in any visit. We reject the best-fit ground-based model at >3 σ in each visit, and find no clear trend in mass-loss with time. Our results demonstrate the reported ground-based detection is an outlier among the current nondetections. At this point, however, planetary variability cannot be excluded if detectable helium absorption occurs in ≲50% of transits. The nature of LHS 1140 b thus remains a mystery until future transmission and emission analyses are complete.",
+   "authors": [
+    "Katherine A. Bennett",
+    "Carlos Gascón",
+    "Jacob Lustig-Yaeger",
+    "Guangwei Fu",
+    "David K. Sing",
+    "Kevin B. Stevenson",
+    "Jonathan Brande",
+    "Munazza K. Alam",
+    "Jeff A. Valenti",
+    "Mercedes López- Morales",
+    "Sten J. Vermeiren",
+    "Megan Weiner Mansfield",
+    "Sarah E. Moran",
+    "Kristin S. Sotzen",
+    "Jegug Ih",
+    "Sarah Peacock",
+    "Ryan J. MacDonald"
+   ],
+   "link": "https://doi.org/10.3847/2041-8213/aecd7e",
+   "source": "The Astrophysical Journal Letters",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere"
+   ],
+   "summary_zh": "本研究用JWST NIRISS/SOSS在2023-2026年间对系外行星LHS 1140 b进行了四次过境观测,以检测其可能存在的氦逃逸信号。尽管之前的地基观测声称探测到了亚稳态氦三重态,但本研究四次观测均未检测到氦吸收,在每次观测中都以>3σ的置信度排除了地基检测模型。研究结果表明LHS 1140 b的大气性质仍待确认,除非该行星的氦逃逸具有显著的时间变率(检测率<50%)。"
+  },
+  {
+   "id": "doi:10.3847/1538-3881/aec95e",
+   "title": "Proposed Optimal Targets for a Lazuli ExtraSolar Coronagraph Reflected Starlight Exoplanet Campaign",
+   "abstract": "Abstract Direct detection and characterization of exoplanet atmospheres via reflected starlight enables probes of the composition of mature exoplanet systems (since flux is decoupled from age) at closer separations than via thermal emission (due to observations in visible wavelengths), and even probes of biosignatures. New and upcoming ground- and space-based platforms are enabling these observations for the first time. Recently, the 3 m Lazuli Space Telescope, from the Eric and Wendy Schmidt Observatory System, was announced, which will be equipped with the ExtraSolar Coronagraph (ESC) designed for reflected light gas giant exoplanet observations in visible wavelengths. In this paper, we present 27 known giant exoplanets that could make up an optimal first target list for these observations. This target list spans ages and temperatures of planets not probed before by direct imaging, but some of which will also be accessible to the Nancy Grace Roman Coronagraph Instrument and the ELT-METIS thermal imager, providing comprehensive atmosphere characterization and synergies. We discuss the science enabled by ESC observations of this target list and enhancements provided by future astrometric and radial velocity measurements.",
+   "authors": [
+    "Logan A. Pearce",
+    "Ewan S. Douglas"
+   ],
+   "link": "https://doi.org/10.3847/1538-3881/aec95e",
+   "source": "The Astronomical Journal",
+   "category": "系外行星观测",
+   "matched": [
+    "direct imaging",
+    "radial velocity",
+    "astrometric"
+   ],
+   "summary_zh": "本研究识别了27颗已知巨行星作为Lazuli空间望远镜上的系外日冕仪(ESC)在可见光反射光观测中的最优目标,这些目标覆盖了直接成像未曾探测过的行星年龄和温度范围。通过与Roman日冕仪和ELT-METIS热成像仪的协同观测,该目标列表将实现对系外行星大气的全面表征,同时天体测量和径向速度测量的改进将进一步增强科学收益。"
+  },
+  {
+   "id": "doi:10.3847/1538-3881/aec6a3",
+   "title": "GJ 523 b is a Massive, 220 Myr–old Mega-Earth, Likely on a Polar Orbit",
+   "abstract": "Abstract We use WIYN/NEID radial velocity measurements to confirm the planetary nature and measure the mass of the TESS transiting exoplanet candidate around the mid-K dwarf GJ 523 ( V = 9.23; K = 6.525). We find that GJ 523 b is on a 17.75 day orbit and has a radius of 2.56 ± 0.14 R ⊕ , a mass of 23.5 ± 3.3 M ⊕ , and a zero-albedo equilibrium temperature of 540 K. GJ 523 b’s high bulk density of 7.7 ± 1.8 g cm −3 and position on a mass–radius diagram implies a surprisingly low atmospheric mass fraction despite its relatively large mass. Additionally, we determine that the system has an age of 219 ± 81 Myr through a gyrochronological analysis of GJ 523 and its comoving companions. We also use the spectral-energy-distribution-derived stellar radius, the photometric rotation period, and the spectroscopic v sin i ⋆ to derive a stellar inclination of 19 . ° 0 ± 5 . ° 5, implying that GJ 523 b has a minimum orbital obliquity of 70 . ° 0 ± 5°.5. GJ 523 b’s high mass, apparent lack of a gas envelope, young age, and high orbital obliquity present a challenge to typical planet formation pathways, and at the moment there are not enough data on the system to definitively determine how GJ 523 b formed. Finally, we present a new observational classification for ultradense, sub-Neptune-sized exoplanets similar to GJ 523 b: the mega-Earths, planets with 2.1 ≤ R p ≤ 4 R ⊕ and ρ p ≥ 5.5 g cm −3 .",
+   "authors": [
+    "Maxwell A. Kroft",
+    "Thomas G. Beatty",
+    "Joseph M. Salzer",
+    "Claire Zwicker",
+    "Anastasia Triantafillides",
+    "Juliette Becker",
+    "Melinda Soares-Furtado",
+    "Jessi Cisewski-Kehe",
+    "Jack J. Lissauer",
+    "Tara Fetherolf",
+    "Tayt S. Armitage",
+    "Joseph R. Livesey",
+    "Ritvik Sai Narayan",
+    "Susanna Widicus Weaver",
+    "Ke Zhang",
+    "Allyson Bieryla",
+    "David R. Ciardi",
+    "Catherine A. Clark",
+    "Miranda Felsmann",
+    "Rachel B. Fernandes",
+    "Steve B. Howell",
+    "Michael B. Lund"
+   ],
+   "link": "https://doi.org/10.3847/1538-3881/aec6a3",
+   "source": "The Astronomical Journal",
+   "category": "系外行星观测",
+   "matched": [
+    "radial velocity",
+    "transiting exoplanet",
+    "planet candidate"
+   ],
+   "summary_zh": "本研究利用WIYN/NEID径向速度测量确认了环绕K型矮星GJ 523的TESS候选行星的真实性，并测定其质量为23.5±3.3M⊕、半径2.56±0.14R⊕。通过陀螺年代学分析确定系统年龄仅为219±81 Myr，同时结合恒星自转参数推断该行星轨道倾角最小为70°，表明其处于极地轨道。GJ 523 b具有高密度(7.7±1.8 g cm⁻³)、低大气质量分数、极端轨道倾斜和年轻年龄的特征组合，对传统行星形成理论提出挑战，本文提出\"超级地球\"这一新的观测分类来描述类似的超密集亚海王星行星。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202662964",
+   "title": "The IRIS project. I. XUE: ProDiMo models of internally and externally irradiated planet-forming disks around 0.3 -- 4.0 M_⊙ stars",
+   "abstract": "Most stars and planets form in massive star-forming regions, where protoplanetary disks are exposed to external far-ultraviolet (FUV) radiation from nearby O- and B-type stars. Remaining largely unknown, however, is the combined effect of internal stellar irradiation and external FUV fields on the terrestrial planet-forming disk region (łesssim,10 au). We modeled the effect of internal UV and X-ray and external FUV irradiation on mid-infrared gas-phase emission, disk midplane chemistry, and the carbon-to-oxygen (C/O) ratio measurable in the warm atmosphere of solar-like T,Tauri disks and Herbig Ae/Be disks, the progenitors of most giant planets. We simulated disk structures with the ProDiMo code and processed their mid-IR spectra with the FLiTs ray tracing code, convolved to the typical resolution of the JWST MIRI in medium resolution spectroscopy mode. (1) We built the Internal and External Radiation of Planet-forming Disks (IRIS) grid, comprising four sets of models spanning stellar masses of 0.3--4.0 M_⊙, including a stellar X-ray superflare (łog(E_ ̊m X / ) of ,∼,34--35) and an external FUV field of 10^4 G_0 (in Habing units). (2) External FUV irradiation enhances CH_3^+ and H_2 emission, while FUV-induced disk truncation retrieves internal-only irradiated inner disk chemistry. (3) A modest stellar X-ray superflare only produces a slight enhancement in hydrogen recombination emission. (4) H_2O, CO_2, and C_2H_2 mid-IR line ratios imply carbon-rich compositions (C/O ∼1--10) of the warm emitting atmospheric layers of T,Tauri and Herbig Ae/Be disks, primarily reflecting stellar irradiation, with little sensitivity to external irradiation. erg The IRIS grid provides a flexible framework for interpreting JWST and potentially future Extremely Large Telescope infrared disk observations in a large parameter space, combining central stellar and external radiation fields. Future modeling should include the impact of FUV-driven photoevaporative winds and X-ray radiative transfer and the effects of time-dependent X-ray irradiation on inner disk chemistry.",
+   "authors": [
+    "Jenny Frediani",
+    "Konstantin V. Getman",
+    "Peter Woitke",
+    "Bayron Portilla-Revelo",
+    "Eric D. Feigelson",
+    "Christian Rab",
+    "Arjan Bik",
+    "María Claudia Ramírez-Tannus",
+    "Rens Waters",
+    "Thomas Henning",
+    "Inga Kamp",
+    "Germán Chaparro",
+    "Sebastián Hernández",
+    "Simón Rodríguez",
+    "Pablo Cuartas-Restrepo",
+    "Andrew Winter",
+    "Thomas J. Haworth",
+    "Thomas Preibisch",
+    "Sierk E. van Terwisga",
+    "Veronica Roccatagliata",
+    "Alexis Brandeker"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202662964",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "atmospheric"
+   ],
+   "summary_zh": "本研究建立了IRIS模型网格,使用ProDiMo代码模拟恒星质量0.3-4.0M☉范围内,同时受内部恒星UV/X射线和外部FUV辐射的原行星盘结构与化学,并预测JWST MIRI可观测的中红外气相发射特征。研究发现外部FUV辐射增强CH₃⁺和H₂发射并导致盘截断,而H₂O、CO₂等分子的中红外线比揭示盘大气呈现碳富组成(C/O~1-10),主要由内部恒星辐射主导。该模型网格为解释JWST观测和未来ELT观测提供了灵活框架,可在大参数空间内综合考虑恒星和外部辐射场对行星形成区域化学结构的影响。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202662825",
+   "title": "The VLA Study at High Angular Resolution of Disc Substructures (V-SHARDS). Characterizing the dust content in the rings of GM Aur.",
+   "abstract": "Characterizing the dust content of protoplanetary disks is key to understanding the beginning stages of planet formation. We characterized the dust properties in the first (B40) and second (B84) rings of the transitional disk around GM Aur by modeling previously reported ALMA and new high-resolution VLA Ka (9.1 mm) observations. We inferred the radial variations in dust properties by modeling ALMA Band 6, 4, and VLA Ka observations, convolved at a common resolution of 70 mas. To better constrain the results, we incorporated informed priors from a lower-resolution (0.22\") dataset including Band 3 and 7 observations. We explored refractory organics (\"DSHARP\") and simple amorphous carbons (\"Zubko\") across a porosity grid (0%, 30%, 50%, 70%, 90%). The VLA Ka data resolve B40 and B84 as well as compact free-free emission at the star position. The multiwavelength observations of GM Aur are equally well reproduced by compact \"DSHARP\" and 90% porous \"Zubko\" grains. The two mixtures yield different optical properties, particularly at 9 mm, where \"DSHARP\" 0% predicts optical depths of ∼ 1 in B40. We measured the grain sizes in the 1-10 cm range for both B40 and B84. Within individual rings, we observed uniform grain sizes, suggesting that fragmentation or bouncing, rather than radial drift, acts as the primary growth barrier in GM Aur. The \"Zubko\" 90% model yielded dust masses of ∼ 67,M_⊕ in B40 and of sim43,M_⊕ in B84. The compact \"DSHARP\" model yielded sim173,M_⊕ and sim126,M_⊕, respectively.",
+   "authors": [
+    "Elena M. Viscardi",
+    "Enrique Macías",
+    "Carlos Carrasco-González",
+    "Sean Andrews",
+    "Guillem Anglada",
+    "Xue-Ning Bai",
+    "Til Birnstiel",
+    "John Carpenter",
+    "Claire J. Chandler",
+    "Catherine Espaillat",
+    "Mario Flock",
+    "Thomas K. Henning",
+    "Jane Huang",
+    "Andrea Isella",
+    "Haochang Jiang",
+    "Mayra Osorio",
+    "Laura M. Pérez",
+    "Christophe Pinte",
+    "Álvaro Ribas",
+    "Luca Ricci",
+    "Aníbal Sierra",
+    "David J. Wilner",
+    "Zhaohuan Zhu"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202662825",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "planet formation",
+    "protoplanetary disk"
+   ],
+   "summary_zh": "本研究利用ALMA和VLA Ka波段多波长观测，通过尘埃成分和孔隙度网格模型化分析了GM Aur过渡盘中两个尘埃环（B40和B84）的性质。结果表明两个环内的尘粒大小均匀分布在1-10厘米范围，说明碎裂和反弹而非径向漂移是主要的粒度增长障碍，同时推断出不同成分假设下的环质量分别约为43-126地球质量。这些高分辨率观测结果对理解行星形成早期的盘-行星相互作用及尘埃聚合过程具有重要意义。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202557550",
+   "title": "The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley",
+   "abstract": "Building a sample of planets with measured masses and radii is key to understanding the planetary population at the boundary between super-Earths and mini-Neptunes. Our goal was to constrain the masses of the two exoplanet candidates orbiting the M dwarf TOI-2285, which were previously validated using data from the TESS space mission. We obtained high-resolution spectroscopy with the CARMENES spectrograph, and we complemented the data with contemporaneous photometry from the Telescopi Joan Oró for a total span of about 600,d of observation. Precise radial velocities and activity indicators were extracted, analysed, and combined with archival data using a correlated noise model in the Gaussian Processes framework. The radial velocity signals of TOI-2285,b and c, with orbital periods of 13.64,d and 9.67,d and radii of 1.7 and 1.5,R_⊕, were not significantly detected. However, the new measurements allowed us to determine more precise system parameters and resulted in upper limits to the masses ($<3.3$ and $<3.8$,M_⊕ with 99.7% confidence) and densities ($<3.8$ and -3 with 99.7% confidence) of the planets. TOI-2285,b is located in the middle of the radius valley. It has a density below Earth's, with a water content $>45$% and with a likely inflated radius due to water steam in its volatile layers. TOI-2285,c lies near the peak of the planet radius distribution for super-Earths.",
+   "authors": [
+    "M. Perger",
+    "A. Psaridi",
+    "S. Dreizler",
+    "G. Anglada-Escudé",
+    "J. C. Morales",
+    "I. Ribas",
+    "J. A. Caballero",
+    "C. Cifuentes",
+    "E. Herrero",
+    "E. Marfil",
+    "E. Nagel",
+    "E. Pallé",
+    "H. M. Tabernero",
+    "P. J. Amado",
+    "P. Chaturvedi",
+    "A. Guijarro Román",
+    "A. P. Hatzes",
+    "Th. Henning",
+    "R. Luque",
+    "U. Merino",
+    "D. Montes",
+    "F. Murgas",
+    "G. Nowak",
+    "A. Quirrenbach",
+    "A. Reiners",
+    "A. Schweitzer"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202557550",
+   "source": "Astronomy & Astrophysics",
+   "category": "系外行星观测",
+   "matched": [
+    "radial velocity",
+    "planet candidate"
+   ],
+   "summary_zh": "本研究利用CARMENES高分辨率分光仪对M矮星TOI-2285周围的两颗系外行星进行径向速度观测，结合TESS数据和高斯过程相关噪声模型分析，获得了这两颗行星更精确的质量上限（分别<3.3和<3.8地球质量）和密度约束。研究发现TOI-2285b位于半径谷中部，密度低于地球且含水量>45%，半径可能因挥发层的水蒸汽而膨胀；TOI-2285c靠近超地球半径分布的峰值，这样的样本有助于理解超地球与迷你海王星之间的行星族群特征。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202663790",
+   "title": "The photoionization cross section of phosphine and its implication for PH_3 photodestruction",
+   "abstract": "Phosphine (PH_3), the stable hydride of phosphorus, is of particular astrophysical interest. It is known to be present in the atmosphere of gas giant planets in the Solar System and brown dwarfs, in circumstellar envelopes around asymptotic giant branch (AGB) stars, and it is also expected to trap phosphorus in exoplanet atmospheres. However, its photodestruction rate in these environments is poorly known. In this study, we determine the absolute photoionization cross section of phosphine as a function of photon energy and provide the branching ratios of the different photoionization products. We used tunable synchrotron radiation to ionize phosphine from its first ionization threshold up to 25 eV. The double imaging photoelectron photoion coincidence i2PEPICO spectrometer DELICIOUS 4 at synchrotron SOLEIL was employed to record the photoionization spectrum of PH_3$, which was then calibrated using the known absolute photoionization cross section of noble gases to determine the absolute photoionization cross section. Phosphine is found to be efficiently photoionized throughout the whole photon energy range. The main ionic fragment produced is PH_3^+ for photon energies below 13 eV and PH^+ for higher photon energies. We used the present data to evaluate the photodissociation and photoionization rate of PH$_3 under the interstellar and solar radiation fields, under the assumption that fluorescence has a minimal contribution shortward of 230 nm. Phosphine is found to dissociate faster than ionize, with the photoionization rate being 15,% and 1,% of the photodissociation rate under the interstellar and solar radiation fields, respectively. The photoionization of PH_3 in these environments would mainly lead to PH_3^+ and to a lesser extent to PH+$. The cross section and rate data provided can be used to model the photodestruction rate of PH$_3 in different types of astronomical environments.",
+   "authors": [
+    "Alexandre Zanchet",
+    "Jorge Alonso de la Fuente",
+    "Marcelino Agúndez",
+    "Gustavo A. García",
+    "Myriam Drissi",
+    "María Eugenia Corrales",
+    "Cristina Sanz-Sanz",
+    "Susana Gómez-Carrasco",
+    "Pedro Recio",
+    "Luis Ba ̃ n ares",
+    "Sonia Marggi Poullain"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202663790",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere"
+   ],
+   "summary_zh": "本研究利用同步辐射技术测量了磷化氢(PH₃)的光电离截面及其在2-25 eV能量范围内的碎片分支比，采用双成像光电子光离子符合谱仪获得了绝对截面数据。结果表明PH₃的光解速率远快于光电离速率（星际辐射场下光电离速率仅为光解速率的15%），为行星大气中磷化氢的光销毁过程建模提供了关键的物理数据支撑。"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202663400",
+   "title": "Spectroscopic and JWST analysis of the acetylene 13CCH2 isotopologue in protoplanetary disk spectra",
+   "abstract": "Mid-infrared spectra of disks around very low-mass stars (VLMS) taken with the James Webb Space Telescope (JWST) are rich in hydrocarbon emission features. High column densities of species such as acetylene (̊m C_2H_2) and its isotopologue for the isotopologue. have been identified. However, the spectroscopic database HITRAN currently reports only one ro-vibrationally resolved band in the mid-infrared region below 2000 cm -1 13 C We present an updated set of ro-vibrational transitions for in the mid-infrared, including several hot-band transitions associated with the fundamental. This updated spectroscopic dataset was used to improve the modelling of molecular emission and to test a proposed method to derive the ̊m C_2H_2 column density in VLMS disks. Previously published experimental data for and temperatures of 200--600 K. were re-analysed with a linear molecule ro-vibrational Hamiltonian. The obtained spectroscopic constants were subsequently used to calculate the transition frequencies and Einstein A_̊m ul coefficients of about 18,000 ro-vibrational transitions. A synthetic slab model grid was generated for using the new dataset and the available mid-infrared data in the HITRAN spectroscopic database for ̊m C_2H_2, spanning column densities of 10^14--10^24.5 cm -2 We present the most complete spectral line catalogue for relevant for the 13.7 m region, including transitions from levels up to 4 Comparing the new dataset to the HITRAN entry showed that the flux levels of the brightest peak of the Q branch, has previously been underestimated by up to a factor six. The updated spectroscopic data enable the quantitative interpretation of JWST spectra to a much higher accuracy. The simulated slab spectrum better captures several observed Q branches of hot bands such as the 2 at 13.91 m and at 13.98 m. With the new molecular data, we quantitatively showed that the peak Q-branch ratio of ̊m C_2H_2 and can be used to estimate column densities accurate to within an order of magnitude.",
+   "authors": [
+    "R. P. P. P. M. Rijpers",
+    "A. M. Arabhavi",
+    "M. Melosso",
+    "L. Bizzocchi",
+    "F. Tamassia",
+    "S. Alessandrini",
+    "C. Puzzarini",
+    "I. Kamp",
+    "S. Brünken"
+   ],
+   "link": "https://doi.org/10.1051/0004-6361/202663400",
+   "source": "Astronomy & Astrophysics",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "protoplanetary disk"
+   ],
+   "summary_zh": "本研究通过重新分析实验数据并利用线性分子转动-振动哈密顿量，为乙炔同位素¹³CCH₂生成了包含约18,000条转动-振动跃迁的完整光谱数据库，相比现有HITRAN数据库的精度提高了6倍。研究利用更新的分子数据建立了合成板模型网格（柱密度范围10¹⁴-10²⁴·⁵ cm⁻²），能够准确模拟JWST中红外光谱中的热带特征。通过定量分析C₂H₂和¹³CCH₂的Q支峰值比，该方法可用于估算原行星盘中的分子柱密度，精度达到一个数量级。"
+  },
+  {
+   "id": "doi:10.1093/mnras/stag2432",
+   "title": "LRG-BEASTS: High-altitude aerosols in the atmosphere of WASP-69 b using WHT/ACAM and NTT/EFOSC2",
+   "abstract": "Abstract We present the optical transmission spectrum of hot Jupiter WASP-69 b, a planet with a mass of 0.260 ± 0.017 MJup, a radius of 1.057 ± 0.047 RJup, and an equilibrium temperature of 963 ± 18 K. Our spectroscopic measurements of the planetary transit were obtained over five nights between 2016 and 2023, three nights with the ACAM instrument on the William Herschel Telescope (WHT) at the Roque de los Muchachos Observatory, covering wavelengths of 3500-9200Å, and two nights with the EFOSC2 instrument on the ESO New Technology Telescope (NTT) at La Silla, spanning the wavelength range 3380-7520Å. The measured transmission spectrum exhibits muted features, with variations between the visits. Our atmospheric retrievals favour a high-altitude cloud deck at mbar pressures for all visits. In addition, we find hints of Na I absorption in three of the five nights, however, the sodium signal remains insufficiently constrained for a robust detection, which is consistent with previous, conflicting reports of sodium detections. We further find effects of stellar contamination, as one transit shows a stellar spot crossing event and the transmission spectra display varying slopes in the bluer wavelength ranges between visits. Including the transit light source effect in the retrievals provides a better description of the data and we find that the visible stellar spot coverage varies within the observed period.",
+   "authors": [
+    "P Staudt",
+    "E Ahrer",
+    "C Piaulet-Ghorayeb",
+    "J Kirk",
+    "I Mendel",
+    "K Pinaree",
+    "A B Claringbold",
+    "T M Evans-Soma",
+    "S Gandhi",
+    "J McCormac",
+    "V Panwar",
+    "I Skillen",
+    "P J Wheatley"
+   ],
+   "link": "https://doi.org/10.1093/mnras/stag2432",
+   "source": "Monthly Notices of the Royal Astronomical Society",
+   "category": "行星大气",
+   "matched": [
+    "atmosphere",
+    "atmospheric",
+    "transmission spectr",
+    "aerosol"
+   ],
+   "summary_zh": "本研究通过WHT/ACAM和NTT/EFOSC2获取热木星WASP-69 b五次凌星的光学透射谱,发现该行星大气中存在毫巴压力高度的高空云层结构,并检测到可能的Na I吸收信号但约束条件不足。研究还识别出恒星污染效应的显著影响,包括恒星黑子穿越事件和不同观测间恒星可见黑子覆盖率的变化,这些需在大气反演中考虑恒星光源效应才能更好地解释观测数据。"
+  },
+  {
+   "id": "doi:10.1016/j.icarus.2026.117426",
+   "title": "Growth of icy dust particles through sintering caused by a heating event in a protoplanetary disk",
+   "abstract": "",
+   "authors": [
+    "Sin-iti Sirono"
+   ],
+   "link": "https://doi.org/10.1016/j.icarus.2026.117426",
+   "source": "Icarus",
+   "category": "行星形成与盘演化",
+   "matched": [
+    "protoplanetary disk"
+   ],
+   "summary_zh": "本研究探讨了原行星盘中加热事件引发的尘埃颗粒烧结过程如何促进冰尘团聚体的生长。通过建立热力学模型和数值模拟,我们量化了不同温度条件下冰的烧结速率及其对颗粒粒径分布的影响。研究表明,局部加热事件可以显著加快冰尘粒子的烧结速度,从而促进米粒级颗粒的快速生长,这为原行星盘中固体物质的高效集聚和行星胚胎的形成提供了新的物理机制。"
+  }
+ ],
  "2026-12-22": [
   {
    "id": "arxiv:2612.33023",
@@ -14250,567 +14766,6 @@
     "hot Jupiter"
    ],
    "summary_zh": "本研究基于TESS数据分析了环绕F、G、K型主序星的近距离行星（0.5–16天轨道周期）的出现率，发现不同谱型主星间的整体行星出现率相近（~10–13颗/百星），但热木星出现率随谱型变化明显（F型0.3%、G型0.5%、K型0.67%）。通过直接在出现率空间中建模海王星沙漠，发现该沙漠在较热的主星周围延伸到更长轨道周期，且K型主星周围的沙漠内行星数量约为F型的两倍，贝叶斯模型比较表明无需引入独立的海王星脊来解释观测数据。这些结果为行星形成和演化理论提供了关键的谱型依赖性约束。"
-  }
- ],
- "2026-10-22": [
-  {
-   "id": "arxiv:2610.29459",
-   "title": "Radio and high-energy variable emission from a multi-wavelength follow-up of the infant planet-hosting star V1298 Tau",
-   "abstract": "V1298 Tau is a very young and magnetically active K1V star which hosts a benchmark multi-planetary system to study planet formation and evolutionary history at the earliest stages. Between 2025 and 2026, we conducted a campaign to monitor the variability of V1298 Tau in radio (band C), X-ray, and NUV bands, with the support of publicly available contemporary optical light curve, and to investigate multi-band correlations to link the emission with stellar activity. Radio observations were carried out with the Karl G. Jansky Very Large Array (JVLA) in band C (4.5--6.5 GHz). X-ray and NUV observations were carried out with the Swift satellite over 20 days, ending one month before the begin of the radio campaign. We analysed the temporal variability of peak (integrated) fluxes in the C-band and of X-ray (NUV) luminosities on various timescales, comparing it with the variability observed in the high-cadence optical light curve collected by the ASAS-SN survey. We observed both radio and high-energy time variable emission. JVLA detected emission in 90\\% of the visits, switching between high ($\\geq$0.1 mJy/beam) and low flux states in matter of days or hours. The fluxes show moderate correlation with the optical light curve, suggesting modulation with the stellar rotation period. Except for one visit, dynamic spectral analysis does not reveal short-term (minutes) variability, nor is there any evidence of circularly polarised emissions. Overall, the radio observations can be explained as gyrosynchrotron and/or cyclotron emission from the corona, and linked to stellar magnetic activity. At high-energy, we detected significant variability in X-ray luminosity (within the range ~1.2--2.5x10$^{+30}$ erg/s), the decay phase of a stellar flare, and evidence of correlation with the optical flux. Our data confirm that V1298\\,Tau follows the near-linear Güdel-Benz relation.",
-   "authors": [
-    "M. Damasso",
-    "D. Viganò",
-    "R. Spinelli",
-    "S. Kaur",
-    "A. Petralia",
-    "Á. Sánchez-Monge",
-    "A. F. Lanza",
-    "A. Maggio",
-    "J. M. Girart",
-    "F. Borsa",
-    "F. Del Sordo",
-    "G. Ghirlanda"
-   ],
-   "link": "https://arxiv.org/abs/2610.29459v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "行星形成与盘演化",
-   "matched": [
-    "planet formation"
-   ],
-   "summary_zh": "本研究对年轻多行星宿主星V1298 Tau进行了2025-2026年期间的多波段监测活动，采用JVLA射电观测、Swift卫星X射线/紫外观测和光学数据，系统研究其射电和高能变时性与恒星磁活动的关联。观测结果表明V1298 Tau的射电和X射线均呈现明显时间变化，射电通量在数小时至数天尺度内在高低态间切换，与恒星自转周期调制的光学曲线中等相关；X射线光度变化显著，证实该源遵循Güdel-Benz关系，整体辐射可由日冕的回旋加速和回旋辐射解释。"
-  },
-  {
-   "id": "arxiv:2610.28896",
-   "title": "White dwarf pollution in wide binaries I: the effects of stellar evolution",
-   "abstract": "Context. Atmospheric pollution in white dwarfs is interpreted as evidence for the accretion of rocky material from remnant planetary systems. Wide binary companions can influence the delivery of planetary material onto white dwarfs, making it essential to understand the interplay between stellar evolution and binary perturbations. Aims. We investigate how uncertainties in stellar mass-loss histories affect the dynamical evolution of remnant planetary systems in wide binaries, and assess their relative importance compared with binary perturbations in driving the accretion of rocky material onto white dwarfs. Methods. We perform REBOUND N-body simulations incorporating time-dependent stellar parameters interpolated from MESA evolutionary tracks and tidal interactions, following the dynamical evolution up to the white dwarf stage. We explore two stellar-evolution models with distinct mass-loss histories for wide binary systems hosting a Jupiter-mass planet and a planetesimal disc, spanning a range of binary architectures. Results. The adopted stellar-evolution model has only a minor effect on the survival of the planet, mainly affecting the timing and efficiency of planetesimal delivery during the white dwarf stage. Instead, the architecture of the binary primarily controls the pollution outcome: wider binaries produce the highest rates of accretion onto the white dwarf, consistent with the observed prevalence of polluted white dwarfs in wide binaries. Moreover, planetesimal reservoirs remain long-lived, with survival times increasing with binary separation, enabling Gyr-long metal pollution. Conclusions. Our results suggest that the architecture of wide binaries, rather than uncertainties in stellar evolution, is the dominant factor controlling the dynamical delivery of rocky material onto white dwarfs.",
-   "authors": [
-    "Constanza Norambuena",
-    "Carolina Charalambous",
-    "Claudia Aguilera-Gómez"
-   ],
-   "link": "https://arxiv.org/abs/2610.28896v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "行星形成与盘演化",
-   "matched": [
-    "planetesimal"
-   ],
-   "summary_zh": "本研究通过REBOUND N体模拟探讨了宽双星系统中恒星演化不确定性对残存行星系统动力学演化的影响，采用MESA演化轨迹和潮汐作用模型追踪从主序星到白矮星阶段的演化过程。研究表明，恒星演化模型对行星存活率影响较小，而双星构型是控制岩质物质吸积效率的主导因素，更宽的双星分离能产生更高的吸积速率并维持行星碎片长期存在。结论是双星构型而非恒星演化不确定性是控制岩质物质动力学输运到白矮星的主要因素。"
-  },
-  {
-   "id": "arxiv:2610.28755",
-   "title": "Systematic Uncertainties in Rocky Exoplanet Reflected Light from Incomplete Laboratory BRDF Measurements",
-   "abstract": "The first observations of short-period rocky exoplanets have initiated the era of terrestrial exoplanet characterization. The interpretation of these observations relies on forward models used in atmospheric and surface retrieval frameworks. While atmospheric modeling is supported by extensive laboratory datasets of molecular opacities, the experimental basis for rocky surface characterization remains limited. Most reflectance libraries of planetary analog materials provide spectra measured at a single illumination and viewing geometry, constraining the spectral behavior but not its full angular scattering properties. We show that incomplete angular coverage in laboratory bidirectional reflectance measurements introduces an intrinsic systematic uncertainty in the interpretation of rocky exoplanet observations. We demonstrate that multiple combinations of photometric parameters can reproduce the same laboratory reflectance spectrum while predicting different angular scattering behaviors and disk-integrated observables. We propagate this non-uniqueness to reflected-light phase curves, geometric albedos, and planet-star contrast ratios between $0.5$--$1.7\\,μ$m, representative of the spectral range targeted by future direct-imaging missions such as the HWO. We find that single-geometry laboratory spectra produce large uncertainties in predicted signals, particularly at small phase angles. Simplified assumptions adopted in exoplanet studies, such as isotropic scattering can additionally introduce systematic biases. Using multi-angular laboratory measurements from the Bloomsburg University Goniometer dataset, we show that the uncertainty in predicted observables collapses once angular scattering behavior is directly constrained. Our results demonstrate that multi-angular measurements are required to construct physically predictive reflected-light models of rocky exoplanets.",
-   "authors": [
-    "Leonardos Gkouvelis",
-    "Michael K. Shepard",
-    "Paul Helfenstein",
-    "Francisco J. Pozuelos",
-    "Renyu Hu"
-   ],
-   "link": "https://arxiv.org/abs/2610.28755v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "系外行星观测",
-   "matched": [
-    "direct imaging"
-   ],
-   "summary_zh": "本研究通过对比单几何与多角度实验室BRDF测量数据,揭示了不完整角度覆盖在rocky系外行星反射光观测中引入的系统性不确定性。我们表明,相同的单几何反射光谱可对应多种光度参数组合,导致预测的相位曲线、几何反照率和星-行星对比度在0.5-1.7 μm波段出现显著差异(1.7倍以上)。研究证明利用多角度实验室测量数据可有效约束角散射行为,从而大幅降低这些不确定性,为HWO等未来直接成像任务的Rocky系外行星大气和表面反演提供更可靠的物理模型基础。"
-  },
-  {
-   "id": "arxiv:2610.28736",
-   "title": "Saturation Level of the Streaming Instability",
-   "abstract": "In proto-planetary disks, gas turbulence can cluster dust grains and catalyze the formation of planetesimals. This process depends on the strength of the turbulence. Here, we evaluate the turbulence strength that is induced by the streaming instability. Based on the amount of free energy available, we estimate the viscous parameter to be alpha ~ St Pi^2 f(epsilon), where St (< 1) is the Stokes number of the streaming grains, Pi is the dimensionless pressure gradient, and f (epsilon) is an explicit function of epsilon, the local dust-to-gas density ratio. This estimate explains the results of many previous studies, and is also supported by our additional tailor-made simulations. We discuss two easy applications of our result, one is a self-consistent dust scale height, one is the astrophysical relevance of a pressure bump. Lastly, while this work allows one to characterize the streaming turbulence, we emphasize our current inability to connect the strength of turbulence to the formation of planetesimals.",
-   "authors": [
-    "Yanqin Wu",
-    "Xuqi Chen",
-    "Joshua Bromley"
-   ],
-   "link": "https://arxiv.org/abs/2610.28736v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "行星形成与盘演化",
-   "matched": [
-    "planetesimal"
-   ],
-   "summary_zh": "本研究通过分析原行星盘中流动不稳定性产生的湍流能量，建立了湍流强度与粒度参数、压力梯度和尘气比的定量关系：α ~ St Pi² f(ε)。该理论预测得到多个前期研究结果的验证和额外数值模拟的支持，并可应用于估计尘埃标度高度和压力凸起的天体物理意义。然而，作者指出当前仍无法将湍流强度与行星小体形成过程相关联。"
-  },
-  {
-   "id": "arxiv:2610.28575",
-   "title": "A sub-Earth-sized TESS planet candidate in the nearby M-dwarf binary GJ 774, most likely orbiting GJ 774 A (TIC 351339274)",
-   "abstract": "Small planets transiting the nearest M dwarfs are the terrestrial planets most accessible to detailed characterisation. We report a sub-Earth-sized transiting planet candidate in the wide (17.6\") M-dwarf binary GJ 774 at 12.86 pc, most likely orbiting the M2.5 primary GJ 774 A (TIC 351339274). The signal was a SPOC multi-sector threshold-crossing event (MES = 7.95) and is not a TESS Object of Interest. In eight TESS sectors (2019-2026) a 1.28-h transit recurs every 4.225138 +/- 0.000010 d with a box-mean depth of 365 +/- 32 ppm in A's light. The 2026 data, which entered neither the SPOC search nor our selection, show it at the ephemeris predicted from 2019-2023 data (304 +/- 43 ppm; none of 10^5 phase-scrambled versions of the 2026 data is as deep). The per-target false-alarm probability is < 0.03 at 95%. Odd/even, secondary-eclipse, archival-plate and Gaia radial-velocity tests exclude unrelated blended eclipsing binaries and eclipsing companions on 4.2-d orbits, and hierarchical eclipsing binaries are improbable. The stars are 0.85 TESS pixel apart, so the TRICERATOPS false-positive probability (0.26) is set by a planet on GJ 774 B. B is disfavoured because its own light does not dim enough: PRF-deblended photometry gives 109 +/- 115 ppm in B's light, against 1089 ppm required if B were the host. Conditional on a point source at A or at B, the joint host model gives P(A)=0.59-0.97 (0.97 for the native target-pixel baseline). Over all sectors the PRF photometry is consistent with A, but in the out-of-sample 2026 data 40% of the deficit appears at B's position, an unexplained 2-3 sigma (PSF-model and depth dependent) tension with host A. On A the planet has R_p=0.70 +/- 0.06 R_Earth, S=15.0 +/- 1.8 S_Earth and T_eq=548 +/- 16 K. It is not validated; resolved ground-based photometry of the pair would test host B directly.",
-   "authors": [
-    "Jaden Tripp"
-   ],
-   "link": "https://arxiv.org/abs/2610.28575v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "系外行星观测",
-   "matched": [
-    "radial velocity",
-    "planet candidate"
-   ],
-   "summary_zh": "我们利用TESS多个观测周期的数据在近距离M矮星双星GJ 774中发现了一个亚地球质量的凌星行星候选体,该候选体最可能围绕主星GJ 774 A运行,公转周期为4.225天,半径约0.70地球半径。通过多种假阳性检验(包括奇偶传递、次级食、视差速度和分层食双星检验)以及光谱能量分布(TRICERATOPS)分析,我们排除了大部分可能的假阳性信号,虽然伴星GJ 774 B仍存在约26%的假阳性概率。该行星仍需通过地基分辨率光学观测进行确认验证,但其在邻近M矮星上的发现为进行详细的行星特征研究提供了机遇。"
-  },
-  {
-   "id": "arxiv:2610.28533",
-   "title": "TOI-3686: A Hot Jupiter and Sub-Neptune In A 2:1 Mean-Motion Resonance",
-   "abstract": "Hot Jupiters are typically thought to be \"lonely\", but a small and growing subset of them have been found to have nearby planets in the same system. We present the discovery of a new member of this class of systems, TOI-3686. TOI-3686 c is a hot Jupiter with $P_\\mathrm{orb} = 5.078$ days detected by NASA's TESS mission that shows peak-to-peak transit timing variations (TTVs) of 40 minutes, amongst the largest ever observed for a hot Jupiter. A subsequent search of the TESS data revealed the transits of a second planet, TOI-3686 b, a sub-Neptune with $P_\\mathrm{orb} = 2.54$~days and peak-to-peak TTVs of 10 hours, $\\sim 16\\%$ of its orbital period. We characterized the system through photodynamical modeling of photometry from TESS and ground-based facilities, as well as radial velocity measurements from the NEID and MAROON-X spectrographs. We find that the two planets in the TOI-3686 system are deep in a 2:1 mean-motion resonance, making this the only hot Jupiter system currently known to be in a truly resonant configuration, which may be related to its $\\lesssim1$~Gyr system age. Systems like TOI-3686 likely formed through a dynamically quiescent pathway and were captured into resonance after migration through a disk, and may represent the high-mass end of processes that occur in compact systems of smaller planets.",
-   "authors": [
-    "Samuel W. Yee",
-    "Tarisai Dziire",
-    "Karen A. Collins",
-    "Luke G. Bouma",
-    "Daniel Tamayo",
-    "Erik A. Petigura",
-    "Allyson Bieryla",
-    "David W. Latham",
-    "Samuel N. Quinn",
-    "Joshua N. Winn",
-    "Joel D. Hartman",
-    "Boris S. Safonov",
-    "Raquel Forés-Toribio",
-    "Jose A. Muñoz",
-    "Khalid Barkaoui",
-    "Richard P. Schwarz",
-    "Francis P. Wilkin",
-    "Paul Benni",
-    "Krzysztof Bernacki",
-    "Nikita Chazov",
-    "Eric G. Hintz",
-    "Glauk Hizmo",
-    "George Iwaszek",
-    "Adam Popowicz",
-    "Manfred Raetz",
-    "Miquel Serra-Ricart",
-    "Gregor Srdoc",
-    "Denise C. Stephens",
-    "Joseph Williams",
-    "Valerio Bozza",
-    "Otabek Burkhonov",
-    "Roger Dymock",
-    "Salokhiddin Sh. Ergashev",
-    "Karen Fischer",
-    "Cristilyn N. Gardner-Watkins",
-    "Ferran Grau Horta",
-    "Adam Lark",
-    "Katherine Linnenkohl",
-    "Ken Mason",
-    "Edward J. Michaels",
-    "Owen A. J. Mitchem",
-    "Seth M. Pritchard",
-    "Lauren A. Sgro",
-    "Neil B. Thomas",
-    "Siegfried Vanaverbeke",
-    "Pieter Vuylsteke",
-    "Jeroen Audenaert",
-    "Keith Horne",
-    "Felipe Murgas",
-    "Emma Nabbie",
-    "Enric Palle",
-    "Ramotholo Sefako",
-    "Avi Shporer"
-   ],
-   "link": "https://arxiv.org/abs/2610.28533v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "系外行星观测",
-   "matched": [
-    "radial velocity",
-    "transit timing"
-   ],
-   "summary_zh": "本研究报道了TOI-3686系统中热木星与亚海王星的发现,该系统展现出异常大的过境时间变化(热木星40分钟、亚海王星10小时),通过TESS光度测光、地面观测和NEID/MAROON-X径向速度数据的光动力学建模确认两颗行星处于2:1平均运动共振中。这是目前已知唯一处于真正共振构型的热木星系统,其年龄≲1 Gyr,表明该系统可能通过动力学平静的途径形成并在盘迁移后被捕获进入共振,代表了紧凑行星系统中高质量端的动力学过程。"
-  },
-  {
-   "id": "arxiv:2610.28518",
-   "title": "Two Validated Planets and 179 Candidates From a TESS Faint Star Transit Search in the ULTRASAT Fields",
-   "abstract": "The TESS mission is designed to survey the entire sky to find planets most amenable to follow-up observations, and transit searches have therefore focused specifically on bright targets. Faint stars ($T_{mag}>13.5$) have not been systematically searched for planets, despite TESS having the sensitivity necessary to do so, therefore representing a promising avenue for increasing TESS's scientific yield. We utilized TESS's sensitivity for faint stars in particular to find more planets for joint optical-UV studies of exoplanet transits. Observing transits in both UV and optical gives insight into exoplanet atmosphere composition and evolution and remains relatively unexplored due to the lack of UV-capable instruments. ULTRASAT is an upcoming UV space telescope that will perform a high cadence survey suitable for observing exoplanet transits. To increase the sample size of planets capable of observations with ULTRASAT, we performed a transit search of faint stars down to $T_{mag}=16$ in the ULTRASAT high cadence survey fields using TESS light curves optimized for faint stars. Our search recovered 262 planet candidates, of which 181 are new to this work. We also statistically validated 2 of those candidates as bona fide planets. Finally, we estimated the ULTRASAT SNR of both new and existing planet candidates, and found that 113 targets will be detectable with ULTRASAT, which would facilitate the largest study of transiting planets in the visible and UV. This work demonstrates the power of TESS to detect exoplanets around faint stars and provides a catalog of well-vetted transiting planet candidates to observe with ULTRASAT.",
-   "authors": [
-    "Matthew Lastovka",
-    "Thomas Barclay",
-    "Robert F. Wilson",
-    "Emily A. Gilbert"
-   ],
-   "link": "https://arxiv.org/abs/2610.28518v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "系外行星观测",
-   "matched": [
-    "planet candidate"
-   ],
-   "summary_zh": "本研究通过优化的TESS光曲线分析方法,在ULTRASAT巡天视场中系统搜索了暗星(Tmag≤16)周围的行星,发现262个行星候选体(其中181个为新发现),并统计验证了其中2颗为真实行星。研究估算了113个目标的ULTRASAT信噪比,这些目标可用于进行迄今最大规模的可见光-紫外联合行星凌日观测,为探索系外行星大气组成和演化提供了宝贵的样本。"
-  },
-  {
-   "id": "arxiv:2610.28485",
-   "title": "A Solar Optical Clock",
-   "abstract": "Precision spectroscopy underpins quantum sensing, atomic timekeeping, and the search for terrestrial-mass exoplanets. Finding an Earth-Sun analog requires fractional splitting of spectral features that rivals the precision of the best laboratory spectroscopy. This corresponds to resolution of a few parts in $10^5$ of a typical stellar spectral line, or a Doppler velocity precision of less than 10 cm s$^{-1}$. Only a few astrophysical spectrometers reach this regime, and only by dispersing starlight with large gratings and averaging thousands of lines. Here, we show that comparable precision can be achieved on a single solar line by leveraging techniques used in quantum sensors and optical clocks. A laser is frequency-locked to the 1565 nm solar Fe I line by coupling to a single mode of the solar thermal field and counted against an optical frequency comb referenced to the SI second, thus creating a solar optical clock. Operating at the fundamental photon-noise limit of thermal heterodyne spectroscopy, we achieve centroid precision of one part in $10^9$ of the optical frequency, or 30 cm s$^{-1}$ in radial velocity. We recover the Sun's five-minute acoustic oscillations and the expected Rossiter-McLaughlin signal during a solar eclipse. Combining these techniques from quantum sensing with a thirty-meter-class telescope could enable our demonstrated precision on the nearest Sun-like stars in a few hours. Multiplexing such absolute frequency measurements across lines with different magnetic sensitivity and formation depth would reduce averaging time and help disentangle stellar granulation and activity from the Doppler signature of terrestrial exoplanets, providing new approaches to address some of the most demanding measurements in astrophysical spectroscopy.",
-   "authors": [
-    "Connor Fredrick",
-    "Ryan K. Cole",
-    "Ryan Terrien",
-    "Suvrath Mahadevan",
-    "Scott A. Diddams"
-   ],
-   "link": "https://arxiv.org/abs/2610.28485v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "系外行星观测",
-   "matched": [
-    "radial velocity"
-   ],
-   "summary_zh": "本研究利用量子传感和光学钟技术对太阳1565 nm铁谱线进行精密频率锁定，通过与光频梳比对实现了光学频率十亿分之一的质心精度（30 cm/s径向速度精度），并成功探测到太阳五分钟声振荡和日食期间的Rossiter-McLaughlin信号。这一方法通过单条谱线达到了传统大光栅分光仪平均数千条谱线才能获得的精度，为地球质量系外行星搜索提供了新的技术路径。将该技术应用于三十米级望远镜观测类太阳星，可在数小时内实现相同精度，并通过多谱线磁敏感性分析有效区分恒星活动与行星信号，显著推进系外行星动力学研究的精度极限。"
-  },
-  {
-   "id": "arxiv:2610.28117",
-   "title": "The T-matrix method for modeling the optical properties of grains in exoplanetary atmospheres",
-   "abstract": "Observations of exoplanetary atmospheres have revealed a rather complex co-existence between the gaseous and condensed phases, ranging from atmospheres apparently covered in clouds to clear ones, across a myriad of intermediate regimes. The interaction between solids and stellar radiation is of fundamental importance when forward or retrieval models are compared to observations. The simplest approach is to assume spherical particles, whose scattering and absorption properties are readily computed with Mie theory. More advanced computational methods, however, can also treat non-spherical condensates. Among these, the transition matrix approach has proven to provide a rigorous and efficient calculation of the extinction by non-spherical particles over a broad range of sizes and refractive indices. We here focus on the absorption and scattering cross sections of forsterite, spinel and silicon monoxide from the near to the far infrared range for particles of different sizes, with shapes ranging from compact ensembles of spheres to porous aggregates. We find that, depending on the size and the configuration chosen, the differences in extinction can be as high as a factor of 2-3, with structured grains being more efficient absorbers in the near infrared for sizes greater than 1 $μ$m. In a fiducial transmission spectrum we show that in the $λ= 1-5\\,μ$m range the amount of spherical material needed to match the contribution of the structured grains can be a factor 2 higher. Such calculations, available for the community through a Zenodo repository, prove to be useful for interpreting recent and future observations of exoplanetary atmospheres.",
-   "authors": [
-    "Giambattista Aresu",
-    "Giovanni La Mura",
-    "Giacomo Mulas",
-    "Cesare Cecchi-Pestellini",
-    "Maria Antonia Iatì",
-    "Shadi Rezaei",
-    "Antonino Petralia",
-    "Daniele Locci",
-    "Giuseppina Micela",
-    "Franz Saija",
-    "Rosalba Saija"
-   ],
-   "link": "https://arxiv.org/abs/2610.28117v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "行星大气",
-   "matched": [
-    "atmosphere",
-    "transmission spectr"
-   ],
-   "summary_zh": "本研究采用T矩阵方法计算系外行星大气中非球形颗粒(橄榄石、尖晶石、一氧化硅)在近红外到远红外波段的消光特性,对比了不同粒度和形态(从紧密球体堆积到多孔聚集体)颗粒的吸收散射截面差异。研究发现结构化颗粒的消光系数可相差2-3倍,在1μm以上波长范围内结构颗粒的吸收效率更高,等效球形颗粒的质量需增加2倍才能匹配其贡献。这些计算结果为系外行星大气观测的正演和反演模型提供了关键参考。"
-  },
-  {
-   "id": "arxiv:2610.27788",
-   "title": "When the core ate the atmosphere",
-   "abstract": "The initial volatile element inventories in a planet's atmosphere, mantle, and core are established by delivery and transport during planetary growth. Conversely, the volatile abundances of Earth's planetary reservoirs record its accretion pathway. We model here volatile transport during planet formation for two different delivery scenarios, via pebble and planetesimal accretion, to predict the volatile inventories of proto-Earth at the end of its main accretion phase. We find that the distributions of volatiles between the atmosphere, mantle, and core exhibit strong sensitivity to volatile delivery timing, metal-silicate partition coefficients, atmosphere-magma solubilities, and planet mass. In particular, the early volatile delivery expected in pebble accretion scenarios substantially enhances core sequestration of hydrogen and carbon relative to continuous delivery during incremental planetesimal accretion. With our fiducial partition coefficients, the pebble accretion model produces a 760 bar carbon-dominated atmosphere with 39 bar of hydrogen and water and a few bars of nitrogen, consistent with volatile concentration estimates for bulk silicate Earth including the atmosphere. The corresponding planetesimal accretion model produces a more massive ($\\sim$$1350$ bar) atmosphere with similar composition. The core stores $\\sim$$70$% of both the H and the C budget in the early-delivery scenario, but $\\lesssim$$50$% in the corresponding continuous delivery scenario. Overall our results demonstrate that substantial amounts of volatiles are sequestered into rocky planet cores during planet formation and that the volatile inventory of bulk silicate Earth was likely established already during the magma ocean phase of planet formation.",
-   "authors": [
-    "Vera Sparrman",
-    "Anders Johansen"
-   ],
-   "link": "https://arxiv.org/abs/2610.27788v1",
-   "source": "arXiv (astro-ph.EP)",
-   "category": "行星形成与盘演化",
-   "matched": [
-    "planet formation",
-    "pebble accretion",
-    "planetesimal"
-   ],
-   "summary_zh": "本研究通过建立行星吸积过程中挥发元素在大气、地幔和核中的运输模型，比较了流星体吸积和卵石吸积两种情景下原始地球的挥发元素分配。研究发现挥发元素的分配对吸积时间、金属-硅酸盐分配系数和大气-岩浆溶解度等因素高度敏感，其中早期交付（流星体吸积）会显著增加氢和碳向地核的迁移。结果表明地球硅酸盐体的挥发元素库存主要在岩浆洋阶段就已确立，地核在行星形成期间封存了大量挥发元素（早期交付情景中约70%的H和C）。"
-  },
-  {
-   "id": "doi:10.3847/1538-3881/aea57d",
-   "title": "The Sensitivity of TESS to Transiting Planets in TOIs with Close-in Stellar Companions",
-   "abstract": "Abstract High-resolution imaging with optical speckle interferometry has revealed that many transiting exoplanet host stars possess close-in stellar companions. The objective of this study is to quantify how the presence of these companions impacts the ability of TESS to detect the transits of small planets. We accomplish this by examining 2052 TESS Objects of Interest (TOIs) that appear to be single-star systems based on speckle interferometric observations as well as 188 TOIs in unresolved (<1 . ″ 2) stellar binaries. For each planet, we take its transit signal-to-noise ratio (SNR), radius, and orbital period from the TOI catalog and, for planets in stellar binaries, we correct the radius for dilution by the companion. By applying a scaling relation to the measured transit SNR of each TOI in our sample, we determine the detectability of transits in each TOI as a function of both planet radius and orbital period. When applied to the full sample, this procedure elucidates the sensitivity of TESS to transiting planets as a function of binarity, host-star spectral type, planet radius, and planet orbital period. These sensitivity grids quantify the bias against the detection of small planets in unresolved binaries by TESS and show that there is a particularly low sensitivity to planets transiting secondary stars in unresolved binaries, especially as the magnitude difference between the stars increases. These sensitivity grids are available for download to facilitate their use in other studies.",
-   "authors": [
-    "Colin Littlefield",
-    "Kathryn V. Lester",
-    "David R. Ciardi",
-    "Steve B. Howell"
-   ],
-   "link": "https://doi.org/10.3847/1538-3881/aea57d",
-   "source": "The Astronomical Journal",
-   "category": "系外行星观测",
-   "matched": [
-    "transiting exoplanet"
-   ],
-   "summary_zh": "本研究利用光学干涉仪观测的2052个单星系统和188个未分解的食双星系统的TESS目标,通过分析凌日信噪比、行星半径和轨道周期,定量评估了伴星对TESS探测小行星凌日的灵敏度的影响。研究结果表明,未分解的食双星系统中存在凌日信号稀释效应,TESS对于在伴星上凌日的行星的灵敏度特别低,这种灵敏度的降低随着两星星等差的增加而更加显著。所获得的灵敏度网格可用于量化TESS对小行星探测的偏差,为后续行星统计学研究提供重要参考。"
-  },
-  {
-   "id": "doi:10.3847/1538-3881/aeaa4a",
-   "title": "Evidence for an Extended Hydrogen Outflow on WASP-12 b",
-   "abstract": "Abstract Recent observations of atmospheric escape from planets orbiting early-type stars indicate that planets with higher Roche filling factors have significantly higher mass-loss rates. For three of these planets, full-orbit observations have revealed the presence of large leading and trailing tails of escaping planetary material. These 3D outflow geometries encode information about the underlying outflow physics, and can also be used to constrain their stellar wind properties and to predict their long-term orbital evolution. We present new evidence for extended H α and H β absorption from escaping hydrogen for a fourth planet, WASP-12 b. We observed WASP-12 b with the Keck Planet Finder on Keck I over a period of approximately 8 hr centered on the transit. We find an H α and H β absorption signal in the stellar rest frame that is strongest during the transit (H α amplitude: 2.66% ± 0.25%, H β amplitude: 2.88% ± 0.43%), with evidence of both pre- and posttransit absorption. This measurement is consistent with outflow models where the escaping gas overflows the planet’s Roche lobe and is advected into the stellar rest frame before being tidally sheared into extended tails. This outflow behavior is qualitatively similar to previous H α observations of this planet as well as observations of extended outflows from other gas giants orbiting early-type stars. Longer-baseline observations spanning a full planetary orbit are required in order to fully map the extent of WASP-12 b’s outflow.",
-   "authors": [
-    "Morgan Saidel",
-    "Shreyas Vissapragada",
-    "Heather A. Knutson",
-    "Aaron Householder",
-    "Morgan MacLeod",
-    "Adam Jensen",
-    "Howard Isaacson",
-    "Judah Van Zandt",
-    "Fei Dai"
-   ],
-   "link": "https://doi.org/10.3847/1538-3881/aeaa4a",
-   "source": "The Astronomical Journal",
-   "category": "行星大气",
-   "matched": [
-    "atmospheric",
-    "atmospheric escape",
-    "mass-loss rate"
-   ],
-   "summary_zh": "本研究通过Keck行星探测器对WASP-12b进行约8小时的凌星观测,检测到氢原子(Hα和Hβ)在恒星静止参考系中的吸收信号,在凌星期间强度最强,并在凌星前后均有吸收证据。观测结果与行星大气逃逸模型相符,表明该行星逃逸气体溢出洛希瓣后被吸积进恒星静止系并最终被潮汐力拉伸成延伸尾流,这一行为与其他绕早型星运行的气态巨行星的观测结果定性一致。该研究补充了行星大气逃逸的3D几何结构证据,有助于约束恒星风特性并预测行星长期轨道演化。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202661986",
-   "title": "Spectroscopic monitoring of long secondary period variables. The case of J-type carbon stars",
-   "abstract": "Long-secondary-period (LSP) variables are a subclass of long-period variables whose origin is a matter of debate. The current leading hypotheses involve binarity or non-radial pulsations. We aim to investigate the spectroscopic signatures associated with the LSP variability by targeting two J-type carbon stars exhibiting an LSP - VZ Per and UV Cam - and further constrain its origin. Decade-long spectroscopic monitoring was used to obtain a long-term radial-velocity (RV) curve for the two stars. From a frequency analysis, we isolated an LSP signal. The retrieved periodicity was then compared with changes in spectral profiles and available light-curve variability to further constrain the origin of the modulation. For VZ Per, the LSP derived from the RV curve (∼,960 days) is correlated with the light-curve dimming event and a variation in the Balmer absorption line profile. These results translate into changes in the gas and dust column densities with the phase of the LSP, with the maximum gas column density occurring ahead of the dust. For UV Cam, the RV monitoring yields a period of ∼,1178 d, with an amplitude of about 1,km/s. When interpreting the RV modulation as a Keplerian signal for both stars, a low-mass ($<0.1, ̊m M_⊙$) close companion is found. In this scenario, variations in gas and dust column densities with (orbital) phase trace the material in the expanding comet-like tail trailing the substellar companion. These observations provide time-dependent variations of the gas and dust in LSP variables that are consistent with the current binary scenario. Furthermore, the detection of LSP among J-type carbon stars anchors their current evolutionary status in the dust-producing region of the thermally pulsing AGB phase.",
-   "authors": [
-    "L. Planquart",
-    "A. Jorissen",
-    "H. Van Winckel"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202661986",
-   "source": "Astronomy & Astrophysics",
-   "category": "系外行星观测",
-   "matched": [
-    "radial velocity"
-   ],
-   "summary_zh": "本研究通过十年长期光谱监测两颗具有长周期变光的J型碳星（VZ Per和UV Cam），利用径向速度曲线频率分析和光谱轮廓变化来探讨长二周期变光的起源机制。研究发现两颗星的径向速度调制可解释为低质量伴星（<0.1太阳质量）的开普勒信号，气体和尘埃柱密度随轨道周期的变化与伴星周围彗星尾结构中物质分布相符，支持双星假说；同时在热脉动AGB阶段产尘区检测到长二周期变光的J型碳星，确认了这类天体的演化地位。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202661326",
-   "title": "Detailed study of HD 219134: A benchmark K dwarf with a compact planetary system",
-   "abstract": "Space-based missions such as CoRoT, , and TESS have revolutionised asteroseismology and strengthened its synergies with exoplanet science. With PLATO and ARIEL on the horizon, these synergies will play an even more central role. Kepler We revisit the characterisation of the nearby K dwarf HD 219134 using advanced seismic diagnostics. Our goals are to investigate the reported tension between asteroseismic and interferometric radii, update the fundamental parameters of the star, refine the properties of its planetary system, and investigate the coupled rotational, magnetic, and star–planet evolution of the system, including the atmospheric mass‑loss histories of its planets. The stellar characterisation is based on detailed asteroseismic forward modelling complemented by seismic inversions to quantify systematic uncertainties associated with non‑seismic constraints, assess the compatibility of radius measurements, and evaluate the impact of surface modelling on seismic inferences. The revised stellar properties were used as inputs for rotational evolution investigations, stellar wind modelling, and high‑energy irradiation histories. Seismic inversions rule out the most recent interferometric radius determination, whereas asteroseismic and spectroscopic results are compatible with the previous interferometric measurement from 2019. We derive revised stellar mass, radius, and age of 0.779 ± 0.015_ ± 0.006_ , M_⊙, 0.753 ± 0.005_ ± 0.002_ , R_⊙, and 8.92 ± 0.89_ ± 0.19_ Gyr, respectively. The quoted systematic uncertainties reflect contributions from the non-seismic observational constraints only. Literature values for combined uncertainties arising from physical inputs and surface-effect prescriptions are 0.007M_⊙, 0.002R_⊙, and 0.81 Gyr, respectively. Using stellar wind models and a dedicated calibration of the magnetic braking law for low-mass stars, we reconstructed the rotational and angular‑momentum evolution of the host star and find that standard magnetic braking prescriptions remain broadly consistent with the observed present‑day rotation and angular‑momentum loss. Models invoking weakened magnetic braking provide a closer match but challenge commonly adopted scaling relations for the wind-driven angular momentum loss. The reconstructed X‑ray activity history implies early atmospheric stripping of the innermost planets, while the more massive outer planets are expected to have retained at least part of their primordial envelopes. In particular, HD 219134d appears to have undergone only moderate atmospheric erosion over the system lifetime. (stat) (sys) (stat) (sys) (stat) (sys) The available evidence suggests that the apparent radius discrepancy for HD 219134 does not reflect a genuine astrophysical problem but is more likely the result of underestimated uncertainties in previous interferometric analyses. We therefore advocate adopting the asteroseismic radius, which demonstrates remarkable robustness against variations in modelling assumptions and optimisation strategies.",
-   "authors": [
-    "J. Bétrisey",
-    "C. Pezzotti",
-    "G. Buldgen",
-    "A. A. Vidotto",
-    "C. P. Folsom",
-    "M. De Becker",
-    "M. Gillon"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202661326",
-   "source": "Astronomy & Astrophysics",
-   "category": "行星大气",
-   "matched": [
-    "atmospheric"
-   ],
-   "summary_zh": "本研究通过详细的星震学正演建模和反演分析，重新确定了K型矮星HD 219134的基本参数（质量0.779±0.015M⊙、半径0.753±0.005R⊙、年龄8.92±0.89 Gyr），解决了其与干涉测量结果的张力，并证实星震学半径测量的可靠性。基于更新的恒星参数，研究通过恒星风模型和磁制动率校准重建了系统的旋转演化和高能辐射历史，揭示了内层行星经历了大气剥离而外层行星保留了部分原始包层的不同演化路径。研究表明标准磁制动处方仍与观测相符，但弱化的磁制动模型提供了更优的匹配，这对低质量恒星的角动量损失标度关系提出了挑战。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202660656",
-   "title": "High-resolution transmission spectroscopy of KELT-18b. Metastable helium detection at 1083 nm",
-   "abstract": "Exoplanets orbiting near their host stars experience intense irradiation, which can drive the expansion and escape of their upper atmospheres. The near-infrared metastable helium triplet at 1083.3 nm has emerged as a powerful diagnostic to probe these mass-loss processes. We present the first high-resolution transmission spectroscopy of the ultrahot Jupiter KELT-18b, probing its escaping atmosphere by analyzing a single transit obtained with the CARMENES spectrograph. Transmission spectroscopy and Doppler tomography were utilized to isolate the planetary signal. To mitigate contamination from the strong telluric OH lines overlapping the region of interest, two distinct data analysis procedures were applied: a standard Molecfit and OH-masking approach, as well as a principal component analysis (PCA)-based method. By combining the two complementary approaches, we successfully detect a He,I triplet absorption feature of 1.10 ± 0.22% (5.1σ). The signal exhibits a velocity shift consistent with zero and is attributed to the exoplanetary atmosphere. An injection test reveals that the PCA-based method significantly suppresses the retrieved signal. Additionally, using the ATES and TPM codes, we modeled the atmospheric photoevaporation and the helium triplet profile for different He/H ratios and stellar extreme ultraviolet (XUV) fluxes, accounting for instrument and planetary rotational broadening. From our simulations we derive a mass-loss rate and an evaporation efficiency for KELT-18b of 10.47 łeq 10 ( ) łeq 11.68 and 0.153 łeq η łeq 0.321, showing that the atmosphere of KELT-18b is undergoing photoevaporation. Furthermore, our simulations show good agreement with the observed transmission spectrum, allowing us to exclude very low He/H ratios at a 3σ confidence level for XUV fluxes up to approximately twice the nominal reconstructed value. M Our result expands the known parameter space of exoplanets with confirmed helium absorption, establishing KELT-18b as the most massive planet orbiting the hottest host star with such a detection. Furthermore, when employing PCA, we emphasize the need to perform injection tests to investigate whether any planetary signal is removed, not only near quadrature but also during transits.",
-   "authors": [
-    "M. Chella",
-    "M. Monticelli",
-    "F. Biassoni",
-    "F. Borsa",
-    "M. Rainer",
-    "G. Guilluy",
-    "M. Basilicata",
-    "L. Cabona"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202660656",
-   "source": "Astronomy & Astrophysics",
-   "category": "行星大气",
-   "matched": [
-    "atmosphere",
-    "atmospheric",
-    "transmission spectr",
-    "mass-loss rate"
-   ],
-   "summary_zh": "本研究利用CARMENES高分辨率光谱仪对超热木星KELT-18b进行了首次甲烷态氦三重态(1083.3 nm)传输光谱观测,通过传输光谱和多普勒层析成像结合Molecfit和PCA等数据处理方法,成功检测到1.10±0.22%的氦吸收信号(5.1σ显著性),揭示该行星大气正在发生光蒸发。利用ATES和TPM模型模拟大气光蒸发过程,推导出KELT-18b的质量损失率为10.47-11.68×10^9 g/s、蒸发效率为0.153-0.321,同时对He/H比值和极紫外辐射通量进行了约束,确立该行星为已知中最大质量且绕最热恒星的氦吸收确认行星。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202659976",
-   "title": "Binary tidal evolution as a sculptor of circumbinary planet architectures",
-   "abstract": "Circumbinary planets (CBPs) are expected to form in circumbinary discs and migrate towards the disc inner cavity, often close to the dynamical stability boundary of the binary. Yet, the observed transiting and radial-velocity population is not strictly marginally stable. Excluding extreme systems, the typical offset from the stability limit is Δ ≡ a_ ̊m p /a_ ̊m crit =1.22^ +0.18 _ -0.07 , suggesting that post-formation evolution may have shaped the present-day architecture. We investigated whether the secular evolution of close binaries can contribute to the observed displacement of CBPs from marginal stability. We tested how prescribed binary contraction and eccentricity damping move the stability boundary, a_ ̊m crit (t), thereby modifying Δ=a_ ̊m p /a_ ̊m crit as well as the orbital response, survival, and loss of near-boundary planets as a function of binary mass ratio. We performed controlled, high-accuracy N-body simulations of single coplanar CBPs initially placed near a_ (t) modifies the planets' final offsets, orbital response, survival, and loss. crit. The planets evolve under Newtonian gravity, while the central binary follows a prescribed contraction and eccentricity damping track that approximately conserves orbital angular momentum. We measured how the resulting motion of a_ crit The retreat of a_ ̊m crit (t) filters the initially near-boundary population, adding a contraction-driven loss component dominated by ejections. Surviving planets remain quasi-fossilised, with median changes in a_̊m p and e_̊m p close to zero and typical semi-major axis drifts of only a few per cent. Considering all valid synthetic survivors, the final offset reaches a global median value of Δ_f = 1.86^ +0.18 _ -0.26 . Applying the same fiducial damping prescription to the observed sample shifts the median offset from Δ_ ̊m now =1.22^ +0.18 _ -0.07 to Δ_ ̊m damp =1.44^ +0.32 _ -0.10 . Near-equal-mass binaries undergo stronger dynamical filtering, with enhanced ejections and collisions. Binary tidal evolution offers a plausible internal pathway for shaping non-marginal circumbinary architectures. By displacing or removing planets initially close to marginal stability, the inward retreat of a_ crit (t) can widen the inner circumbinary gap and move surviving planets towards larger offsets from the present-day stability boundary. This mechanism links binary orbital evolution, dynamical filtering, and the detectability of transiting CBPs, supporting a multi-channel interpretation of the CBP desert in which physical sculpting and geometric selection act together.",
-   "authors": [
-    "Mario Sucerquia",
-    "Nicolás Cuello",
-    "Gaspard Duchêne"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202659976",
-   "source": "Astronomy & Astrophysics",
-   "category": "系外行星观测",
-   "matched": [
-    "radial velocity"
-   ],
-   "summary_zh": "本研究调查了双星潮汐演化对联星行星轨道架构的塑造作用，通过高精度N体模拟追踪了处于边界附近的联星行星在双星收缩和偏心率阻尼过程中的动力学响应、生存和损失情况。研究表明，稳定性边界的后退会引起初始靠近边界的行星群体的动力学筛选（主要通过抛出机制），而存活行星基本保持其原始轨道特征，最终偏离稳定边界的中位数值从观测样本的1.22提升至1.86，这与观测到的非边界稳定架构相符。该结果表明双星轨道演化提供了一条可信的内部物理机制，能够解释联星行星沙漠现象中物理塑造和几何选择的共同作用。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202662031",
-   "title": "Star Cluster Ecology. VIII. Dynamically Forming S-Type and αCentauri-like Systems",
-   "abstract": "Approximately half of the field stars in the local neighbourhood are part of binaries. Nevertheless, only sim15%-20% of the detected exoplanets orbit binary or higher-N systems. Previous work has investigated the extent to which binary systems modify planet formation or introduce dynamical instabilities, but only a few papers considered the role of the cluster environment. We analyse the impact of dynamically formed binaries that emerge naturally from various star cluster environments in already established planetary systems. We conducted numerical simulations replicating the star-forming region NGC 1333. Three models were considered, each using identical cluster realisations and simulation parameters. The cluster itself was initially sub-virial and fractally distributed. Model A assumed that planetary systems are initially in mean motion resonance. In model B, the same planetary systems were moved out of resonance, but remained intrinsically stable. Finally, model C removed all planets from the simulation. Ten independent realisations were integrated per model until 30 Myr. Dynamically formed binaries emerged at similar rates in all models, indicating that planets play only a little role in their formation. We also found a higher production rate of wide binaries than reported in previous numerical studies, which we attribute to the sub-virial and sub-clustered initial conditions. S- and binary S-type planetary systems naturally emerged in our simulations, while P-type systems were rare. For model A, the fraction of S- or binary S-type systems is f_ ̊m S =0.02 and f_ ̊m Bin,, S =0.05, respectively. Rogue planets originating from a binary system were ejected with a substantially higher velocity than those around single-planet system. Planet-star collisions and planet capture events occurred disproportionately within binary systems. Finally, several αCentauri-like systems emerged in our simulations, suggesting that the nearest stellar system to the Sun might have a dynamical origin.",
-   "authors": [
-    "E. Hochart",
-    "S. Portegies Zwart"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202662031",
-   "source": "Astronomy & Astrophysics",
-   "category": "散射与动力学演化",
-   "matched": [
-    "rogue planet"
-   ],
-   "summary_zh": "本研究通过数值模拟NGC 1333星团环境中的动力学过程,探究动态形成的双星系统对已有行星系统的影响。研究采用三种模型(初始共振、非共振稳定和无行星对照组),各进行十次独立演化至3000万年,发现动态双星形成率与行星存在与否关系不大,但产生了更高比例的宽双星系统,且S型和双星S型行星系统大量产生。研究发现流浪行星在双星系统中的喷出速度更高,行星碰撞和捕获事件更频繁地发生于双星系统,并揭示了αCentauri型系统可能具有动力学起源的证据。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202661593",
-   "title": "The GAPS Programme at TNG. LXXX. Characterisation of the 400 Myr old multi-planet system K2-233",
-   "abstract": "Studying the physical properties of the exoplanets is crucial for retrieving the characteristics of their atmospheres and their inner composition. Precise measurements of exoplanetary masses are crucial to constrain their bulk densities and infer their inner composition. For young systems hosting planets within or near the radius valley, accurate physical parameters are required to distinguish between different evolutionary scenarios and to understand the impact of atmospheric mass-loss mechanisms, such as photoevaporation driven by stellar activity. In this work we perform a revision of the masses of the three transiting exoplanets hosted by K2-233, a young (∼ 400 Myr old) K-type active star. Through dedicated simulations, we get insights into the evolution of planets' atmospheres over time being affected by photoevaporation, and into the modelling of the planets' interiors. We collected 70 HARPS-N observations within the GAPS/ArMS Large Programme and performed a joint analysis combining 124 HARPS literature observations, the available K2 light curves, and TESS data obtained simultaneously with our radial velocity monitoring. After obtaining the planetary information, we reconstructed the atmospheric evolution of the planet K2-233 d by using our photoevaporation code. Due to the strong stellar activity of K2-233, we explored several Multi-GP configurations and demonstrated that the inferred planetary masses are highly sensitive to the selected activity-modelling strategy, yielding a set of different physically viable solutions rather than a single uniquely preferred model. Our models indicate that K2-233 d likely experienced significant atmospheric mass loss. In most scenarios, the planet evolves towards a stripped or partially stripped state, placing it within or near the radius valley at gigayear timescales. Depending on its internal composition and atmospheric properties, the final outcome ranges from a low-mass sub-Neptune retaining a thin envelope (R_p ∼ 1.71 - 1.84 R_⊕) to a bare-core super-Earth (R_p ∼ 1.95 R_⊕). From our inner composition models, we found that K2-233 b and K2-233 c are likely iron-dominated, while K2-233 d presents a significant H-He atmosphere.",
-   "authors": [
-    "V. Fardella",
-    "S. Benatti",
-    "R. Spinelli",
-    "D. Locci",
-    "G. King",
-    "M. Baratella",
-    "K. Biazzo",
-    "S. Desidera",
-    "D. Barbato",
-    "M. C. D'Arpa",
-    "L. Naponiello",
-    "A. Petralia",
-    "M. Damasso",
-    "O. Barragán",
-    "C. Di Maio",
-    "A. Maggio",
-    "G. Piccinini",
-    "A. Bonomo",
-    "I. Carleo",
-    "R. Claudi",
-    "M. Gonzales",
-    "A. Harutyunyan",
-    "A. F. Lanza",
-    "L. Malavolta",
-    "L. Mancini",
-    "G. Mantovan",
-    "D. Nardiello",
-    "M. Rainer",
-    "A. Sozzetti",
-    "T. Zingales"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202661593",
-   "source": "Astronomy & Astrophysics",
-   "category": "系外行星观测",
-   "matched": [
-    "radial velocity",
-    "transiting exoplanet"
-   ],
-   "summary_zh": "本研究通过HARPS-N和TESS等多波段观测数据联合分析，精确测定了400 Myr年轻多行星系统K2-233三颗行星的质量，并采用光蒸发模型模拟了其大气演化过程。研究发现星际活动对行星质量推导的敏感性较大，导致存在多个物理可行解，其中K2-233 d经历显著大气质量损失，在Gyr尺度上可能演化为半剥离亚海王星或裸露超地球，而b、c行星富铁，d行星保留显著H-He包层。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202662083",
-   "title": "Metaheuristic physics-informed extreme-learning machine for initial orbit determination of near-Earth asteroids from too-short arcs",
-   "abstract": "Modern wide-field astronomical surveys are substantially increasing the volume of observational data and the discovery rate of near-Earth asteroids (NEAs), placing growing demands on efficient and automated initial orbit determination (IOD). The physics-informed extreme-learning machine (PIELM) is an artificial intelligence (AI)-based algorithm for IOD that reconstructs orbital trajectories under observational and dynamical constraints. However, optical survey observations often span arcs that are too short to provide sufficient geometric constraints, making it difficult for the standard PIELM to determine a reliable initial orbit. New IOD methods capable of handling too-short arcs (TSAs) are therefore increasingly needed. We develop a new AI-based method for determining the initial orbits of NEAs from TSAs. It yields reliable initial estimates for subsequent least-squares refinement. We propose a metaheuristic PIELM method, termed MH-PIELM. An artificial bee colony (ABC) algorithm explores candidate solutions defined by a single line-of-sight range, with PIELM embedded directly within the search to reconstruct the corresponding trajectories under observational and dynamical constraints. The resulting PIELM loss serves as the fitness function, guiding the ABC algorithm toward promising candidate solutions. The method was tested on the initial optical observations reported for several NEAs. The MH-PIELM solutions enabled successful least-squares refinement, whose results closely agreed with the Jet Propulsion Laboratory reference solutions. The refined orbits were then used to predict the astrometric positions on the following day. Comparisons with the corresponding observations showed a useful short-term predictive capability for follow-up observations and target recovery, demonstrating the feasibility of the MH-PIELM approach. MH-PIELM offers a new AI-based strategy for initial orbit determination from TSAs by combining metaheuristic global search with physics-informed machine learning. It extends the applicability of the standard PIELM to challenging TSA observations.",
-   "authors": [
-    "Congrui He",
-    "Kai Tang",
-    "Yezhi Song",
-    "Qingfeng Zhang"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202662083",
-   "source": "Astronomy & Astrophysics",
-   "category": "系外行星观测",
-   "matched": [
-    "astrometric"
-   ],
-   "summary_zh": "本研究针对短弧观测数据下近地小行星初轨确定的难题,提出了一种融合元启发式算法与物理约束极限学习机(MH-PIELM)的新方法,通过人工蜂群算法在视线范围空间中探索候选解,将物理约束的轨迹重构嵌入搜索过程中。在多颗近地小行星的实际观测数据上的验证表明,该方法获得的初轨估计可为后续最小二乘法精化奠定基础,精化后的轨道与JPL参考解高度一致,并具有良好的短期预测能力,为困难的短弧观测提供了一种可行的人工智能求解策略。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202661943",
-   "title": "Companion architectures of sub-Saturns: Distinct migration pathways across the Neptunian landscape",
-   "abstract": "Close-in sub-Saturns (4.0, _⊕ łeq R_ łeq 8.5, _⊕) are distributed unevenly across the period--radius plane: They are depleted in the Neptunian desert at periods P łesssim 3.2,d, accumulate in a narrow overdensity at P ≃ 3.2--5.7,d (the Neptunian ridge), and thin out in the savanna at P ≳ 5.7,d. R p R We tested whether sub-Saturns in different landscape regions have systematically different planetary companion architectures, as expected if desert and ridge planets arrived through high-eccentricity migration and if savanna planets migrated quiescently. We compiled 90 sub-Saturns in 86 systems with both transit and radial velocity (RV) data, constructed per-system RV and transit injection-recovery completeness maps, and combined them into detection probability surfaces for companions. From these maps we derived completeness-corrected occurrence rates for different companion types with a joint Poisson occurrence model. Companion architectures differ significantly across the landscape. Nearby companions (P_ < 200,d) accompany comp -4.3 ^ +3.2 % of savanna sub-Saturns but only 36_ -14 ^ +16 % of desert and ridge sub-Saturns. This contrast is driven almost entirely by small (M_ < 20, _⊕) companions, accompanying 88.2_ comp M -5.5 ^ +4.2 % of savanna but only 29_ -14 ^ +17 % of desert and ridge sub-Saturns, while medium-mass and giant companions within 200,d are rare (łesssim 13%) everywhere, so the sub-Saturn typically dominates its inner system. Moreover savanna sub-Saturns reside in compact multi-planet systems. These contrasts are robust to crosscuts in sub-Saturn radius, bulk density, eccentricity, and host-star properties. Desert and ridge sub-Saturns reside in dynamically emptied systems whose nearby companion rates resemble those of hot Jupiters, while savanna sub-Saturns inhabit compact multi-planet systems resembling those of warm Jupiters. This parallel supports two migration channels within a single population: high-eccentricity migration delivering planets to the desert and ridge, and quiescent disk migration or in situ formation populating the savanna.",
-   "authors": [
-    "Luis Thomas",
-    "Louise D. Nielsen",
-    "Alex J. Cridland",
-    "Martin Schlecker",
-    "Sydney Vach"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202661943",
-   "source": "Astronomy & Astrophysics",
-   "category": "热木星与短周期行星",
-   "matched": [
-    "hot Jupiter",
-    "warm Jupiter"
-   ],
-   "summary_zh": "本研究调查了海王星沙漠、海王星岭和草原三个区域中近轨次土星的伴星架构差异,采用联合贝叶斯方法对90个拥有凌日和径向速度数据的次土星系统进行了完整性修正的伴星发生率分析。结果表明草原次土星系统内存在丰富的小质量伴星(88.2%),而沙漠和岭区次土星系统则被动态清空,与热木星系统相似,揭示了高偏心率迁移和静谧盘迁移两条不同的行星迁移通道在塑造次土星种群空间分布中的作用。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202660073",
-   "title": "Asteroseismic analysis of the merger product red giant in the γ Persei system",
-   "abstract": "γ Persei (γ Per) is a long-period eclipsing binary system (P≈ 14.6 years) containing a red-giant primary, and it is well known for its multi-faceted classification as a visual and spectroscopic binary. Its brightness and binary nature together make it a valuable target for both photometric and spectroscopic studies, particularly in the context of asteroseismology and stellar evolution, as the primary star likely formed through a stellar merger. We determined the seismic parameters ν_̊m max and Δ ν, and the oscillation amplitudes of the primary component, an evolved giant, to estimate its seismic mass, which we compared to its estimated dynamic mass. We used Transiting Exoplanet Survey Satellite data obtained during Sectors 58, 85, and 86. To complement the space-based observations, we incorporated high-resolution radial velocity measurements acquired by the Stellar Observations Network Group during two distinct epochs, 2017 and 2024. We successfully detect solar-like oscillations in γ Per and infer a seismic mass of 3.25 M_⊙, which is slightly below the dynamical mass. We find the photometric oscillation amplitudes to be significantly lower than predicted from scaling relations, but in line with other high-mass red giants. We also find that radial-velocity amplitudes along the Hertzsprung-Russell diagram cannot be fitted uniformly with current scaling relations.",
-   "authors": [
-    "Rozália Z. Ádám",
-    "László Molnár",
-    "Rόbert Szabó",
-    "Csilla Kalup",
-    "Frank Grundahl",
-    "Daniel Huber",
-    "Mads Skakke Fredslund",
-    "Pere L. Pallé",
-    "Dóra Tarczay-Nehéz",
-    "Jonatan Rudrasingam"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202660073",
-   "source": "Astronomy & Astrophysics",
-   "category": "系外行星观测",
-   "matched": [
-    "radial velocity",
-    "transiting exoplanet"
-   ],
-   "summary_zh": "本研究利用TESS卫星光度数据和高分辨率径向速度测量，对γPersei系统中可能由恒星合并产生的红巨星主星进行了星震学分析。通过测定日震参数νmax和Δν，估算了该星的星震质量为3.25M⊙，与动力学质量基本一致，但发现其光度振幅明显低于理论预测值。研究结果表明现有的标度关系不足以统一描述高质量红巨星的径向速度振幅随恒星演化的变化规律。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202661606",
-   "title": "The origin of the high heavy-element content of warm Jupiters",
-   "abstract": "Interior models of planets have revealed that warm Jupiters should harbour high heavy-element masses, with Jupiter mass planets potentially consisting of up to 30-40% of heavy elements (heavier than hydrogen and helium). However, it is unclear whether the heavy-element mass of giant planets decreases with decreasing stellar mass. Within the pebble drift and evaporation scenario, inward-drifting pebbles can evaporate, enriching the inner disc with vapour to super-stellar values, which can then be accreted by growing giant planets. Due to a sequential evaporation sequence -- where H_2O evaporates in the inner disc, while CO_2, CH_4, and CO evaporate in the outer disc -- the vapour enrichment of the disc decreases with increasing orbital distance. We employed the code to model the migration and growth of planets via pebble and gas accretion in discs around stars of different masses and discs of different sizes. Our simulations show that: (i) pebble drift and evaporation can explain the wide range of derived heavy-element content in giant planets; (ii) giant planets forming around stars with larger disc sizes can accrete larger quantities of heavy elements, because these discs can maintain a high pebble flux for a longer time, allowing the inner discs to be enriched for longer and resulting in planets with higher heavy-element content; (iii) planets forming or migrating interior to the water ice line can accrete larger amounts of heavy elements via the accretion of vapour-enriched gas compared to those forming in the outer disc regions; (iv) metal-rich stars can enable the formation of planets more enriched in heavy elements if they form in the inner disc regions, whereas planets forming in the outer disc regions -- regardless of disc metallicity -- are much less enriched than their inner-disc counterparts that accrete vapour-enriched gas; and (v) planets forming in discs with the same size and total mass but around higher-mass stars are only marginally more enriched than those forming around lower-mass stars. Together, our study suggests that the trend of increasing total heavy-element mass with increasing planetary mass arises from the accretion of vapour-enriched gas in discs of different sizes, combined with the different origins of warm giant planets from the inner and outer disc. chemcomp",
-   "authors": [
-    "Bertram Bitsch"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202661606",
-   "source": "Astronomy & Astrophysics",
-   "category": "热木星与短周期行星",
-   "matched": [
-    "warm Jupiter"
-   ],
-   "summary_zh": "本研究通过数值模拟探究了暖木星高重元素含量的起源，在小行星漂移蒸发场景下，向内漂移的小行星逐次蒸发使内盘富集超恒星丰度的水汽，被增长中的巨行星吸积。模拟结果表明，盘大小和恒星质量是控制巨行星重元素含量的关键因素，水冰线内侧形成的行星因吸积富集气体而获得更多重元素，而恒星质量的影响相对较弱。该研究解释了观测到的巨行星重元素含量的宽广分布，为暖木星的形成和演化提供了新的物理图景。"
-  },
-  {
-   "id": "doi:10.1051/0004-6361/202661883",
-   "title": "On-sky dark-hole digging with implicit electric field conjugation on MagAO-X",
-   "abstract": "Direct spectroscopy is a very promising approach to characterizing the atmospheres of nearby rocky exoplanets, but non-common path aberrations (NCPA), which are differential aberrations between the science optical path and the adaptive optics optical path, can leak through the coronagraph and create speckles that mimic exoplanet signals. This limits the sensitivity of high-contrast imaging instruments at close angular separations - exactly the separations where we want to search for rocky exoplanets with current and future telescopes and instruments. We aim to actively remove the NCPA on-sky during observations by using focal-plane wavefront sensing and control with the newly upgraded MagAO-X instrument. MagAO-X is equipped with a unique second-stage adaptive optics (AO) system containing a dedicated deformable mirror (DM) for coronagraphic focal-plane wavefront control. Because this DM is placed after the science and AO beam splitter, it is not seen by the main AO loop. The DM has been recently upgraded from an ALPAO-97 to a Boston Micromachine Kilo-DM, which enables focal-plane wavefront control with the implicit electric field conjugation (iEFC) algorithm. We developed the necessary procedures to run iEFC with MagAO-X on-sky. We demonstrate the successful removal of NCPA on-sky with an iEFC interaction matrix that was calibrated on the MagAO-X internal source; this demonstrates the repeatability between our off-sky and on-sky alignment. The iEFC algorithm was tested on HR4796A and Alpha Centauri in 0.5” seeing conditions. The intensity of the speckles created by NCPA is reduced by a factor of 2 at the outer working angle and a factor of 20 at the inner working angle. This on-sky validation confirms the robustness and efficiency of iEFC under realistic observing conditions, which paves the way for its integration into next-generation AO systems for the Extremely Large Telescope and Giant Magellan Telescope.",
-   "authors": [
-    "S. Y. Haffert",
-    "J. Liberman",
-    "J. R. Males",
-    "L. M. Close",
-    "W. B. Foster",
-    "K. Van Gorkom",
-    "O. Guyon",
-    "A. D. Hedglen",
-    "P. T. Johnson",
-    "M. Y. Kautz",
-    "J. K. Kueny",
-    "J. Li",
-    "J. D. Long",
-    "J. Lumbres",
-    "M. Mars",
-    "E. A. McEwen",
-    "A. McLeod",
-    "L. Schatz",
-    "E. Tonucci",
-    "K. Twitchell"
-   ],
-   "link": "https://doi.org/10.1051/0004-6361/202661883",
-   "source": "Astronomy & Astrophysics",
-   "category": "行星大气",
-   "matched": [
-    "atmosphere"
-   ],
-   "summary_zh": "本研究针对高对比度成像中非共光路像差(NCPA)导致的散斑噪声限制近距离类地行星探测的问题,采用焦平面波前传感与控制技术,在MagAO-X仪器上实现了隐式电场共轭(iEFC)算法的在天观测。通过在HR4796A和Alpha Centauri的实际观测中验证,iEFC成功将NCPA诱导的散斑强度在外工作角和内工作角分别降低了2倍和20倍,验证了该算法在现实观测条件下的鲁棒性和有效性,为极大望远镜和巨麦哲伦望远镜等下一代自适应光学系统的集成奠定了基础。"
-  },
-  {
-   "id": "doi:10.1093/mnras/stag1984",
-   "title": "New insights into the Martian ozone deficit problem from an uncertainty propagation study",
-   "abstract": "Abstract Photochemical models of the Martian atmosphere have long suffered from a persistent “ozone deficit”. This discrepancy is typically attributed to missing physical or chemical processes, particularly involving odd-hydrogen chemistry. Here, we instead quantify the impact of uncertainties in chemical reaction kinetics on modelled ozone, which has received comparatively little attention. We perform a global sensitivity analysis using the 1-D configuration of the Mars Planetary Climate Model (MPCM) by perturbing all photochemical rates within their uncertainty ranges. Rank correlation coefficients (RCCs) are used to identify reactions that exert the strongest control on ozone variability. We find that reactions governing hydroxyl radical (OH) production and direct ozone loss dominate the anticorrelation with ozone, while oxygen-producing pathways are positively correlated. Several reactions involving the hydroperoxyl radical (HO2) and hydrogen peroxide (H2O2) that do not produce OH also contribute positively. Guided by these results, we implement targeted rate adjustments in the 3-D MPCM. These modifications produce systematic increases in ozone column densities and vertical mixing ratios across all seasons and latitudes, without perturbing the simulated water cycle. The resulting ozone fields show improved agreement with ACS MIR vertical profiles. Our results demonstrate that uncertainties in reaction kinetics can account for a substantial fraction of the ozone deficit, reducing the need to invoke additional processes, such as heterogeneous uptake on dust. We provide a list of key uncertainty reactions that should be prioritized in new lab campaigns under Mars conditions to improve model performance and better quantify biases before implementing new processes.",
-   "authors": [
-    "Benjamin Benne",
-    "Paul I Palmer",
-    "Franck Lefèvre",
-    "Ehouarn Millour",
-    "Kevin S Olsen"
-   ],
-   "link": "https://doi.org/10.1093/mnras/stag1984",
-   "source": "Monthly Notices of the Royal Astronomical Society",
-   "category": "行星大气",
-   "matched": [
-    "atmosphere"
-   ],
-   "summary_zh": "本研究通过全局敏感性分析量化了火星大气光化学反应动力学不确定性对臭氧模式的影响,使用秩相关系数识别出羟基自由基产生和臭氧直接损失反应对臭氧变率的控制作用最强。通过在3-D火星气候模型中实施有针对性的反应速率调整,臭氧柱密度和混合比在全季节全纬度得到系统性增加,与ACS MIR观测结果吻合度提高,表明反应动力学不确定性可解释火星臭氧缺陷的重要部分,减少了引入额外物理过程(如尘埃异相吸收)的必要性。"
   }
  ]
 }
